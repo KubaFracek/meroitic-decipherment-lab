@@ -1,0 +1,686 @@
+{
+  "experiment": "exp11_pos_constrained_joint_decipherment",
+  "seed": 20261215,
+  "pos_constrained_results": {
+    "VERB": {
+      "n_unknown_royal_stems": 11,
+      "n_pan_nubian_concepts": 136,
+      "vs_3lang_consensus_control": {
+        "mean_pan_nubian": 0.6958,
+        "mean_control": 0.518,
+        "diff": 0.1778,
+        "perm_p": 0.004995,
+        "bh_q": 0.014985
+      },
+      "vs_single_basque_control": {
+        "mean_pan_nubian": 0.6958,
+        "mean_control": 0.6945,
+        "diff": 0.0013,
+        "perm_p": 0.485514,
+        "bh_q": 0.485514
+      },
+      "vs_single_finnish_control": {
+        "mean_pan_nubian": 0.6958,
+        "mean_control": 0.6792,
+        "diff": 0.0166,
+        "perm_p": 0.32967,
+        "bh_q": 0.485514
+      },
+      "passes_multi_branch_global_gate": true,
+      "passes_single_word_global_gate": false,
+      "n_strict_survivors_beating_basque_finnish_and_fdr": 2,
+      "strict_survivors": [
+        {
+          "meroitic_stem": "qebe",
+          "pos_slot": "VERB",
+          "royal_freq": 5,
+          "stelae": [
+            "REM 1003"
+          ],
+          "sample_forms": [
+            "qebese",
+            "qebeselili",
+            "qebesewi"
+          ],
+          "best_pan_nubian_gloss": "to carry",
+          "best_pan_nubian_branches": {
+            "dgl": "káag",
+            "xnz": "káag",
+            "fia": "kaag"
+          },
+          "pan_nubian_consensus_sim": 0.7767,
+          "tri_control_consensus_sim": 0.4384,
+          "single_basque_sim": 0.6204,
+          "single_finnish_sim": 0.6226,
+          "null_tri_max_mean": 0.4262,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.001832,
+          "beats_all_controls_and_fdr": true
+        },
+        {
+          "meroitic_stem": "tew",
+          "pos_slot": "VERB",
+          "royal_freq": 4,
+          "stelae": [
+            "REM 0075",
+            "REM 1003"
+          ],
+          "sample_forms": [
+            "tewi",
+            "tewwi",
+            "tewwibxe"
+          ],
+          "best_pan_nubian_gloss": "to blow, breathe",
+          "best_pan_nubian_branches": {
+            "fia": "sew",
+            "dgl": "néewe",
+            "xnz": "néewe"
+          },
+          "pan_nubian_consensus_sim": 0.7159,
+          "tri_control_consensus_sim": 0.473,
+          "single_basque_sim": 0.5335,
+          "single_finnish_sim": 0.6241,
+          "null_tri_max_mean": 0.4287,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.001832,
+          "beats_all_controls_and_fdr": true
+        }
+      ],
+      "top_8_audit": [
+        {
+          "meroitic_stem": "ede",
+          "pos_slot": "VERB",
+          "royal_freq": 3,
+          "stelae": [
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "edeke",
+            "edeto"
+          ],
+          "best_pan_nubian_gloss": "to feel pain",
+          "best_pan_nubian_branches": {
+            "dgl": "oddi",
+            "xnz": "oddi",
+            "mei": "òddì"
+          },
+          "pan_nubian_consensus_sim": 0.8633,
+          "tri_control_consensus_sim": 0.6773,
+          "single_basque_sim": 0.8518,
+          "single_finnish_sim": 0.8915,
+          "null_tri_max_mean": 0.5647,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.001832,
+          "beats_all_controls_and_fdr": false
+        },
+        {
+          "meroitic_stem": "qebe",
+          "pos_slot": "VERB",
+          "royal_freq": 5,
+          "stelae": [
+            "REM 1003"
+          ],
+          "sample_forms": [
+            "qebese",
+            "qebeselili",
+            "qebesewi"
+          ],
+          "best_pan_nubian_gloss": "to carry",
+          "best_pan_nubian_branches": {
+            "dgl": "káag",
+            "xnz": "káag",
+            "fia": "kaag"
+          },
+          "pan_nubian_consensus_sim": 0.7767,
+          "tri_control_consensus_sim": 0.4384,
+          "single_basque_sim": 0.6204,
+          "single_finnish_sim": 0.6226,
+          "null_tri_max_mean": 0.4262,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.001832,
+          "beats_all_controls_and_fdr": true
+        },
+        {
+          "meroitic_stem": "eqe",
+          "pos_slot": "VERB",
+          "royal_freq": 8,
+          "stelae": [
+            "REM 0075",
+            "REM 1003",
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "eqe",
+            "eqelbxe",
+            "eqelohe"
+          ],
+          "best_pan_nubian_gloss": "to get/be warm",
+          "best_pan_nubian_branches": {
+            "fia": "kak",
+            "xnz": "kakke",
+            "dgl": "kákke"
+          },
+          "pan_nubian_consensus_sim": 0.7426,
+          "tri_control_consensus_sim": 0.4327,
+          "single_basque_sim": 0.747,
+          "single_finnish_sim": 0.5193,
+          "null_tri_max_mean": 0.4323,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.001832,
+          "beats_all_controls_and_fdr": false
+        },
+        {
+          "meroitic_stem": "tew",
+          "pos_slot": "VERB",
+          "royal_freq": 4,
+          "stelae": [
+            "REM 0075",
+            "REM 1003"
+          ],
+          "sample_forms": [
+            "tewi",
+            "tewwi",
+            "tewwibxe"
+          ],
+          "best_pan_nubian_gloss": "to blow, breathe",
+          "best_pan_nubian_branches": {
+            "fia": "sew",
+            "dgl": "néewe",
+            "xnz": "néewe"
+          },
+          "pan_nubian_consensus_sim": 0.7159,
+          "tri_control_consensus_sim": 0.473,
+          "single_basque_sim": 0.5335,
+          "single_finnish_sim": 0.6241,
+          "null_tri_max_mean": 0.4287,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.001832,
+          "beats_all_controls_and_fdr": true
+        },
+        {
+          "meroitic_stem": "sebe",
+          "pos_slot": "VERB",
+          "royal_freq": 3,
+          "stelae": [
+            "REM 1003"
+          ],
+          "sample_forms": [
+            "yesebe"
+          ],
+          "best_pan_nubian_gloss": "to touch",
+          "best_pan_nubian_branches": {
+            "fia": "taf",
+            "xnz": "tabbe",
+            "mei": "támmíhèm"
+          },
+          "pan_nubian_consensus_sim": 0.6955,
+          "tri_control_consensus_sim": 0.4899,
+          "single_basque_sim": 0.7113,
+          "single_finnish_sim": 0.805,
+          "null_tri_max_mean": 0.5291,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.001832,
+          "beats_all_controls_and_fdr": false
+        },
+        {
+          "meroitic_stem": "ipx",
+          "pos_slot": "VERB",
+          "royal_freq": 4,
+          "stelae": [
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "ipxto"
+          ],
+          "best_pan_nubian_gloss": "to pour, to drop",
+          "best_pan_nubian_branches": {
+            "fia": "fog",
+            "xnz": "bóog",
+            "dgl": "bóog"
+          },
+          "pan_nubian_consensus_sim": 0.676,
+          "tri_control_consensus_sim": 0.4337,
+          "single_basque_sim": 0.7734,
+          "single_finnish_sim": 0.6784,
+          "null_tri_max_mean": 0.3995,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.001832,
+          "beats_all_controls_and_fdr": false
+        },
+        {
+          "meroitic_stem": "qride",
+          "pos_slot": "VERB",
+          "royal_freq": 3,
+          "stelae": [
+            "REM 0408",
+            "REM 0409",
+            "REM 0410"
+          ],
+          "sample_forms": [
+            "teqride"
+          ],
+          "best_pan_nubian_gloss": "to break, divide",
+          "best_pan_nubian_branches": {
+            "fia": "korj",
+            "xnz": "korj"
+          },
+          "pan_nubian_consensus_sim": 0.7595,
+          "tri_control_consensus_sim": 0.6014,
+          "single_basque_sim": 0.86,
+          "single_finnish_sim": 0.6405,
+          "null_tri_max_mean": 0.6541,
+          "perm_p_vs_tri_null": 0.004995,
+          "bh_q_vs_tri_null": 0.007849,
+          "beats_all_controls_and_fdr": false
+        },
+        {
+          "meroitic_stem": "ytkide",
+          "pos_slot": "VERB",
+          "royal_freq": 4,
+          "stelae": [
+            "REM 0407"
+          ],
+          "sample_forms": [
+            "ytkidetowi"
+          ],
+          "best_pan_nubian_gloss": "to fall",
+          "best_pan_nubian_branches": {
+            "dgl": "dígir",
+            "xnz": "dígir"
+          },
+          "pan_nubian_consensus_sim": 0.6243,
+          "tri_control_consensus_sim": 0.5331,
+          "single_basque_sim": 0.5357,
+          "single_finnish_sim": 0.6301,
+          "null_tri_max_mean": 0.5462,
+          "perm_p_vs_tri_null": 0.005994,
+          "bh_q_vs_tri_null": 0.008242,
+          "beats_all_controls_and_fdr": false
+        }
+      ]
+    },
+    "NOUN": {
+      "n_unknown_royal_stems": 35,
+      "n_pan_nubian_concepts": 229,
+      "vs_3lang_consensus_control": {
+        "mean_pan_nubian": 0.7348,
+        "mean_control": 0.573,
+        "diff": 0.1617,
+        "perm_p": 0.000999,
+        "bh_q": 0.002997
+      },
+      "vs_single_basque_control": {
+        "mean_pan_nubian": 0.7348,
+        "mean_control": 0.7852,
+        "diff": -0.0505,
+        "perm_p": 1.0,
+        "bh_q": 1.0
+      },
+      "vs_single_finnish_control": {
+        "mean_pan_nubian": 0.7348,
+        "mean_control": 0.797,
+        "diff": -0.0622,
+        "perm_p": 1.0,
+        "bh_q": 1.0
+      },
+      "passes_multi_branch_global_gate": true,
+      "passes_single_word_global_gate": false,
+      "n_strict_survivors_beating_basque_finnish_and_fdr": 5,
+      "strict_survivors": [
+        {
+          "meroitic_stem": "dse",
+          "pos_slot": "NOUN",
+          "royal_freq": 3,
+          "stelae": [
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "dse"
+          ],
+          "best_pan_nubian_gloss": "green, unripe",
+          "best_pan_nubian_branches": {
+            "mei": "tessē",
+            "dgl": "désse",
+            "xnz": "desse",
+            "fia": "dési"
+          },
+          "pan_nubian_consensus_sim": 0.947,
+          "tri_control_consensus_sim": 0.5621,
+          "single_basque_sim": 0.9078,
+          "single_finnish_sim": 0.8759,
+          "null_tri_max_mean": 0.6397,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.002331,
+          "beats_all_controls_and_fdr": true
+        },
+        {
+          "meroitic_stem": "ter",
+          "pos_slot": "NOUN",
+          "royal_freq": 5,
+          "stelae": [
+            "REM 0094",
+            "REM 0407",
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "ter",
+            "teris",
+            "terise",
+            "terite"
+          ],
+          "best_pan_nubian_gloss": "girl, daughter",
+          "best_pan_nubian_branches": {
+            "xnz": "ter",
+            "mei": "tə̀dí",
+            "pnu": "taar"
+          },
+          "pan_nubian_consensus_sim": 0.9118,
+          "tri_control_consensus_sim": 0.6326,
+          "single_basque_sim": 0.8521,
+          "single_finnish_sim": 0.9085,
+          "null_tri_max_mean": 0.6689,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.002331,
+          "beats_all_controls_and_fdr": true
+        },
+        {
+          "meroitic_stem": "arre",
+          "pos_slot": "NOUN",
+          "royal_freq": 3,
+          "stelae": [
+            "REM 1003",
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "arresese",
+            "arreto"
+          ],
+          "best_pan_nubian_gloss": "wave, waterfall",
+          "best_pan_nubian_branches": {
+            "xnz": "árree",
+            "dgl": "árre",
+            "fia": "aree, ari"
+          },
+          "pan_nubian_consensus_sim": 0.8894,
+          "tri_control_consensus_sim": 0.5976,
+          "single_basque_sim": 0.8782,
+          "single_finnish_sim": 0.8433,
+          "null_tri_max_mean": 0.6013,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.002331,
+          "beats_all_controls_and_fdr": true
+        },
+        {
+          "meroitic_stem": "wid",
+          "pos_slot": "NOUN",
+          "royal_freq": 3,
+          "stelae": [
+            "REM 0094",
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "wido"
+          ],
+          "best_pan_nubian_gloss": "distant",
+          "best_pan_nubian_branches": {
+            "fia": "wiir",
+            "dgl": "warri",
+            "xnz": "warri"
+          },
+          "pan_nubian_consensus_sim": 0.8447,
+          "tri_control_consensus_sim": 0.4384,
+          "single_basque_sim": 0.6181,
+          "single_finnish_sim": 0.6868,
+          "null_tri_max_mean": 0.454,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.002331,
+          "beats_all_controls_and_fdr": true
+        },
+        {
+          "meroitic_stem": "axr",
+          "pos_slot": "NOUN",
+          "royal_freq": 3,
+          "stelae": [
+            "REM 1003",
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "axro",
+            "axrosel"
+          ],
+          "best_pan_nubian_gloss": "house",
+          "best_pan_nubian_branches": {
+            "mei": "kàr",
+            "pnu": "kar"
+          },
+          "pan_nubian_consensus_sim": 0.8401,
+          "tri_control_consensus_sim": 0.6141,
+          "single_basque_sim": 0.8059,
+          "single_finnish_sim": 0.7821,
+          "null_tri_max_mean": 0.6057,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.002331,
+          "beats_all_controls_and_fdr": true
+        }
+      ],
+      "top_8_audit": [
+        {
+          "meroitic_stem": "ere",
+          "pos_slot": "NOUN",
+          "royal_freq": 4,
+          "stelae": [
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "ere",
+            "erese"
+          ],
+          "best_pan_nubian_gloss": "body",
+          "best_pan_nubian_branches": {
+            "mei": "írí",
+            "pnu": "eeri"
+          },
+          "pan_nubian_consensus_sim": 0.9629,
+          "tri_control_consensus_sim": 0.6223,
+          "single_basque_sim": 0.9682,
+          "single_finnish_sim": 0.9682,
+          "null_tri_max_mean": 0.6155,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.002331,
+          "beats_all_controls_and_fdr": false
+        },
+        {
+          "meroitic_stem": "dse",
+          "pos_slot": "NOUN",
+          "royal_freq": 3,
+          "stelae": [
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "dse"
+          ],
+          "best_pan_nubian_gloss": "green, unripe",
+          "best_pan_nubian_branches": {
+            "mei": "tessē",
+            "dgl": "désse",
+            "xnz": "desse",
+            "fia": "dési"
+          },
+          "pan_nubian_consensus_sim": 0.947,
+          "tri_control_consensus_sim": 0.5621,
+          "single_basque_sim": 0.9078,
+          "single_finnish_sim": 0.8759,
+          "null_tri_max_mean": 0.6397,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.002331,
+          "beats_all_controls_and_fdr": true
+        },
+        {
+          "meroitic_stem": "tese",
+          "pos_slot": "NOUN",
+          "royal_freq": 4,
+          "stelae": [
+            "REM 0075",
+            "REM 1003",
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "tese",
+            "teselke"
+          ],
+          "best_pan_nubian_gloss": "green, unripe",
+          "best_pan_nubian_branches": {
+            "mei": "tessē",
+            "dgl": "désse",
+            "xnz": "desse",
+            "fia": "dési"
+          },
+          "pan_nubian_consensus_sim": 0.9366,
+          "tri_control_consensus_sim": 0.576,
+          "single_basque_sim": 0.9524,
+          "single_finnish_sim": 0.8976,
+          "null_tri_max_mean": 0.6086,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.002331,
+          "beats_all_controls_and_fdr": false
+        },
+        {
+          "meroitic_stem": "ter",
+          "pos_slot": "NOUN",
+          "royal_freq": 5,
+          "stelae": [
+            "REM 0094",
+            "REM 0407",
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "ter",
+            "teris",
+            "terise",
+            "terite"
+          ],
+          "best_pan_nubian_gloss": "girl, daughter",
+          "best_pan_nubian_branches": {
+            "xnz": "ter",
+            "mei": "tə̀dí",
+            "pnu": "taar"
+          },
+          "pan_nubian_consensus_sim": 0.9118,
+          "tri_control_consensus_sim": 0.6326,
+          "single_basque_sim": 0.8521,
+          "single_finnish_sim": 0.9085,
+          "null_tri_max_mean": 0.6689,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.002331,
+          "beats_all_controls_and_fdr": true
+        },
+        {
+          "meroitic_stem": "sor",
+          "pos_slot": "NOUN",
+          "royal_freq": 5,
+          "stelae": [
+            "REM 0089",
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "sor",
+            "sorse"
+          ],
+          "best_pan_nubian_gloss": "evening",
+          "best_pan_nubian_branches": {
+            "dgl": "šáare",
+            "xnz": "šáaree",
+            "fia": "šare"
+          },
+          "pan_nubian_consensus_sim": 0.9047,
+          "tri_control_consensus_sim": 0.6406,
+          "single_basque_sim": 0.93,
+          "single_finnish_sim": 0.8226,
+          "null_tri_max_mean": 0.6471,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.002331,
+          "beats_all_controls_and_fdr": false
+        },
+        {
+          "meroitic_stem": "arre",
+          "pos_slot": "NOUN",
+          "royal_freq": 3,
+          "stelae": [
+            "REM 1003",
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "arresese",
+            "arreto"
+          ],
+          "best_pan_nubian_gloss": "wave, waterfall",
+          "best_pan_nubian_branches": {
+            "xnz": "árree",
+            "dgl": "árre",
+            "fia": "aree, ari"
+          },
+          "pan_nubian_consensus_sim": 0.8894,
+          "tri_control_consensus_sim": 0.5976,
+          "single_basque_sim": 0.8782,
+          "single_finnish_sim": 0.8433,
+          "null_tri_max_mean": 0.6013,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.002331,
+          "beats_all_controls_and_fdr": true
+        },
+        {
+          "meroitic_stem": "pide",
+          "pos_slot": "NOUN",
+          "royal_freq": 3,
+          "stelae": [
+            "REM 1003"
+          ],
+          "sample_forms": [
+            "pidelke"
+          ],
+          "best_pan_nubian_gloss": "wadi",
+          "best_pan_nubian_branches": {
+            "mei": "pàadí",
+            "fia": "waadi",
+            "xnz": "wáadi"
+          },
+          "pan_nubian_consensus_sim": 0.8567,
+          "tri_control_consensus_sim": 0.6516,
+          "single_basque_sim": 0.8782,
+          "single_finnish_sim": 0.9179,
+          "null_tri_max_mean": 0.6161,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.002331,
+          "beats_all_controls_and_fdr": false
+        },
+        {
+          "meroitic_stem": "wid",
+          "pos_slot": "NOUN",
+          "royal_freq": 3,
+          "stelae": [
+            "REM 0094",
+            "REM 1044"
+          ],
+          "sample_forms": [
+            "wido"
+          ],
+          "best_pan_nubian_gloss": "distant",
+          "best_pan_nubian_branches": {
+            "fia": "wiir",
+            "dgl": "warri",
+            "xnz": "warri"
+          },
+          "pan_nubian_consensus_sim": 0.8447,
+          "tri_control_consensus_sim": 0.4384,
+          "single_basque_sim": 0.6181,
+          "single_finnish_sim": 0.6868,
+          "null_tri_max_mean": 0.454,
+          "perm_p_vs_tri_null": 0.000999,
+          "bh_q_vs_tri_null": 0.002331,
+          "beats_all_controls_and_fdr": true
+        }
+      ]
+    }
+  },
+  "total_strict_survivors_across_pos": 7
+}

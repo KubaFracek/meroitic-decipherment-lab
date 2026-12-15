@@ -1,0 +1,20 @@
+{
+  "experiment": "exp32_plate6_and_synthesis",
+  "plate6_path": "assets/plate6_wave5_napatan_and_scaling.png",
+  "plate6_bytes": 675675,
+  "wave5_verdict": {
+    "corpus_scaling": "397 -> 428 texts (7068 -> 8110 clean tokens, +14.74%)",
+    "napatan_macro_match": {
+      "REM 1003": 0.7762,
+      "REM 1044": 0.8419,
+      "REM 0094": 0.7734
+    },
+    "napatan_dtw_bh_fdr_passes": 0,
+    "exp29_em_non_ps_validated_tier_b": 0,
+    "exp30_procrustes_v5_auc": 0.6444,
+    "exp30_procrustes_v5_p": 0.01998,
+    "exp31_reader_v5_funerary_ac_pct": 82.24,
+    "exp31_reader_v5_rem1003_complete_490w_ac_pct": 77.76,
+    "exp31_reader_v5_rem0094_complete_234w_ac_pct": 70.94
+  }
+}

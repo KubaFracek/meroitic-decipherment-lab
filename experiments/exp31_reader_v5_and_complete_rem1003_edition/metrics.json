@@ -1,0 +1,367 @@
+{
+  "experiment": "exp31_reader_v5_and_complete_rem1003_edition",
+  "reader_version": "v5_ps_napatan",
+  "strict_blind": true,
+  "benchmarks": {
+    "blind_test_funerary": {
+      "n_non_lacuna_tokens": 1323,
+      "n_clauses": 0,
+      "tier_a_count": 769,
+      "tier_b_count": 0,
+      "tier_c_count": 319,
+      "tier_d_count": 235,
+      "tier_a_pct": 58.13,
+      "tier_ac_pct": 82.24,
+      "ps_verbal_prefix_parsed": 73,
+      "contextual_wsd_tokens": 60,
+      "syntactic_onomastic_tokens": 109,
+      "per_block_resolution": [
+        {
+          "block": 0,
+          "n_tokens": 165,
+          "tier_a_pct": 44.85,
+          "tier_ac_pct": 72.73
+        },
+        {
+          "block": 1,
+          "n_tokens": 165,
+          "tier_a_pct": 58.18,
+          "tier_ac_pct": 84.24
+        },
+        {
+          "block": 2,
+          "n_tokens": 165,
+          "tier_a_pct": 57.58,
+          "tier_ac_pct": 87.88
+        },
+        {
+          "block": 3,
+          "n_tokens": 165,
+          "tier_a_pct": 60.61,
+          "tier_ac_pct": 83.64
+        },
+        {
+          "block": 4,
+          "n_tokens": 165,
+          "tier_a_pct": 66.67,
+          "tier_ac_pct": 85.45
+        },
+        {
+          "block": 5,
+          "n_tokens": 165,
+          "tier_a_pct": 44.85,
+          "tier_ac_pct": 63.64
+        },
+        {
+          "block": 6,
+          "n_tokens": 165,
+          "tier_a_pct": 62.42,
+          "tier_ac_pct": 88.48
+        },
+        {
+          "block": 7,
+          "n_tokens": 168,
+          "tier_a_pct": 69.64,
+          "tier_ac_pct": 91.67
+        }
+      ]
+    },
+    "rem_1003_fhn_complete": {
+      "n_non_lacuna_tokens": 490,
+      "n_clauses": 66,
+      "tier_a_count": 267,
+      "tier_b_count": 0,
+      "tier_c_count": 114,
+      "tier_d_count": 109,
+      "tier_a_pct": 54.49,
+      "tier_ac_pct": 77.76,
+      "ps_verbal_prefix_parsed": 0,
+      "contextual_wsd_tokens": 50,
+      "syntactic_onomastic_tokens": 1,
+      "per_block_resolution": [
+        {
+          "block": 0,
+          "n_tokens": 61,
+          "tier_a_pct": 77.05,
+          "tier_ac_pct": 91.8
+        },
+        {
+          "block": 1,
+          "n_tokens": 61,
+          "tier_a_pct": 62.3,
+          "tier_ac_pct": 86.89
+        },
+        {
+          "block": 2,
+          "n_tokens": 61,
+          "tier_a_pct": 54.1,
+          "tier_ac_pct": 83.61
+        },
+        {
+          "block": 3,
+          "n_tokens": 61,
+          "tier_a_pct": 59.02,
+          "tier_ac_pct": 72.13
+        },
+        {
+          "block": 4,
+          "n_tokens": 61,
+          "tier_a_pct": 36.07,
+          "tier_ac_pct": 70.49
+        },
+        {
+          "block": 5,
+          "n_tokens": 61,
+          "tier_a_pct": 50.82,
+          "tier_ac_pct": 78.69
+        },
+        {
+          "block": 6,
+          "n_tokens": 61,
+          "tier_a_pct": 49.18,
+          "tier_ac_pct": 72.13
+        },
+        {
+          "block": 7,
+          "n_tokens": 63,
+          "tier_a_pct": 47.62,
+          "tier_ac_pct": 66.67
+        }
+      ]
+    },
+    "rem_0094_fhn_complete": {
+      "n_non_lacuna_tokens": 234,
+      "n_clauses": 29,
+      "tier_a_count": 76,
+      "tier_b_count": 0,
+      "tier_c_count": 90,
+      "tier_d_count": 68,
+      "tier_a_pct": 32.48,
+      "tier_ac_pct": 70.94,
+      "ps_verbal_prefix_parsed": 0,
+      "contextual_wsd_tokens": 0,
+      "syntactic_onomastic_tokens": 0,
+      "per_block_resolution": [
+        {
+          "block": 0,
+          "n_tokens": 29,
+          "tier_a_pct": 58.62,
+          "tier_ac_pct": 93.1
+        },
+        {
+          "block": 1,
+          "n_tokens": 29,
+          "tier_a_pct": 44.83,
+          "tier_ac_pct": 89.66
+        },
+        {
+          "block": 2,
+          "n_tokens": 29,
+          "tier_a_pct": 20.69,
+          "tier_ac_pct": 51.72
+        },
+        {
+          "block": 3,
+          "n_tokens": 29,
+          "tier_a_pct": 24.14,
+          "tier_ac_pct": 58.62
+        },
+        {
+          "block": 4,
+          "n_tokens": 29,
+          "tier_a_pct": 24.14,
+          "tier_ac_pct": 62.07
+        },
+        {
+          "block": 5,
+          "n_tokens": 29,
+          "tier_a_pct": 37.93,
+          "tier_ac_pct": 79.31
+        },
+        {
+          "block": 6,
+          "n_tokens": 29,
+          "tier_a_pct": 31.03,
+          "tier_ac_pct": 86.21
+        },
+        {
+          "block": 7,
+          "n_tokens": 31,
+          "tier_a_pct": 19.35,
+          "tier_ac_pct": 48.39
+        }
+      ]
+    },
+    "rem_1044_complete": {
+      "n_non_lacuna_tokens": 722,
+      "n_clauses": 114,
+      "tier_a_count": 302,
+      "tier_b_count": 0,
+      "tier_c_count": 168,
+      "tier_d_count": 252,
+      "tier_a_pct": 41.83,
+      "tier_ac_pct": 65.1,
+      "ps_verbal_prefix_parsed": 0,
+      "contextual_wsd_tokens": 60,
+      "syntactic_onomastic_tokens": 2,
+      "per_block_resolution": [
+        {
+          "block": 0,
+          "n_tokens": 90,
+          "tier_a_pct": 50.0,
+          "tier_ac_pct": 78.89
+        },
+        {
+          "block": 1,
+          "n_tokens": 90,
+          "tier_a_pct": 43.33,
+          "tier_ac_pct": 66.67
+        },
+        {
+          "block": 2,
+          "n_tokens": 90,
+          "tier_a_pct": 42.22,
+          "tier_ac_pct": 63.33
+        },
+        {
+          "block": 3,
+          "n_tokens": 90,
+          "tier_a_pct": 37.78,
+          "tier_ac_pct": 61.11
+        },
+        {
+          "block": 4,
+          "n_tokens": 90,
+          "tier_a_pct": 34.44,
+          "tier_ac_pct": 56.67
+        },
+        {
+          "block": 5,
+          "n_tokens": 90,
+          "tier_a_pct": 41.11,
+          "tier_ac_pct": 60.0
+        },
+        {
+          "block": 6,
+          "n_tokens": 90,
+          "tier_a_pct": 40.0,
+          "tier_ac_pct": 66.67
+        },
+        {
+          "block": 7,
+          "n_tokens": 92,
+          "tier_a_pct": 45.65,
+          "tier_ac_pct": 67.39
+        }
+      ]
+    }
+  },
+  "ps_verbal_prefix_tokens_parsed_total": 73,
+  "ps_verbal_prefix_samples": [
+    {
+      "token": "psixrkte",
+      "morph": "ps-ixrk-te",
+      "gloss": "V.CAUS-[?]-LOC"
+    },
+    {
+      "token": "psokte",
+      "morph": "ps-ok-te",
+      "gloss": "V.CAUS-[?]-LOC"
+    },
+    {
+      "token": "pstx",
+      "morph": "ps-tx",
+      "gloss": "V.CAUS-[?]"
+    },
+    {
+      "token": "psohte",
+      "morph": "ps-oh-te",
+      "gloss": "V.CAUS-[?]-LOC"
+    },
+    {
+      "token": "psoho",
+      "morph": "ps-oh-o",
+      "gloss": "V.CAUS-[?]-PRED"
+    },
+    {
+      "token": "psoxekete",
+      "morph": "ps-o-xe-ke-te",
+      "gloss": "V.CAUS-[?]-V.BEN-ABL/ALL-LOC"
+    },
+    {
+      "token": "psihte",
+      "morph": "ps-ih-te",
+      "gloss": "V.CAUS-[?]-LOC"
+    },
+    {
+      "token": "psixrkte",
+      "morph": "ps-ixrk-te",
+      "gloss": "V.CAUS-[?]-LOC"
+    },
+    {
+      "token": "psixr",
+      "morph": "ps-ixr",
+      "gloss": "V.CAUS-[?]"
+    },
+    {
+      "token": "psihte",
+      "morph": "ps-ih-te",
+      "gloss": "V.CAUS-[?]-LOC"
+    },
+    {
+      "token": "psoh",
+      "morph": "ps-oh",
+      "gloss": "V.CAUS-[?]"
+    },
+    {
+      "token": "psobrkte",
+      "morph": "ps-obrk-te",
+      "gloss": "V.CAUS-[?]-LOC"
+    },
+    {
+      "token": "psmte",
+      "morph": "ps-m-te",
+      "gloss": "V.CAUS-[?]-LOC"
+    },
+    {
+      "token": "psohetese",
+      "morph": "ps-o-he-te-se",
+      "gloss": "V.CAUS-[?]-V.BEN-LOC-GEN"
+    },
+    {
+      "token": "psolketese",
+      "morph": "ps-ol-ke-te-se",
+      "gloss": "V.CAUS-[?]-ABL/ALL-LOC-GEN"
+    },
+    {
+      "token": "psimte",
+      "morph": "ps-im-te",
+      "gloss": "V.CAUS-[?]-LOC"
+    },
+    {
+      "token": "psixrketoo",
+      "morph": "ps-ixr-ke-to-o",
+      "gloss": "V.CAUS-[?]-ABL/ALL-V/LOC-PRED"
+    },
+    {
+      "token": "psom",
+      "morph": "ps-om",
+      "gloss": "V.CAUS-[?]"
+    },
+    {
+      "token": "psohte",
+      "morph": "ps-oh-te",
+      "gloss": "V.CAUS-[?]-LOC"
+    },
+    {
+      "token": "psihte",
+      "morph": "ps-ih-te",
+      "gloss": "V.CAUS-[?]-LOC"
+    }
+  ],
+  "editions_generated": [
+    "readable_editions_v5/rem_1003_complete_490w_v5.md",
+    "readable_editions_v5/rem_0094_complete_234w_v5.md",
+    "readable_editions_v5/rem_1044_opening_150w_v5.md"
+  ]
+}

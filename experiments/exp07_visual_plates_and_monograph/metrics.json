@@ -1,0 +1,9 @@
+{
+  "experiment": "exp07_visual_plates_and_monograph",
+  "font": "assets\\NotoSansMeroitic-Regular.ttf",
+  "font_license": "SIL Open Font License 1.1",
+  "plates": [
+    "assets\\plate1_meroitic_script_primer_and_morphology.png",
+    "assets\\plate2_blind_nes_validation_and_royal_frontier.png"
+  ]
+}

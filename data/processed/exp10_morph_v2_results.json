@@ -1,0 +1,310 @@
+{
+  "experiment": "exp10_prefix_compound_allograph_parser",
+  "seed": 20261215,
+  "split_summaries": {
+    "explore_train": {
+      "n_tokens": 3974,
+      "counts": {
+        "morph_suffix_only": 1389,
+        "bare_unknown": 688,
+        "numeral": 126,
+        "variant_confirmed": 127,
+        "exact_confirmed": 1587,
+        "prefix_root_confirmed": 21,
+        "compound_anchored": 36
+      },
+      "wave1_exact_share": 0.4311,
+      "wave2_lexically_anchored_share": 0.4774,
+      "wave2_gain_pct_points": 4.63,
+      "morph_parsed_only_share": 0.3495,
+      "bare_unresolved_share": 0.1731,
+      "unlocked_examples": {
+        "variant_confirmed": [
+          "li -> DET",
+          "ke -> ABL/ALL",
+          "lw -> DET.COP",
+          "te -> LOC",
+          "se -> GEN",
+          "lo -> DET.COP",
+          "psxrke -> give/present (benediction verb)-ABL/ALL",
+          "psxrkete -> give/present (benediction verb)-V.IMP",
+          "pwri -> life / vital force-VOC",
+          "lb -> DET.PL",
+          "leb -> DET.PL",
+          "sore -> Osiris (var. sore)",
+          "psxr -> give/present (benediction verb)",
+          "psxrketese -> give/present (benediction verb)-V.IMP-GEN",
+          "ytmdelowi -> maternal junior relative-DET.COP"
+        ],
+        "prefix_root_confirmed": [
+          "mkedokeli -> NOM/NEG-kill-PRED-ABL/ALL-DET",
+          "ptrekete -> V.BEN/IMP-offer-V.IMP",
+          "mkedekel -> NOM/NEG-kill-ABL/ALL-DET",
+          "psdk -> V.BEN/IMP-journey",
+          "pqorleb -> V.BEN/IMP-ruler-DET.PL",
+          "mnpt -> NOM/NEG-Napata",
+          "tewide -> V/REL-brother",
+          "pqorl -> V.BEN/IMP-ruler-DET",
+          "mnpti -> NOM/NEG-Napata-VOC"
+        ],
+        "compound_anchored": [
+          "amnisxetoqo -> (Amun+[?])-PRED",
+          "qoresemle -> (ruler+[?])-DET",
+          "tedxelebkwi -> (born of+[?])-COP",
+          "terikelebkwi -> (begotten by+[?])-COP",
+          "yetmdelebkwi -> (maternal relative+[?])-COP",
+          "amnitnide -> (Amun+[?])",
+          "qoreneqoriselowi -> (royal scribe+[?])-VOC-GEN-DET.COP",
+          "pesetoddokr -> (viceroy+[?])",
+          "yetmdeqese -> (maternal relative+[?])-GEN",
+          "metelyetmdelowi -> ([?]+maternal relative)-DET.COP",
+          "qoresemleb -> (ruler+[?])-DET.PL",
+          "apoteye -> (envoy+[?])",
+          "akinetelebkwi -> (Lower Nubia+[?])-COP",
+          "qoredeklo -> (ruler+[?])-DET.COP",
+          "qoretkrqewi -> (ruler+[?])-COP"
+        ]
+      }
+    },
+    "blind_test_funerary": {
+      "n_tokens": 1323,
+      "counts": {
+        "bare_unknown": 297,
+        "morph_suffix_only": 431,
+        "variant_confirmed": 44,
+        "exact_confirmed": 526,
+        "compound_anchored": 13,
+        "numeral": 11,
+        "prefix_root_confirmed": 1
+      },
+      "wave1_exact_share": 0.4059,
+      "wave2_lexically_anchored_share": 0.4497,
+      "wave2_gain_pct_points": 4.38,
+      "morph_parsed_only_share": 0.3258,
+      "bare_unresolved_share": 0.2245,
+      "unlocked_examples": {
+        "variant_confirmed": [
+          "li -> DET",
+          "ke -> ABL/ALL",
+          "lw -> DET.COP",
+          "te -> LOC",
+          "se -> GEN",
+          "psxrkete -> give/present (benediction verb)-V.IMP",
+          "xrpxl -> governor/admin stem-DET",
+          "psxr -> give/present (benediction verb)",
+          "lo -> DET.COP",
+          "sore -> Osiris (var. sore)",
+          "lowi -> DET.COP",
+          "trikelo -> begotten by (father)-DET.COP",
+          "sorei -> Osiris (var. sore)-VOC"
+        ],
+        "compound_anchored": [
+          "apotelh -> (envoy+great)",
+          "apotelw -> (envoy+[?])",
+          "pesetolityetmdelo -> (viceroy+[?])-DET.COP",
+          "qoredeklo -> (ruler+[?])-DET.COP",
+          "qorenelhlo -> (royal scribe+[?])-DET.COP",
+          "bedewiteliselo -> (Meroe+[?])-DET-GEN-DET.COP",
+          "tedxelebkwi -> (born of+[?])-COP",
+          "tedxelow -> (born of+[?])",
+          "yetmdeqebltowi -> (maternal relative+[?])-DET-V/LOC-COP",
+          "qoremnyeqowi -> (ruler+[?])-PRED-COP",
+          "qorenelh -> (royal scribe+[?])",
+          "qoreqoyeqosi -> (ruler+[?])-PRED-GEN-VOC"
+        ],
+        "prefix_root_confirmed": [
+          "tesye -> V/REL-Sai (island)"
+        ]
+      }
+    },
+    "blind_test_royal": {
+      "n_tokens": 1771,
+      "counts": {
+        "exact_confirmed": 481,
+        "morph_suffix_only": 579,
+        "bare_unknown": 544,
+        "prefix_root_confirmed": 9,
+        "variant_confirmed": 96,
+        "compound_anchored": 8,
+        "numeral": 54
+      },
+      "wave1_exact_share": 0.3021,
+      "wave2_lexically_anchored_share": 0.3659,
+      "wave2_gain_pct_points": 6.38,
+      "morph_parsed_only_share": 0.3269,
+      "bare_unresolved_share": 0.3072,
+      "unlocked_examples": {
+        "prefix_root_confirmed": [
+          "mkedkel -> NOM/NEG-kill-ABL/ALL-DET",
+          "pwide -> V.BEN/IMP-brother",
+          "yetre -> V.3SG/PREF-offer",
+          "yekedi -> V.3SG/PREF-kill-VOC",
+          "yeked -> V.3SG/PREF-kill",
+          "mkedo -> NOM/NEG-kill-PRED"
+        ],
+        "variant_confirmed": [
+          "lb -> DET.PL",
+          "te -> LOC",
+          "se -> GEN",
+          "ke -> ABL/ALL",
+          "li -> DET",
+          "xrmdoye -> King Kharamadoye",
+          "lw -> DET.COP",
+          "pilqoyte -> Philae (var. pilqoy)-LOC",
+          "simlok -> wife/consort-SUF",
+          "lo -> DET.COP",
+          "amnirense -> Queen Amanirenas (theophoric amni-)-GEN",
+          "kdweli -> queen mother (Kandake, var. kdwe)-DET",
+          "akinidd -> Prince Akinidad (toponymic akine-)",
+          "armeyoseli -> Rome / Roman (var. armey)-PRED-GEN-DET",
+          "xrpxl -> governor/admin stem-DET"
+        ],
+        "compound_anchored": [
+          "qoresem -> (ruler+[?])",
+          "qorelh -> (ruler+great)",
+          "qorelik -> (ruler+[?])",
+          "xrpxelw -> (governor+[?])",
+          "apotebese -> (envoy+[?])-GEN",
+          "kdiselw -> (sister+[?])",
+          "qorebki -> (ruler+[?])-VOC"
+        ]
+      }
+    }
+  },
+  "royal_stelae_summaries": {
+    "REM 1003": {
+      "n_tokens": 340,
+      "counts": {
+        "variant_confirmed": 12,
+        "exact_confirmed": 112,
+        "morph_suffix_only": 128,
+        "compound_anchored": 5,
+        "bare_unknown": 69,
+        "prefix_root_confirmed": 4,
+        "numeral": 10
+      },
+      "wave1_exact_share": 0.3588,
+      "wave2_lexically_anchored_share": 0.4206,
+      "wave2_gain_pct_points": 6.18,
+      "morph_parsed_only_share": 0.3765,
+      "bare_unresolved_share": 0.2029,
+      "unlocked_examples": {
+        "variant_confirmed": [
+          "amnirense -> Queen Amanirenas (theophoric amni-)-GEN",
+          "kdweli -> queen mother (Kandake, var. kdwe)-DET",
+          "akinidd -> Prince Akinidad (toponymic akine-)",
+          "armeyoseli -> Rome / Roman (var. armey)-PRED-GEN-DET",
+          "xrpxl -> governor/admin stem-DET",
+          "armeyselxe -> Rome / Roman (var. armey)-GEN-DET-V.BEN",
+          "xrpx -> governor/admin stem",
+          "xrpxi -> governor/admin stem-VOC",
+          "xrpxlke -> governor/admin stem-DET-ABL"
+        ],
+        "compound_anchored": [
+          "xrpxelw -> (governor+[?])",
+          "apotebese -> (envoy+[?])-GEN",
+          "kdiselw -> (sister+[?])",
+          "qorebki -> (ruler+[?])-VOC"
+        ],
+        "prefix_root_confirmed": [
+          "yekedi -> V.3SG/PREF-kill-VOC",
+          "yeked -> V.3SG/PREF-kill"
+        ]
+      }
+    },
+    "REM 1044": {
+      "n_tokens": 722,
+      "counts": {
+        "exact_confirmed": 188,
+        "morph_suffix_only": 180,
+        "bare_unknown": 257,
+        "variant_confirmed": 61,
+        "numeral": 35,
+        "prefix_root_confirmed": 1
+      },
+      "wave1_exact_share": 0.3089,
+      "wave2_lexically_anchored_share": 0.3947,
+      "wave2_gain_pct_points": 8.59,
+      "morph_parsed_only_share": 0.2493,
+      "bare_unresolved_share": 0.356,
+      "unlocked_examples": {
+        "variant_confirmed": [
+          "lw -> DET.COP",
+          "te -> LOC",
+          "li -> DET",
+          "leb -> DET.PL",
+          "ke -> ABL/ALL",
+          "xrpx -> governor/admin stem",
+          "lo -> DET.COP",
+          "kwi -> COP",
+          "se -> GEN"
+        ],
+        "prefix_root_confirmed": [
+          "mkedo -> NOM/NEG-kill-PRED"
+        ]
+      }
+    },
+    "REM 0094": {
+      "n_tokens": 226,
+      "counts": {
+        "variant_confirmed": 11,
+        "exact_confirmed": 40,
+        "morph_suffix_only": 96,
+        "bare_unknown": 74,
+        "compound_anchored": 2,
+        "numeral": 3
+      },
+      "wave1_exact_share": 0.1903,
+      "wave2_lexically_anchored_share": 0.2478,
+      "wave2_gain_pct_points": 5.75,
+      "morph_parsed_only_share": 0.4248,
+      "bare_unresolved_share": 0.3274,
+      "unlocked_examples": {
+        "variant_confirmed": [
+          "xrmdoye -> King Kharamadoye",
+          "lw -> DET.COP",
+          "se -> GEN",
+          "pilqoyte -> Philae (var. pilqoy)-LOC",
+          "simlok -> wife/consort-SUF",
+          "te -> LOC"
+        ],
+        "compound_anchored": [
+          "qorelh -> (ruler+great)",
+          "qorelik -> (ruler+[?])"
+        ]
+      }
+    }
+  },
+  "false_positive_negative_controls": {
+    "basque_ud": {
+      "n_control_types": 1000,
+      "false_positive_anchor_rate": 0.016,
+      "meroitic_blind_royal_anchor_rate": 0.2151,
+      "enrichment_ratio": 13.45,
+      "diff": 0.1991,
+      "perm_p": 0.000999,
+      "bh_q": 0.000999,
+      "passes_bh_fdr_005": true
+    },
+    "finnish_ud": {
+      "n_control_types": 1000,
+      "false_positive_anchor_rate": 0.004,
+      "meroitic_blind_royal_anchor_rate": 0.2151,
+      "enrichment_ratio": 53.78,
+      "diff": 0.2111,
+      "perm_p": 0.000999,
+      "bh_q": 0.000999,
+      "passes_bh_fdr_005": true
+    },
+    "swahili_ud": {
+      "n_control_types": 210,
+      "false_positive_anchor_rate": 0.0,
+      "meroitic_blind_royal_anchor_rate": 0.2151,
+      "enrichment_ratio": 215135.14,
+      "diff": 0.2151,
+      "perm_p": 0.000999,
+      "bh_q": 0.000999,
+      "passes_bh_fdr_005": true
+    }
+  }
+}

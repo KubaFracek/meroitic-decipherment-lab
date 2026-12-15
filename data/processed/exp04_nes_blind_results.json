@@ -1,0 +1,950 @@
+{
+  "experiment": "exp04_nes_old_nubian_blind_test",
+  "seed": 20261215,
+  "data_sources": {
+    "cnd_old_nubian_entries": 482,
+    "cnd_proto_nubian_entries": 213,
+    "asjp_nes_entries": 875,
+    "basque_ud_bdt_lemmas": 3000,
+    "finnish_ud_tdt_lemmas": 3000
+  },
+  "test1_semantic_core_vocabulary": {
+    "old_nubian_cnd": {
+      "n_concepts": 24,
+      "observed_mean_similarity": 0.1896,
+      "null_mean_similarity": 0.1935,
+      "effect_delta": -0.0039,
+      "z_score": -0.318,
+      "top3_retrieval_rate": 0.125,
+      "perm_p_value": 0.606394,
+      "top_aligned_pairs": [
+        {
+          "meroitic": "qore",
+          "concept": "king/ruler",
+          "target_best": "ourou",
+          "n_target_forms": 2,
+          "mean_concept_sim": 0.3369,
+          "best_form_sim": 0.4884
+        },
+        {
+          "meroitic": "mlo",
+          "concept": "good",
+          "target_best": "milil",
+          "n_target_forms": 8,
+          "mean_concept_sim": 0.3234,
+          "best_form_sim": 0.8086
+        },
+        {
+          "meroitic": "ato",
+          "concept": "water",
+          "target_best": "outti",
+          "n_target_forms": 9,
+          "mean_concept_sim": 0.2991,
+          "best_form_sim": 0.7918
+        },
+        {
+          "meroitic": "terike",
+          "concept": "beget/bear",
+          "target_best": "arak",
+          "n_target_forms": 11,
+          "mean_concept_sim": 0.2716,
+          "best_form_sim": 0.6319
+        },
+        {
+          "meroitic": "ar",
+          "concept": "boy/child",
+          "target_best": "ŋar",
+          "n_target_forms": 10,
+          "mean_concept_sim": 0.2676,
+          "best_form_sim": 0.5583
+        },
+        {
+          "meroitic": "abr",
+          "concept": "man",
+          "target_best": "eit, pl ei",
+          "n_target_forms": 5,
+          "mean_concept_sim": 0.2674,
+          "best_form_sim": 0.4143
+        },
+        {
+          "meroitic": "kdi",
+          "concept": "woman",
+          "target_best": "ektou",
+          "n_target_forms": 6,
+          "mean_concept_sim": 0.2425,
+          "best_form_sim": 0.5716
+        },
+        {
+          "meroitic": "ked",
+          "concept": "kill/slay",
+          "target_best": "tojj",
+          "n_target_forms": 3,
+          "mean_concept_sim": 0.2413,
+          "best_form_sim": 0.373
+        },
+        {
+          "meroitic": "to",
+          "concept": "earth/land",
+          "target_best": "arti",
+          "n_target_forms": 4,
+          "mean_concept_sim": 0.2352,
+          "best_form_sim": 0.4357
+        },
+        {
+          "meroitic": "ste",
+          "concept": "mother",
+          "target_best": "eiten",
+          "n_target_forms": 4,
+          "mean_concept_sim": 0.206,
+          "best_form_sim": 0.3242
+        }
+      ],
+      "bh_q_value": 0.606394,
+      "passes_bh_fdr_005": false
+    },
+    "proto_nile_nubian_cnd": {
+      "n_concepts": 24,
+      "observed_mean_similarity": 0.2345,
+      "null_mean_similarity": 0.2039,
+      "effect_delta": 0.0306,
+      "z_score": 2.608,
+      "top3_retrieval_rate": 0.3333,
+      "perm_p_value": 0.004995,
+      "top_aligned_pairs": [
+        {
+          "meroitic": "qore",
+          "concept": "king/ruler",
+          "target_best": "uru",
+          "n_target_forms": 3,
+          "mean_concept_sim": 0.4478,
+          "best_form_sim": 0.5157
+        },
+        {
+          "meroitic": "kdi",
+          "concept": "woman",
+          "target_best": "karri",
+          "n_target_forms": 15,
+          "mean_concept_sim": 0.3891,
+          "best_form_sim": 0.7184
+        },
+        {
+          "meroitic": "t",
+          "concept": "give",
+          "target_best": "tir",
+          "n_target_forms": 4,
+          "mean_concept_sim": 0.3092,
+          "best_form_sim": 0.4417
+        },
+        {
+          "meroitic": "are",
+          "concept": "take/give",
+          "target_best": "aar",
+          "n_target_forms": 23,
+          "mean_concept_sim": 0.308,
+          "best_form_sim": 0.8833
+        },
+        {
+          "meroitic": "terike",
+          "concept": "beget/bear",
+          "target_best": "téeri",
+          "n_target_forms": 25,
+          "mean_concept_sim": 0.3047,
+          "best_form_sim": 0.6667
+        },
+        {
+          "meroitic": "wide",
+          "concept": "brother",
+          "target_best": "wer",
+          "n_target_forms": 23,
+          "mean_concept_sim": 0.2926,
+          "best_form_sim": 0.7069
+        },
+        {
+          "meroitic": "yer",
+          "concept": "milk/river",
+          "target_best": "jur",
+          "n_target_forms": 15,
+          "mean_concept_sim": 0.2878,
+          "best_form_sim": 0.6936
+        },
+        {
+          "meroitic": "ato",
+          "concept": "water",
+          "target_best": "uti",
+          "n_target_forms": 19,
+          "mean_concept_sim": 0.2834,
+          "best_form_sim": 0.8348
+        },
+        {
+          "meroitic": "abr",
+          "concept": "man",
+          "target_best": "kur",
+          "n_target_forms": 20,
+          "mean_concept_sim": 0.281,
+          "best_form_sim": 0.4497
+        },
+        {
+          "meroitic": "mlo",
+          "concept": "good",
+          "target_best": "milli",
+          "n_target_forms": 9,
+          "mean_concept_sim": 0.2799,
+          "best_form_sim": 0.8482
+        }
+      ],
+      "bh_q_value": 0.024975,
+      "passes_bh_fdr_005": true
+    },
+    "wider_nes_asjp_nara_taman_nyimang": {
+      "n_concepts": 19,
+      "observed_mean_similarity": 0.2072,
+      "null_mean_similarity": 0.1903,
+      "effect_delta": 0.0168,
+      "z_score": 0.916,
+      "top3_retrieval_rate": 0.2632,
+      "perm_p_value": 0.184815,
+      "top_aligned_pairs": [
+        {
+          "meroitic": "terike",
+          "concept": "beget/bear",
+          "target_best": "terab",
+          "n_target_forms": 3,
+          "mean_concept_sim": 0.482,
+          "best_form_sim": 0.6494
+        },
+        {
+          "meroitic": "kdi",
+          "concept": "woman",
+          "target_best": "kiri",
+          "n_target_forms": 8,
+          "mean_concept_sim": 0.3784,
+          "best_form_sim": 0.7184
+        },
+        {
+          "meroitic": "tedxe",
+          "concept": "bear/born",
+          "target_best": "tege",
+          "n_target_forms": 4,
+          "mean_concept_sim": 0.3333,
+          "best_form_sim": 0.4749
+        },
+        {
+          "meroitic": "t",
+          "concept": "give",
+          "target_best": "teg",
+          "n_target_forms": 4,
+          "mean_concept_sim": 0.3199,
+          "best_form_sim": 0.4417
+        },
+        {
+          "meroitic": "yer",
+          "concept": "milk/river",
+          "target_best": "li",
+          "n_target_forms": 5,
+          "mean_concept_sim": 0.2845,
+          "best_form_sim": 0.4632
+        },
+        {
+          "meroitic": "abr",
+          "concept": "man",
+          "target_best": "agwor",
+          "n_target_forms": 9,
+          "mean_concept_sim": 0.2601,
+          "best_form_sim": 0.4722
+        },
+        {
+          "meroitic": "tk",
+          "concept": "love/respect",
+          "target_best": "tele",
+          "n_target_forms": 8,
+          "mean_concept_sim": 0.2059,
+          "best_form_sim": 0.3565
+        },
+        {
+          "meroitic": "sxe",
+          "concept": "small/child",
+          "target_best": "sin",
+          "n_target_forms": 3,
+          "mean_concept_sim": 0.1892,
+          "best_form_sim": 0.3315
+        },
+        {
+          "meroitic": "mlo",
+          "concept": "good",
+          "target_best": "keru",
+          "n_target_forms": 3,
+          "mean_concept_sim": 0.1877,
+          "best_form_sim": 0.4308
+        },
+        {
+          "meroitic": "lh",
+          "concept": "big/great",
+          "target_best": "dia",
+          "n_target_forms": 3,
+          "mean_concept_sim": 0.1818,
+          "best_form_sim": 0.2151
+        }
+      ],
+      "bh_q_value": 0.462038,
+      "passes_bh_fdr_005": false
+    },
+    "control_basque_ud": {
+      "n_concepts": 24,
+      "observed_mean_similarity": 0.2055,
+      "null_mean_similarity": 0.1969,
+      "effect_delta": 0.0086,
+      "z_score": 0.301,
+      "top3_retrieval_rate": 0.125,
+      "perm_p_value": 0.363636,
+      "top_aligned_pairs": [
+        {
+          "meroitic": "sxe",
+          "concept": "small/child",
+          "target_best": "txiki",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.5583,
+          "best_form_sim": 0.5583
+        },
+        {
+          "meroitic": "ar",
+          "concept": "boy/child",
+          "target_best": "haur",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.5,
+          "best_form_sim": 0.5
+        },
+        {
+          "meroitic": "terike",
+          "concept": "beget/bear",
+          "target_best": "sortu",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.4674,
+          "best_form_sim": 0.4674
+        },
+        {
+          "meroitic": "ked",
+          "concept": "kill/slay",
+          "target_best": "hil",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.4544,
+          "best_form_sim": 0.4544
+        },
+        {
+          "meroitic": "k",
+          "concept": "bring/go",
+          "target_best": "ekarri",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.395,
+          "best_form_sim": 0.395
+        },
+        {
+          "meroitic": "mk",
+          "concept": "god",
+          "target_best": "jainko",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.3212,
+          "best_form_sim": 0.3212
+        },
+        {
+          "meroitic": "kdi",
+          "concept": "woman",
+          "target_best": "emakume",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.3033,
+          "best_form_sim": 0.3033
+        },
+        {
+          "meroitic": "tedxe",
+          "concept": "bear/born",
+          "target_best": "jaio",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.2474,
+          "best_form_sim": 0.2474
+        },
+        {
+          "meroitic": "wide",
+          "concept": "brother",
+          "target_best": "anai",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.2406,
+          "best_form_sim": 0.2406
+        },
+        {
+          "meroitic": "to",
+          "concept": "earth/land",
+          "target_best": "lur",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.1812,
+          "best_form_sim": 0.1812
+        }
+      ],
+      "bh_q_value": 0.48951,
+      "passes_bh_fdr_005": false
+    },
+    "control_finnish_ud": {
+      "n_concepts": 24,
+      "observed_mean_similarity": 0.2076,
+      "null_mean_similarity": 0.2012,
+      "effect_delta": 0.0064,
+      "z_score": 0.245,
+      "top3_retrieval_rate": 0.125,
+      "perm_p_value": 0.391608,
+      "top_aligned_pairs": [
+        {
+          "meroitic": "ste",
+          "concept": "mother",
+          "target_best": "aiti",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.4832,
+          "best_form_sim": 0.4832
+        },
+        {
+          "meroitic": "t",
+          "concept": "give",
+          "target_best": "antaa",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.4125,
+          "best_form_sim": 0.4125
+        },
+        {
+          "meroitic": "yireqe",
+          "concept": "south",
+          "target_best": "etela",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.3993,
+          "best_form_sim": 0.3993
+        },
+        {
+          "meroitic": "wide",
+          "concept": "brother",
+          "target_best": "veli",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.3984,
+          "best_form_sim": 0.3984
+        },
+        {
+          "meroitic": "ar",
+          "concept": "boy/child",
+          "target_best": "lapsi",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.2949,
+          "best_form_sim": 0.2949
+        },
+        {
+          "meroitic": "terike",
+          "concept": "beget/bear",
+          "target_best": "synnyttaa",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.2807,
+          "best_form_sim": 0.2807
+        },
+        {
+          "meroitic": "ato",
+          "concept": "water",
+          "target_best": "vesi",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.2593,
+          "best_form_sim": 0.2593
+        },
+        {
+          "meroitic": "tk",
+          "concept": "love/respect",
+          "target_best": "rakastaa",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.2482,
+          "best_form_sim": 0.2482
+        },
+        {
+          "meroitic": "tedxe",
+          "concept": "bear/born",
+          "target_best": "syntya",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.2422,
+          "best_form_sim": 0.2422
+        },
+        {
+          "meroitic": "mk",
+          "concept": "god",
+          "target_best": "jumala",
+          "n_target_forms": 1,
+          "mean_concept_sim": 0.241,
+          "best_form_sim": 0.241
+        }
+      ],
+      "bh_q_value": 0.48951,
+      "passes_bh_fdr_005": false
+    }
+  },
+  "test2_grammatical_suffix_alignment": {
+    "old_nubian": {
+      "n_morphemes": 7,
+      "observed_mean_similarity": 0.4067,
+      "null_mean_similarity": 0.2018,
+      "effect_delta": 0.2049,
+      "perm_p_value": 0.015984,
+      "bh_q_value": 0.047952,
+      "passes_bh_fdr_005": true
+    },
+    "basque": {
+      "n_morphemes": 7,
+      "observed_mean_similarity": 0.2031,
+      "null_mean_similarity": 0.232,
+      "effect_delta": -0.0289,
+      "perm_p_value": 0.689311,
+      "bh_q_value": 0.689311,
+      "passes_bh_fdr_005": false
+    },
+    "finnish": {
+      "n_morphemes": 7,
+      "observed_mean_similarity": 0.2365,
+      "null_mean_similarity": 0.1922,
+      "effect_delta": 0.0443,
+      "perm_p_value": 0.242757,
+      "bh_q_value": 0.364136,
+      "passes_bh_fdr_005": false
+    }
+  },
+  "test3_blind_royal_unknown_stems": {
+    "n_unknown_royal_stems_freq3plus": 81,
+    "matched_lexicon_size_per_language": 422,
+    "global_old_nubian_vs_basque": {
+      "mean_a": 0.7268,
+      "mean_b": 0.7361,
+      "mean_diff": -0.0094,
+      "perm_p_value": 0.786214,
+      "bh_q_value": 0.856144
+    },
+    "global_old_nubian_vs_finnish": {
+      "mean_a": 0.7268,
+      "mean_b": 0.7412,
+      "mean_diff": -0.0144,
+      "perm_p_value": 0.856144,
+      "bh_q_value": 0.856144
+    },
+    "global_negative_control_gate_passed": false,
+    "n_validated_blind_cognates": 0,
+    "n_raw_phonetic_lookalikes_before_global_gate": 16,
+    "validated_blind_cognates": [],
+    "raw_phonetic_lookalikes_rejected_by_global_gate": [
+      {
+        "meroitic_stem": "sor",
+        "royal_freq": 6,
+        "stelae": [
+          "REM 0089",
+          "REM 1044"
+        ],
+        "attested_forms": [
+          "sor",
+          "soreyi",
+          "sorse"
+        ],
+        "best_old_nubian_form": "sor",
+        "best_old_nubian_gloss": "writing, book",
+        "old_nubian_sim": 1.0,
+        "basque_control_sim": 0.9125,
+        "finnish_control_sim": 0.9052,
+        "null_max_mean": 0.893,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "ado",
+        "royal_freq": 4,
+        "stelae": [
+          "REM 0094",
+          "REM 1044"
+        ],
+        "attested_forms": [
+          "ado",
+          "adose"
+        ],
+        "best_old_nubian_form": "adō",
+        "best_old_nubian_gloss": "twenty",
+        "old_nubian_sim": 1.0,
+        "basque_control_sim": 0.8496,
+        "finnish_control_sim": 0.8252,
+        "null_max_mean": 0.7678,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "pede",
+        "royal_freq": 4,
+        "stelae": [
+          "REM 0407",
+          "REM 0408",
+          "REM 0409",
+          "REM 0410"
+        ],
+        "attested_forms": [
+          "pedemk"
+        ],
+        "best_old_nubian_form": "pede",
+        "best_old_nubian_gloss": "harsh",
+        "old_nubian_sim": 1.0,
+        "basque_control_sim": 0.7847,
+        "finnish_control_sim": 0.7202,
+        "null_max_mean": 0.7829,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "dol",
+        "royal_freq": 3,
+        "stelae": [
+          "REM 0094"
+        ],
+        "attested_forms": [
+          "dole",
+          "dolk"
+        ],
+        "best_old_nubian_form": "doll",
+        "best_old_nubian_gloss": "to wish, want, need (pass.)",
+        "old_nubian_sim": 1.0,
+        "basque_control_sim": 0.9125,
+        "finnish_control_sim": 0.7184,
+        "null_max_mean": 0.8596,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "pide",
+        "royal_freq": 3,
+        "stelae": [
+          "REM 1003"
+        ],
+        "attested_forms": [
+          "pidelke"
+        ],
+        "best_old_nubian_form": "pede",
+        "best_old_nubian_gloss": "harsh",
+        "old_nubian_sim": 0.9885,
+        "basque_control_sim": 0.775,
+        "finnish_control_sim": 0.7176,
+        "null_max_mean": 0.7836,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "kek",
+        "royal_freq": 5,
+        "stelae": [
+          "REM 1044"
+        ],
+        "attested_forms": [
+          "kek"
+        ],
+        "best_old_nubian_form": "kak",
+        "best_old_nubian_gloss": "to bear",
+        "old_nubian_sim": 0.9717,
+        "basque_control_sim": 0.7667,
+        "finnish_control_sim": 0.86,
+        "null_max_mean": 0.8149,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "pen",
+        "royal_freq": 4,
+        "stelae": [
+          "REM 0089",
+          "REM 0094"
+        ],
+        "attested_forms": [
+          "penn"
+        ],
+        "best_old_nubian_form": "paññ",
+        "best_old_nubian_gloss": "to be hungry",
+        "old_nubian_sim": 0.9717,
+        "basque_control_sim": 0.9125,
+        "finnish_control_sim": 0.8913,
+        "null_max_mean": 0.8434,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "tep",
+        "royal_freq": 3,
+        "stelae": [
+          "REM 0094"
+        ],
+        "attested_forms": [
+          "tepke"
+        ],
+        "best_old_nubian_form": "tapp",
+        "best_old_nubian_gloss": "to touch",
+        "old_nubian_sim": 0.9717,
+        "basque_control_sim": 0.901,
+        "finnish_control_sim": 0.7179,
+        "null_max_mean": 0.8018,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "mde",
+        "royal_freq": 8,
+        "stelae": [
+          "REM 0034",
+          "REM 0094",
+          "REM 1003",
+          "REM 1044"
+        ],
+        "attested_forms": [
+          "mdesel",
+          "mdese",
+          "mdewi",
+          "mde"
+        ],
+        "best_old_nubian_form": "made",
+        "best_old_nubian_gloss": "dura, millet, pre-nubian",
+        "old_nubian_sim": 0.9125,
+        "basque_control_sim": 0.848,
+        "finnish_control_sim": 0.7069,
+        "null_max_mean": 0.7473,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "ede",
+        "royal_freq": 4,
+        "stelae": [
+          "REM 1044"
+        ],
+        "attested_forms": [
+          "edeke",
+          "edeto",
+          "edebx"
+        ],
+        "best_old_nubian_form": "ido",
+        "best_old_nubian_gloss": "eight",
+        "old_nubian_sim": 0.9032,
+        "basque_control_sim": 0.8902,
+        "finnish_control_sim": 0.901,
+        "null_max_mean": 0.8135,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      }
+    ],
+    "top_10_ranked_for_audit": [
+      {
+        "meroitic_stem": "sor",
+        "royal_freq": 6,
+        "stelae": [
+          "REM 0089",
+          "REM 1044"
+        ],
+        "attested_forms": [
+          "sor",
+          "soreyi",
+          "sorse"
+        ],
+        "best_old_nubian_form": "sor",
+        "best_old_nubian_gloss": "writing, book",
+        "old_nubian_sim": 1.0,
+        "basque_control_sim": 0.9125,
+        "finnish_control_sim": 0.9052,
+        "null_max_mean": 0.893,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "ado",
+        "royal_freq": 4,
+        "stelae": [
+          "REM 0094",
+          "REM 1044"
+        ],
+        "attested_forms": [
+          "ado",
+          "adose"
+        ],
+        "best_old_nubian_form": "adō",
+        "best_old_nubian_gloss": "twenty",
+        "old_nubian_sim": 1.0,
+        "basque_control_sim": 0.8496,
+        "finnish_control_sim": 0.8252,
+        "null_max_mean": 0.7678,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "pede",
+        "royal_freq": 4,
+        "stelae": [
+          "REM 0407",
+          "REM 0408",
+          "REM 0409",
+          "REM 0410"
+        ],
+        "attested_forms": [
+          "pedemk"
+        ],
+        "best_old_nubian_form": "pede",
+        "best_old_nubian_gloss": "harsh",
+        "old_nubian_sim": 1.0,
+        "basque_control_sim": 0.7847,
+        "finnish_control_sim": 0.7202,
+        "null_max_mean": 0.7829,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "dol",
+        "royal_freq": 3,
+        "stelae": [
+          "REM 0094"
+        ],
+        "attested_forms": [
+          "dole",
+          "dolk"
+        ],
+        "best_old_nubian_form": "doll",
+        "best_old_nubian_gloss": "to wish, want, need (pass.)",
+        "old_nubian_sim": 1.0,
+        "basque_control_sim": 0.9125,
+        "finnish_control_sim": 0.7184,
+        "null_max_mean": 0.8596,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "pide",
+        "royal_freq": 3,
+        "stelae": [
+          "REM 1003"
+        ],
+        "attested_forms": [
+          "pidelke"
+        ],
+        "best_old_nubian_form": "pede",
+        "best_old_nubian_gloss": "harsh",
+        "old_nubian_sim": 0.9885,
+        "basque_control_sim": 0.775,
+        "finnish_control_sim": 0.7176,
+        "null_max_mean": 0.7836,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "kek",
+        "royal_freq": 5,
+        "stelae": [
+          "REM 1044"
+        ],
+        "attested_forms": [
+          "kek"
+        ],
+        "best_old_nubian_form": "kak",
+        "best_old_nubian_gloss": "to bear",
+        "old_nubian_sim": 0.9717,
+        "basque_control_sim": 0.7667,
+        "finnish_control_sim": 0.86,
+        "null_max_mean": 0.8149,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "pen",
+        "royal_freq": 4,
+        "stelae": [
+          "REM 0089",
+          "REM 0094"
+        ],
+        "attested_forms": [
+          "penn"
+        ],
+        "best_old_nubian_form": "paññ",
+        "best_old_nubian_gloss": "to be hungry",
+        "old_nubian_sim": 0.9717,
+        "basque_control_sim": 0.9125,
+        "finnish_control_sim": 0.8913,
+        "null_max_mean": 0.8434,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "tep",
+        "royal_freq": 3,
+        "stelae": [
+          "REM 0094"
+        ],
+        "attested_forms": [
+          "tepke"
+        ],
+        "best_old_nubian_form": "tapp",
+        "best_old_nubian_gloss": "to touch",
+        "old_nubian_sim": 0.9717,
+        "basque_control_sim": 0.901,
+        "finnish_control_sim": 0.7179,
+        "null_max_mean": 0.8018,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "mde",
+        "royal_freq": 8,
+        "stelae": [
+          "REM 0034",
+          "REM 0094",
+          "REM 1003",
+          "REM 1044"
+        ],
+        "attested_forms": [
+          "mdesel",
+          "mdese",
+          "mdewi",
+          "mde"
+        ],
+        "best_old_nubian_form": "made",
+        "best_old_nubian_gloss": "dura, millet, pre-nubian",
+        "old_nubian_sim": 0.9125,
+        "basque_control_sim": 0.848,
+        "finnish_control_sim": 0.7069,
+        "null_max_mean": 0.7473,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "ede",
+        "royal_freq": 4,
+        "stelae": [
+          "REM 1044"
+        ],
+        "attested_forms": [
+          "edeke",
+          "edeto",
+          "edebx"
+        ],
+        "best_old_nubian_form": "ido",
+        "best_old_nubian_gloss": "eight",
+        "old_nubian_sim": 0.9032,
+        "basque_control_sim": 0.8902,
+        "finnish_control_sim": 0.901,
+        "null_max_mean": 0.8135,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005057,
+        "passes_bh_fdr_005": true
+      }
+    ],
+    "honest_verdict": "GLOBAL NULL RESULT (0 validated blind cognates): Across 81 recurring unknown royal stems, Old Nubian mean best similarity (0.7268) does NOT exceed length-matched Basque (0.7361, q=0.856) or Finnish (0.7412, q=0.856). Raw phonetic collisions (mainly 3-letter CVC lookalikes) are therefore rejected by the global negative-control gate: phonetic matching without semantic anchors cannot break the ~80% royal stelae wall."
+  }
+}

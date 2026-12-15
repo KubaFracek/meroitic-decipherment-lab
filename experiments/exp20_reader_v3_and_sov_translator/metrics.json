@@ -1,0 +1,151 @@
+{
+  "experiment": "exp20_reader_v3_and_sov_translator",
+  "split_benchmarks_v3": {
+    "explore_train": {
+      "n_non_lacuna_tokens": 3974,
+      "n_sov_clauses": 1261,
+      "strict_blind_fractions": {
+        "Tier A": 0.5984,
+        "Tier B": 0.0,
+        "Tier C": 0.2612,
+        "Tier D": 0.1404
+      },
+      "standard_fractions": {
+        "Tier A": 0.5979,
+        "Tier B": 0.0118,
+        "Tier C": 0.2529,
+        "Tier D": 0.1374
+      },
+      "strict_blind_A_plus_C": 0.8596,
+      "standard_A_plus_B": 0.6097
+    },
+    "blind_test_funerary": {
+      "n_non_lacuna_tokens": 1323,
+      "n_sov_clauses": 471,
+      "strict_blind_fractions": {
+        "Tier A": 0.5813,
+        "Tier B": 0.0,
+        "Tier C": 0.232,
+        "Tier D": 0.1867
+      },
+      "standard_fractions": {
+        "Tier A": 0.5813,
+        "Tier B": 0.0151,
+        "Tier C": 0.2268,
+        "Tier D": 0.1769
+      },
+      "strict_blind_A_plus_C": 0.8133,
+      "standard_A_plus_B": 0.5964
+    },
+    "blind_test_royal": {
+      "n_non_lacuna_tokens": 1771,
+      "n_sov_clauses": 289,
+      "strict_blind_fractions": {
+        "Tier A": 0.397,
+        "Tier B": 0.0,
+        "Tier C": 0.306,
+        "Tier D": 0.297
+      },
+      "standard_fractions": {
+        "Tier A": 0.397,
+        "Tier B": 0.0124,
+        "Tier C": 0.3004,
+        "Tier D": 0.2902
+      },
+      "strict_blind_A_plus_C": 0.703,
+      "standard_A_plus_B": 0.4094
+    }
+  },
+  "monument_benchmarks_v3": {
+    "Sh. 19": {
+      "n_non_lacuna_tokens": 29,
+      "n_sov_clauses": 8,
+      "strict_blind_fractions": {
+        "Tier A": 0.7586,
+        "Tier B": 0.0,
+        "Tier C": 0.2414,
+        "Tier D": 0.0
+      },
+      "standard_fractions": {
+        "Tier A": 0.7586,
+        "Tier B": 0.0345,
+        "Tier C": 0.2069,
+        "Tier D": 0.0
+      },
+      "strict_blind_A_plus_C": 1.0,
+      "standard_A_plus_B": 0.7931
+    },
+    "REM 1003": {
+      "n_non_lacuna_tokens": 340,
+      "n_sov_clauses": 51,
+      "strict_blind_fractions": {
+        "Tier A": 0.4265,
+        "Tier B": 0.0,
+        "Tier C": 0.3735,
+        "Tier D": 0.2
+      },
+      "standard_fractions": {
+        "Tier A": 0.4265,
+        "Tier B": 0.0147,
+        "Tier C": 0.3706,
+        "Tier D": 0.1882
+      },
+      "strict_blind_A_plus_C": 0.8,
+      "standard_A_plus_B": 0.4412
+    },
+    "REM 1003_FHN": {
+      "n_non_lacuna_tokens": 490,
+      "n_sov_clauses": 66,
+      "strict_blind_fractions": {
+        "Tier A": 0.5449,
+        "Tier B": 0.0,
+        "Tier C": 0.2327,
+        "Tier D": 0.2224
+      },
+      "standard_fractions": {
+        "Tier A": 0.5449,
+        "Tier B": 0.0082,
+        "Tier C": 0.2286,
+        "Tier D": 0.2184
+      },
+      "strict_blind_A_plus_C": 0.7776,
+      "standard_A_plus_B": 0.5531
+    },
+    "REM 1044": {
+      "n_non_lacuna_tokens": 722,
+      "n_sov_clauses": 114,
+      "strict_blind_fractions": {
+        "Tier A": 0.4183,
+        "Tier B": 0.0,
+        "Tier C": 0.2327,
+        "Tier D": 0.349
+      },
+      "standard_fractions": {
+        "Tier A": 0.4183,
+        "Tier B": 0.0014,
+        "Tier C": 0.2313,
+        "Tier D": 0.349
+      },
+      "strict_blind_A_plus_C": 0.651,
+      "standard_A_plus_B": 0.4197
+    },
+    "REM 0094": {
+      "n_non_lacuna_tokens": 226,
+      "n_sov_clauses": 27,
+      "strict_blind_fractions": {
+        "Tier A": 0.3009,
+        "Tier B": 0.0,
+        "Tier C": 0.3894,
+        "Tier D": 0.3097
+      },
+      "standard_fractions": {
+        "Tier A": 0.3009,
+        "Tier B": 0.0221,
+        "Tier C": 0.3805,
+        "Tier D": 0.2965
+      },
+      "strict_blind_A_plus_C": 0.6903,
+      "standard_A_plus_B": 0.323
+    }
+  }
+}

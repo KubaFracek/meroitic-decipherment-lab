@@ -1,0 +1,165 @@
+{
+  "experiment": "exp17_lexicon_v3_onomasticon_and_witnesses",
+  "seed": 20261215,
+  "lexicon_v3_counts": {
+    "layer_a1_consensus": 200,
+    "added_from_agreed_two_scholars": 24,
+    "added_from_wiktionary": 9,
+    "layer_a2_variants_onomasticon_enclitics": 105,
+    "added_from_variants_confirmed": 13,
+    "quarantined_for_exp19_conflict_trial": 62,
+    "formulaic_phrases": 18
+  },
+  "syntactic_onomasticon": {
+    "explore_train_unique_pn_tokens": 289,
+    "blind_test_funerary_pn_slot_tokens": 114,
+    "cross_cemetery_shared_pns": 6,
+    "sample_blind_pn_slots": [
+      [
+        "mlowitrqowi",
+        {
+          "primary_role": "PN_DECEASED",
+          "count": 1,
+          "roles": {
+            "PN_DECEASED": 1
+          },
+          "n_inscriptions": 1
+        }
+      ],
+      [
+        "syekeli",
+        {
+          "primary_role": "PN_MOTHER",
+          "count": 1,
+          "roles": {
+            "PN_MOTHER": 1
+          },
+          "n_inscriptions": 1
+        }
+      ],
+      [
+        "atpete",
+        {
+          "primary_role": "PN_KIN",
+          "count": 1,
+          "roles": {
+            "PN_KIN": 1
+          },
+          "n_inscriptions": 1
+        }
+      ],
+      [
+        "sdoseteleb",
+        {
+          "primary_role": "PN_KIN",
+          "count": 1,
+          "roles": {
+            "PN_KIN": 1
+          },
+          "n_inscriptions": 1
+        }
+      ],
+      [
+        "pedemeteleb",
+        {
+          "primary_role": "PN_KIN",
+          "count": 1,
+          "roles": {
+            "PN_KIN": 1
+          },
+          "n_inscriptions": 1
+        }
+      ],
+      [
+        "tketoreteleb",
+        {
+          "primary_role": "PN_KIN",
+          "count": 1,
+          "roles": {
+            "PN_KIN": 1
+          },
+          "n_inscriptions": 1
+        }
+      ],
+      [
+        "atiyeteleb",
+        {
+          "primary_role": "PN_KIN",
+          "count": 2,
+          "roles": {
+            "PN_KIN": 2
+          },
+          "n_inscriptions": 2
+        }
+      ],
+      [
+        "ptenoti",
+        {
+          "primary_role": "PN_FATHER",
+          "count": 1,
+          "roles": {
+            "PN_FATHER": 1
+          },
+          "n_inscriptions": 1
+        }
+      ],
+      [
+        "terikeli",
+        {
+          "primary_role": "PN_FATHER",
+          "count": 2,
+          "roles": {
+            "PN_FATHER": 2
+          },
+          "n_inscriptions": 2
+        }
+      ],
+      [
+        "tseyise",
+        {
+          "primary_role": "PN_MOTHER",
+          "count": 1,
+          "roles": {
+            "PN_MOTHER": 1
+          },
+          "n_inscriptions": 1
+        }
+      ],
+      [
+        "tedxeli",
+        {
+          "primary_role": "PN_MOTHER",
+          "count": 13,
+          "roles": {
+            "PN_MOTHER": 12,
+            "PN_FATHER": 1
+          },
+          "n_inscriptions": 11
+        }
+      ],
+      [
+        "apoteoleb",
+        {
+          "primary_role": "PN_KIN",
+          "count": 1,
+          "roles": {
+            "PN_KIN": 1
+          },
+          "n_inscriptions": 1
+        }
+      ]
+    ]
+  },
+  "multi_witness_royal_expansion": {
+    "REM 1003": {
+      "griffith_clean_tokens": 340,
+      "fhn_clean_tokens": 490,
+      "gain_tokens": 150
+    },
+    "REM 0094": {
+      "griffith_clean_tokens": 226,
+      "fhn_clean_tokens": 234,
+      "gain_tokens": 8
+    }
+  }
+}

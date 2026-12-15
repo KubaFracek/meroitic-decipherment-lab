@@ -1,0 +1,3046 @@
+{
+  "schema_version": "3.0",
+  "counts": {
+    "layer_a1_consensus": 200,
+    "added_from_agreed_two_scholars": 24,
+    "added_from_wiktionary": 9,
+    "layer_a2_variants_onomasticon_enclitics": 105,
+    "added_from_variants_confirmed": 13,
+    "quarantined_for_exp19_conflict_trial": 62,
+    "formulaic_phrases": 18
+  },
+  "layer_a1": {
+    "abr": {
+      "canonical": "abr",
+      "gloss": "man",
+      "full_gloss": "man",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "br": {
+      "canonical": "br",
+      "gloss": "man",
+      "full_gloss": "man",
+      "category": "noun",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "kdi": {
+      "canonical": "kdi",
+      "gloss": "woman",
+      "full_gloss": "woman",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) pp. 7, 9; Claude Rilly (2004) pp. 3, 5"
+    },
+    "kadi": {
+      "canonical": "kadi",
+      "gloss": "woman",
+      "full_gloss": "woman",
+      "category": "noun",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) pp. 7, 9; Claude Rilly (2004) pp. 3, 5"
+    },
+    "asr": {
+      "canonical": "asr",
+      "gloss": "meat",
+      "full_gloss": "meat, animal",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "sr": {
+      "canonical": "sr",
+      "gloss": "meat",
+      "full_gloss": "meat, animal",
+      "category": "noun",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "at": {
+      "canonical": "at",
+      "gloss": "bread",
+      "full_gloss": "bread",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "ato": {
+      "canonical": "ato",
+      "gloss": "water",
+      "full_gloss": "water",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) pp. 6, 9; Claude Rilly (2004) p. 3"
+    },
+    "ate": {
+      "canonical": "ate",
+      "gloss": "water",
+      "full_gloss": "water",
+      "category": "noun",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) pp. 6, 9; Claude Rilly (2004) p. 3"
+    },
+    "kdite": {
+      "canonical": "kdite",
+      "gloss": "sister",
+      "full_gloss": "sister",
+      "category": "kinship",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) pp. 4, 7, 9; Claude Rilly (2004) p. 3"
+    },
+    "kdise": {
+      "canonical": "kdise",
+      "gloss": "sister",
+      "full_gloss": "sister",
+      "category": "kinship",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) pp. 4, 7, 9; Claude Rilly (2004) p. 3"
+    },
+    "ked": {
+      "canonical": "ked",
+      "gloss": "kill",
+      "full_gloss": "kill, slay",
+      "category": "verb",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 5"
+    },
+    "kede": {
+      "canonical": "kede",
+      "gloss": "kill",
+      "full_gloss": "kill, slay",
+      "category": "verb",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 5"
+    },
+    "l": {
+      "canonical": "l",
+      "gloss": "give",
+      "full_gloss": "give",
+      "category": "verb",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) pp. 7, 9; Claude Rilly (2004) p. 3"
+    },
+    "lh": {
+      "canonical": "lh",
+      "gloss": "great",
+      "full_gloss": "great, elder",
+      "category": "adjective",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "lah": {
+      "canonical": "lah",
+      "gloss": "great",
+      "full_gloss": "great, elder",
+      "category": "adjective",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "lx": {
+      "canonical": "lx",
+      "gloss": "great",
+      "full_gloss": "great, elder",
+      "category": "adjective",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "mhe": {
+      "canonical": "mhe",
+      "gloss": "abundant",
+      "full_gloss": "abundant, plenty",
+      "category": "adjective",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "mxe": {
+      "canonical": "mxe",
+      "gloss": "abundant",
+      "full_gloss": "abundant, plenty",
+      "category": "adjective",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "mlo": {
+      "canonical": "mlo",
+      "gloss": "good",
+      "full_gloss": "good",
+      "category": "adjective",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly and Alex de Voogt (2012) p. 6"
+    },
+    "mte": {
+      "canonical": "mte",
+      "gloss": "child",
+      "full_gloss": "child",
+      "category": "kinship",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly and Alex de Voogt (2012) p. 6"
+    },
+    "mete": {
+      "canonical": "mete",
+      "gloss": "child",
+      "full_gloss": "child",
+      "category": "kinship",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly and Alex de Voogt (2012) p. 6"
+    },
+    "mse": {
+      "canonical": "mse",
+      "gloss": "child",
+      "full_gloss": "child",
+      "category": "kinship",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly and Alex de Voogt (2012) p. 6"
+    },
+    "sem": {
+      "canonical": "sem",
+      "gloss": "wife",
+      "full_gloss": "wife",
+      "category": "kinship",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "sm": {
+      "canonical": "sm",
+      "gloss": "wife",
+      "full_gloss": "wife",
+      "category": "kinship",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "ste": {
+      "canonical": "ste",
+      "gloss": "mother (tutor)",
+      "full_gloss": "mother (tutor)",
+      "category": "kinship",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "sete": {
+      "canonical": "sete",
+      "gloss": "mother (tutor)",
+      "full_gloss": "mother (tutor)",
+      "category": "kinship",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "st": {
+      "canonical": "st",
+      "gloss": "foot",
+      "full_gloss": "foot, feet",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "tre": {
+      "canonical": "tre",
+      "gloss": "offer",
+      "full_gloss": "offer",
+      "category": "verb",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) pp. 8-9; Claude Rilly (2010) pp. 143-144"
+    },
+    "wide": {
+      "canonical": "wide",
+      "gloss": "brother",
+      "full_gloss": "brother",
+      "category": "kinship",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "wi": {
+      "canonical": "wi",
+      "gloss": "brother",
+      "full_gloss": "brother",
+      "category": "kinship",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "mk": {
+      "canonical": "mk",
+      "gloss": "god",
+      "full_gloss": "god, deity",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 7; Claude Rilly and Alex de Voogt (2012) p. 6"
+    },
+    "mkdi": {
+      "canonical": "mkdi",
+      "gloss": "goddess",
+      "full_gloss": "goddess",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 7"
+    },
+    "tedxe": {
+      "canonical": "tedxe",
+      "gloss": "born of (mother)",
+      "full_gloss": "born of (mother)",
+      "category": "kinship",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 14 (Filiation); Claude Rilly (2004) p. 3"
+    },
+    "dxe": {
+      "canonical": "dxe",
+      "gloss": "born of (mother)",
+      "full_gloss": "born of (mother)",
+      "category": "kinship",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 14 (Filiation); Claude Rilly (2004) p. 3"
+    },
+    "edxe": {
+      "canonical": "edxe",
+      "gloss": "born of (mother)",
+      "full_gloss": "born of (mother)",
+      "category": "kinship",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 14 (Filiation); Claude Rilly (2004) p. 3"
+    },
+    "tdxe": {
+      "canonical": "tdxe",
+      "gloss": "born of (mother)",
+      "full_gloss": "born of (mother)",
+      "category": "kinship",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 14 (Filiation); Claude Rilly (2004) p. 3"
+    },
+    "tedhe": {
+      "canonical": "tedhe",
+      "gloss": "born of (mother)",
+      "full_gloss": "born of (mother)",
+      "category": "kinship",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 14 (Filiation); Claude Rilly (2004) p. 3"
+    },
+    "yedxe": {
+      "canonical": "yedxe",
+      "gloss": "born of (mother)",
+      "full_gloss": "born of (mother)",
+      "category": "kinship",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 14 (Filiation); Claude Rilly (2004) p. 3"
+    },
+    "terike": {
+      "canonical": "terike",
+      "gloss": "begotten by (father)",
+      "full_gloss": "begotten by (father)",
+      "category": "kinship",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 14 (Filiation); Claude Rilly (2004) p. 3"
+    },
+    "erike": {
+      "canonical": "erike",
+      "gloss": "begotten by (father)",
+      "full_gloss": "begotten by (father)",
+      "category": "kinship",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 14 (Filiation); Claude Rilly (2004) p. 3"
+    },
+    "yerike": {
+      "canonical": "yerike",
+      "gloss": "begotten by (father)",
+      "full_gloss": "begotten by (father)",
+      "category": "kinship",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 14 (Filiation); Claude Rilly (2004) p. 3"
+    },
+    "yetmde": {
+      "canonical": "yetmde",
+      "gloss": "relative (nephew",
+      "full_gloss": "relative (nephew, niece)",
+      "category": "kinship",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 8; Claude Rilly (2010) p. 147"
+    },
+    "ar": {
+      "canonical": "ar",
+      "gloss": "boy",
+      "full_gloss": "boy, son",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "or": {
+      "canonical": "or",
+      "gloss": "boy",
+      "full_gloss": "boy, son",
+      "category": "noun",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "are": {
+      "canonical": "are",
+      "gloss": "take",
+      "full_gloss": "take, receive (seize)",
+      "category": "verb",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) pp. 3, 5"
+    },
+    "erk": {
+      "canonical": "erk",
+      "gloss": "take",
+      "full_gloss": "take, receive (seize)",
+      "category": "verb",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) pp. 3, 5"
+    },
+    "dm": {
+      "canonical": "dm",
+      "gloss": "take",
+      "full_gloss": "take, receive",
+      "category": "verb",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2022) p. 9"
+    },
+    "dime": {
+      "canonical": "dime",
+      "gloss": "cow",
+      "full_gloss": "cow",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "xre": {
+      "canonical": "xre",
+      "gloss": "meal",
+      "full_gloss": "meal, food (eat)",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) pp. 3, 5"
+    },
+    "hre": {
+      "canonical": "hre",
+      "gloss": "meal",
+      "full_gloss": "meal, food (eat)",
+      "category": "noun",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) pp. 3, 5"
+    },
+    "xr": {
+      "canonical": "xr",
+      "gloss": "meal",
+      "full_gloss": "meal, food (eat)",
+      "category": "noun",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) pp. 3, 5"
+    },
+    "xlbi": {
+      "canonical": "xlbi",
+      "gloss": "bull",
+      "full_gloss": "bull, ox",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "hlbi": {
+      "canonical": "hlbi",
+      "gloss": "bull",
+      "full_gloss": "bull, ox",
+      "category": "noun",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "pwrite": {
+      "canonical": "pwrite",
+      "gloss": "life",
+      "full_gloss": "life",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) pp. 7, 9; Claude Rilly (2004) p. 3"
+    },
+    "tke": {
+      "canonical": "tke",
+      "gloss": "love",
+      "full_gloss": "love, revere",
+      "category": "verb",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) p. 3"
+    },
+    "wle": {
+      "canonical": "wle",
+      "gloss": "dog",
+      "full_gloss": "dog",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2004) pp. 3, 5"
+    },
+    "yer": {
+      "canonical": "yer",
+      "gloss": "milk",
+      "full_gloss": "milk",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2022) p. 9"
+    },
+    "arohe": {
+      "canonical": "arohe",
+      "gloss": "protect",
+      "full_gloss": "protect",
+      "category": "verb",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2004) p. 3; Claude Rilly (2010) p. 117"
+    },
+    "nse": {
+      "canonical": "nse",
+      "gloss": "sacrifice",
+      "full_gloss": "sacrifice",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2004) p. 3; Claude Rilly (2010) p. 135"
+    },
+    "ns": {
+      "canonical": "ns",
+      "gloss": "sacrifice",
+      "full_gloss": "sacrifice",
+      "category": "noun",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2004) p. 3; Claude Rilly (2010) p. 135"
+    },
+    "sdk": {
+      "canonical": "sdk",
+      "gloss": "journey",
+      "full_gloss": "journey",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2004) p. 3; Claude Rilly (2010) p. 138"
+    },
+    "sxi": {
+      "canonical": "sxi",
+      "gloss": "small",
+      "full_gloss": "small",
+      "category": "adjective",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2010) p. 139"
+    },
+    "shi": {
+      "canonical": "shi",
+      "gloss": "small",
+      "full_gloss": "small",
+      "category": "adjective",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2010) p. 139"
+    },
+    "tbo": {
+      "canonical": "tbo",
+      "gloss": "two",
+      "full_gloss": "two, second",
+      "category": "number",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2010) p. 140; Edward Lipiński (2011) p. 101"
+    },
+    "tbe": {
+      "canonical": "tbe",
+      "gloss": "two",
+      "full_gloss": "two, second",
+      "category": "number",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2010) p. 140; Edward Lipiński (2011) p. 101"
+    },
+    "teneke": {
+      "canonical": "teneke",
+      "gloss": "west",
+      "full_gloss": "west",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2010) p. 141"
+    },
+    "yireqe": {
+      "canonical": "yireqe",
+      "gloss": "south",
+      "full_gloss": "south",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2010) p. 147; Edward Lipiński (2011) p. 102"
+    },
+    "yereqe": {
+      "canonical": "yereqe",
+      "gloss": "south",
+      "full_gloss": "south",
+      "category": "noun",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2010) p. 147; Edward Lipiński (2011) p. 102"
+    },
+    "yirewke": {
+      "canonical": "yirewke",
+      "gloss": "east",
+      "full_gloss": "east",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2010) p. 147; Edward Lipiński (2011) p. 102"
+    },
+    "hr": {
+      "canonical": "hr",
+      "gloss": "north",
+      "full_gloss": "north",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2010) p. 126; Edward Lipiński (2011) p. 95"
+    },
+    "hrw": {
+      "canonical": "hrw",
+      "gloss": "north",
+      "full_gloss": "north",
+      "category": "noun",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2010) p. 126; Edward Lipiński (2011) p. 95"
+    },
+    "kelw": {
+      "canonical": "kelw",
+      "gloss": "and",
+      "full_gloss": "and, also",
+      "category": "other",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2010) p. 86; Edward Lipiński (2011) p. 103"
+    },
+    "kelwe": {
+      "canonical": "kelwe",
+      "gloss": "and",
+      "full_gloss": "and, also",
+      "category": "other",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2010) p. 86; Edward Lipiński (2011) p. 103"
+    },
+    "abese": {
+      "canonical": "abese",
+      "gloss": "gazelle",
+      "full_gloss": "gazelle",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2010) p. 411 (addendum); Edward Lipiński (2011) pp. 102-103"
+    },
+    "pete": {
+      "canonical": "pete",
+      "gloss": "snake",
+      "full_gloss": "snake",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2010) p. 411 (addendum); Edward Lipiński (2011) p. 103"
+    },
+    "abore": {
+      "canonical": "abore",
+      "gloss": "elephant",
+      "full_gloss": "elephant",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2010) pp. 370-371; Edward Lipiński (2011) p. 103"
+    },
+    "ms": {
+      "canonical": "ms",
+      "gloss": "sun (god)",
+      "full_gloss": "sun (god)",
+      "category": "deity",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 5; Claude Rilly (2010) pp. 192-193, 371-372"
+    },
+    "mash": {
+      "canonical": "mash",
+      "gloss": "sun (god)",
+      "full_gloss": "sun (god)",
+      "category": "deity",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 5; Claude Rilly (2010) pp. 192-193, 371-372"
+    },
+    "mos": {
+      "canonical": "mos",
+      "gloss": "sun (god)",
+      "full_gloss": "sun (god)",
+      "category": "deity",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 5; Claude Rilly (2010) pp. 192-193, 371-372"
+    },
+    "nob": {
+      "canonical": "nob",
+      "gloss": "slave",
+      "full_gloss": "slave; Nubian",
+      "category": "people",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2022) p. 9"
+    },
+    "qore": {
+      "canonical": "qore",
+      "gloss": "ruler",
+      "full_gloss": "ruler, king",
+      "category": "title",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2010) p. 136"
+    },
+    "qor": {
+      "canonical": "qor",
+      "gloss": "ruler",
+      "full_gloss": "ruler, king",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2010) p. 136"
+    },
+    "qr": {
+      "canonical": "qr",
+      "gloss": "ruler",
+      "full_gloss": "ruler, king",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly (2010) p. 136"
+    },
+    "ktke": {
+      "canonical": "ktke",
+      "gloss": "queen-mother (Candace)",
+      "full_gloss": "queen-mother (Candace)",
+      "category": "title",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) pp. 8-9; Claude Rilly (2022) p. 9"
+    },
+    "kdke": {
+      "canonical": "kdke",
+      "gloss": "queen-mother (Candace)",
+      "full_gloss": "queen-mother (Candace)",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) pp. 8-9; Claude Rilly (2022) p. 9"
+    },
+    "pqr": {
+      "canonical": "pqr",
+      "gloss": "prince",
+      "full_gloss": "prince, crown prince",
+      "category": "title",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) pp. 8-9; F. Ll. Griffith (1911) p. 55"
+    },
+    "pqore": {
+      "canonical": "pqore",
+      "gloss": "prince",
+      "full_gloss": "prince, crown prince",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) pp. 8-9; F. Ll. Griffith (1911) p. 55"
+    },
+    "ant": {
+      "canonical": "ant",
+      "gloss": "priest",
+      "full_gloss": "priest, prophet",
+      "category": "title",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) pp. 7-9; Edward Lipiński (2011) p. 99"
+    },
+    "apote": {
+      "canonical": "apote",
+      "gloss": "envoy",
+      "full_gloss": "envoy",
+      "category": "title",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) pp. 8-9; Josefine Kuckertz (2021) p. 19"
+    },
+    "apete": {
+      "canonical": "apete",
+      "gloss": "envoy",
+      "full_gloss": "envoy",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) pp. 8-9; Josefine Kuckertz (2021) p. 19"
+    },
+    "epote": {
+      "canonical": "epote",
+      "gloss": "envoy",
+      "full_gloss": "envoy",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) pp. 8-9; Josefine Kuckertz (2021) p. 19"
+    },
+    "pelmos": {
+      "canonical": "pelmos",
+      "gloss": "general (strategos)",
+      "full_gloss": "general (strategos)",
+      "category": "title",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly and Alex de Voogt (2012) p. 9"
+    },
+    "pelamos": {
+      "canonical": "pelamos",
+      "gloss": "general (strategos)",
+      "full_gloss": "general (strategos)",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly and Alex de Voogt (2012) p. 9"
+    },
+    "plmos": {
+      "canonical": "plmos",
+      "gloss": "general (strategos)",
+      "full_gloss": "general (strategos)",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; Claude Rilly and Alex de Voogt (2012) p. 9"
+    },
+    "ssor": {
+      "canonical": "ssor",
+      "gloss": "scribe",
+      "full_gloss": "scribe",
+      "category": "title",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9"
+    },
+    "sesor": {
+      "canonical": "sesor",
+      "gloss": "scribe",
+      "full_gloss": "scribe",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9"
+    },
+    "tewiseti": {
+      "canonical": "tewiseti",
+      "gloss": "adoration",
+      "full_gloss": "adoration",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9; F. Ll. Griffith (1911) pp. 9, 22"
+    },
+    "tewisti": {
+      "canonical": "tewisti",
+      "gloss": "adoration",
+      "full_gloss": "adoration",
+      "category": "noun",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 9; F. Ll. Griffith (1911) pp. 9, 22"
+    },
+    "nbr": {
+      "canonical": "nbr",
+      "gloss": "gold",
+      "full_gloss": "gold",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 9"
+    },
+    "wos": {
+      "canonical": "wos",
+      "gloss": "Isis",
+      "full_gloss": "Isis",
+      "category": "deity",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 10; Claude Rilly (2016) p. 8"
+    },
+    "wosi": {
+      "canonical": "wosi",
+      "gloss": "Isis",
+      "full_gloss": "Isis",
+      "category": "deity",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 10; Claude Rilly (2016) p. 8"
+    },
+    "sorey": {
+      "canonical": "sorey",
+      "gloss": "Osiris",
+      "full_gloss": "Osiris",
+      "category": "deity",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 10; Claude Rilly (2022) p. 9"
+    },
+    "asorey": {
+      "canonical": "asorey",
+      "gloss": "Osiris",
+      "full_gloss": "Osiris",
+      "category": "deity",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 10; Claude Rilly (2022) p. 9"
+    },
+    "asori": {
+      "canonical": "asori",
+      "gloss": "Osiris",
+      "full_gloss": "Osiris",
+      "category": "deity",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 10; Claude Rilly (2022) p. 9"
+    },
+    "sori": {
+      "canonical": "sori",
+      "gloss": "Osiris",
+      "full_gloss": "Osiris",
+      "category": "deity",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly and Alex de Voogt (2012) p. 10; Claude Rilly (2022) p. 9"
+    },
+    "amni": {
+      "canonical": "amni",
+      "gloss": "Amun",
+      "full_gloss": "Amun",
+      "category": "deity",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 4; Claude Rilly (2011) p. 13"
+    },
+    "amn": {
+      "canonical": "amn",
+      "gloss": "Amun",
+      "full_gloss": "Amun",
+      "category": "deity",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 4; Claude Rilly (2011) p. 13"
+    },
+    "mni": {
+      "canonical": "mni",
+      "gloss": "Amun",
+      "full_gloss": "Amun",
+      "category": "deity",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 4; Claude Rilly (2011) p. 13"
+    },
+    "amnpte": {
+      "canonical": "amnpte",
+      "gloss": "Amun of Napata",
+      "full_gloss": "Amun of Napata",
+      "category": "deity",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 8; Claude Rilly (2022) p. 9"
+    },
+    "amnp": {
+      "canonical": "amnp",
+      "gloss": "Amun of Napata",
+      "full_gloss": "Amun of Napata",
+      "category": "deity",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 8; Claude Rilly (2022) p. 9"
+    },
+    "mnp": {
+      "canonical": "mnp",
+      "gloss": "Amun of Napata",
+      "full_gloss": "Amun of Napata",
+      "category": "deity",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 8; Claude Rilly (2022) p. 9"
+    },
+    "apedemk": {
+      "canonical": "apedemk",
+      "gloss": "Apedemak (lion god)",
+      "full_gloss": "Apedemak (lion god)",
+      "category": "deity",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2011) p. 16; Claude Rilly (2004) p. 5"
+    },
+    "apdmk": {
+      "canonical": "apdmk",
+      "gloss": "Apedemak (lion god)",
+      "full_gloss": "Apedemak (lion god)",
+      "category": "deity",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2011) p. 16; Claude Rilly (2004) p. 5"
+    },
+    "pdmk": {
+      "canonical": "pdmk",
+      "gloss": "Apedemak (lion god)",
+      "full_gloss": "Apedemak (lion god)",
+      "category": "deity",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2011) p. 16; Claude Rilly (2004) p. 5"
+    },
+    "bedewe": {
+      "canonical": "bedewe",
+      "gloss": "Meroe",
+      "full_gloss": "Meroe",
+      "category": "place",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 6; Claude Rilly (2016) p. 8"
+    },
+    "bedewi": {
+      "canonical": "bedewi",
+      "gloss": "Meroe",
+      "full_gloss": "Meroe",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 6; Claude Rilly (2016) p. 8"
+    },
+    "medewe": {
+      "canonical": "medewe",
+      "gloss": "Meroe",
+      "full_gloss": "Meroe",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 6; Claude Rilly (2016) p. 8"
+    },
+    "medewi": {
+      "canonical": "medewi",
+      "gloss": "Meroe",
+      "full_gloss": "Meroe",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2016) p. 6; Claude Rilly (2016) p. 8"
+    },
+    "tolkte": {
+      "canonical": "tolkte",
+      "gloss": "Naga (city)",
+      "full_gloss": "Naga (city)",
+      "category": "place",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 6"
+    },
+    "qoreti": {
+      "canonical": "qoreti",
+      "gloss": "Qurta (city)",
+      "full_gloss": "Qurta (city)",
+      "category": "place",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 5; Claude Rilly (2022) p. 9"
+    },
+    "akine": {
+      "canonical": "akine",
+      "gloss": "Lower Nubia",
+      "full_gloss": "Lower Nubia",
+      "category": "place",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2022) p. 9; Josefine Kuckertz (2021) p. 20"
+    },
+    "akin": {
+      "canonical": "akin",
+      "gloss": "Lower Nubia",
+      "full_gloss": "Lower Nubia",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2022) p. 9; Josefine Kuckertz (2021) p. 20"
+    },
+    "qo": {
+      "canonical": "qo",
+      "gloss": "this (demonstrative)",
+      "full_gloss": "this (demonstrative)",
+      "category": "other",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2016) p. 8; Edward Lipiński (2011) p. 93"
+    },
+    "peseto": {
+      "canonical": "peseto",
+      "gloss": "viceroy",
+      "full_gloss": "viceroy",
+      "category": "title",
+      "layer": "A1_gold_consensus",
+      "provenance": "Josefine Kuckertz (2021) pp. 18, 20; F. Ll. Griffith (1911) p. 55"
+    },
+    "pesate": {
+      "canonical": "pesate",
+      "gloss": "viceroy",
+      "full_gloss": "viceroy",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Josefine Kuckertz (2021) pp. 18, 20; F. Ll. Griffith (1911) p. 55"
+    },
+    "peste": {
+      "canonical": "peste",
+      "gloss": "viceroy",
+      "full_gloss": "viceroy",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Josefine Kuckertz (2021) pp. 18, 20; F. Ll. Griffith (1911) p. 55"
+    },
+    "pesto": {
+      "canonical": "pesto",
+      "gloss": "viceroy",
+      "full_gloss": "viceroy",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Josefine Kuckertz (2021) pp. 18, 20; F. Ll. Griffith (1911) p. 55"
+    },
+    "perite": {
+      "canonical": "perite",
+      "gloss": "agent (administrator)",
+      "full_gloss": "agent (administrator)",
+      "category": "title",
+      "layer": "A1_gold_consensus",
+      "provenance": "F. Ll. Griffith (1911) p. 22; Wikipedia contributors (2026)"
+    },
+    "prite": {
+      "canonical": "prite",
+      "gloss": "agent (administrator)",
+      "full_gloss": "agent (administrator)",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) p. 22; Wikipedia contributors (2026)"
+    },
+    "beloloke": {
+      "canonical": "beloloke",
+      "gloss": "priest (a rank)",
+      "full_gloss": "priest (a rank)",
+      "category": "title",
+      "layer": "A1_gold_consensus",
+      "provenance": "F. Ll. Griffith (1911) p. 55"
+    },
+    "beleleke": {
+      "canonical": "beleleke",
+      "gloss": "priest (a rank)",
+      "full_gloss": "priest (a rank)",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) p. 55"
+    },
+    "belileke": {
+      "canonical": "belileke",
+      "gloss": "priest (a rank)",
+      "full_gloss": "priest (a rank)",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) p. 55"
+    },
+    "arome": {
+      "canonical": "arome",
+      "gloss": "Rome",
+      "full_gloss": "Rome",
+      "category": "place",
+      "layer": "A1_gold_consensus",
+      "provenance": "F. Ll. Griffith (1911) p. 11; Josefine Kuckertz (2021) p. 19"
+    },
+    "areme": {
+      "canonical": "areme",
+      "gloss": "Rome",
+      "full_gloss": "Rome",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) p. 11; Josefine Kuckertz (2021) p. 19"
+    },
+    "arme": {
+      "canonical": "arme",
+      "gloss": "Rome",
+      "full_gloss": "Rome",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) p. 11; Josefine Kuckertz (2021) p. 19"
+    },
+    "atiye": {
+      "canonical": "atiye",
+      "gloss": "Sedeinga",
+      "full_gloss": "Sedeinga",
+      "category": "place",
+      "layer": "A1_gold_consensus",
+      "provenance": "F. Ll. Griffith (1911) p. 9; Josefine Kuckertz (2021) p. 20"
+    },
+    "atiyete": {
+      "canonical": "atiyete",
+      "gloss": "Sedeinga",
+      "full_gloss": "Sedeinga",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) p. 9; Josefine Kuckertz (2021) p. 20"
+    },
+    "npte": {
+      "canonical": "npte",
+      "gloss": "Napata",
+      "full_gloss": "Napata",
+      "category": "place",
+      "layer": "A1_gold_consensus",
+      "provenance": "F. Ll. Griffith (1911) p. 23; Claude Rilly (2022) p. 9"
+    },
+    "napate": {
+      "canonical": "napate",
+      "gloss": "Napata",
+      "full_gloss": "Napata",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) p. 23; Claude Rilly (2022) p. 9"
+    },
+    "npt": {
+      "canonical": "npt",
+      "gloss": "Napata",
+      "full_gloss": "Napata",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) p. 23; Claude Rilly (2022) p. 9"
+    },
+    "pilqe": {
+      "canonical": "pilqe",
+      "gloss": "Philae",
+      "full_gloss": "Philae",
+      "category": "place",
+      "layer": "A1_gold_consensus",
+      "provenance": "F. Ll. Griffith (1911) pp. 8, 34"
+    },
+    "pilaqe": {
+      "canonical": "pilaqe",
+      "gloss": "Philae",
+      "full_gloss": "Philae",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) pp. 8, 34"
+    },
+    "pileqe": {
+      "canonical": "pileqe",
+      "gloss": "Philae",
+      "full_gloss": "Philae",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) pp. 8, 34"
+    },
+    "pilqo": {
+      "canonical": "pilqo",
+      "gloss": "Philae",
+      "full_gloss": "Philae",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) pp. 8, 34"
+    },
+    "phrs": {
+      "canonical": "phrs",
+      "gloss": "Faras (Pachoras)",
+      "full_gloss": "Faras (Pachoras)",
+      "category": "place",
+      "layer": "A1_gold_consensus",
+      "provenance": "F. Ll. Griffith (1911) pp. 62, 82"
+    },
+    "pakharas": {
+      "canonical": "pakharas",
+      "gloss": "Faras (Pachoras)",
+      "full_gloss": "Faras (Pachoras)",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) pp. 62, 82"
+    },
+    "pakhoras": {
+      "canonical": "pakhoras",
+      "gloss": "Faras (Pachoras)",
+      "full_gloss": "Faras (Pachoras)",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) pp. 62, 82"
+    },
+    "pedeme": {
+      "canonical": "pedeme",
+      "gloss": "Qasr Ibrim (Primis)",
+      "full_gloss": "Qasr Ibrim (Primis)",
+      "category": "place",
+      "layer": "A1_gold_consensus",
+      "provenance": "Trismegistos (KU Leuven) (2026); F. Ll. Griffith (1911) p. 55"
+    },
+    "pezeme": {
+      "canonical": "pezeme",
+      "gloss": "Qasr Ibrim (Primis)",
+      "full_gloss": "Qasr Ibrim (Primis)",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "Trismegistos (KU Leuven) (2026); F. Ll. Griffith (1911) p. 55"
+    },
+    "kisri": {
+      "canonical": "kisri",
+      "gloss": "Caesar (Roman emperor)",
+      "full_gloss": "Caesar (Roman emperor)",
+      "category": "title",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2022) p. 9; Claude Rilly and Alex de Voogt (2012) p. 9"
+    },
+    "adb": {
+      "canonical": "adb",
+      "gloss": "land",
+      "full_gloss": "land, territory",
+      "category": "noun",
+      "layer": "A1_gold_consensus",
+      "provenance": "Josefine Kuckertz (2021) p. 18"
+    },
+    "adebe": {
+      "canonical": "adebe",
+      "gloss": "land",
+      "full_gloss": "land, territory",
+      "category": "noun",
+      "layer": "A1_gold_variant",
+      "provenance": "Josefine Kuckertz (2021) p. 18"
+    },
+    "qes": {
+      "canonical": "qes",
+      "gloss": "Kush",
+      "full_gloss": "Kush",
+      "category": "place",
+      "layer": "A1_gold_consensus",
+      "provenance": "Wikipedia contributors (2026)"
+    },
+    "qesw": {
+      "canonical": "qesw",
+      "gloss": "Kush",
+      "full_gloss": "Kush",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "Wikipedia contributors (2026)"
+    },
+    "qos": {
+      "canonical": "qos",
+      "gloss": "Kush",
+      "full_gloss": "Kush",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "Wikipedia contributors (2026)"
+    },
+    "tkk": {
+      "canonical": "tkk",
+      "gloss": "plunder",
+      "full_gloss": "plunder, pillage",
+      "category": "verb",
+      "layer": "A1_gold_consensus",
+      "provenance": "Claude Rilly (2010) pp. 77-78, 142-143; Edward Lipiński (2011) p. 102"
+    },
+    "tk": {
+      "canonical": "tk",
+      "gloss": "plunder",
+      "full_gloss": "plunder, pillage",
+      "category": "verb",
+      "layer": "A1_gold_variant",
+      "provenance": "Claude Rilly (2010) pp. 77-78, 142-143; Edward Lipiński (2011) p. 102"
+    },
+    "sye": {
+      "canonical": "sye",
+      "gloss": "Sai (island)",
+      "full_gloss": "Sai (island)",
+      "category": "place",
+      "layer": "A1_gold_consensus",
+      "provenance": "F. Ll. Griffith (1911) pp. 65, 82"
+    },
+    "saye": {
+      "canonical": "saye",
+      "gloss": "Sai (island)",
+      "full_gloss": "Sai (island)",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) pp. 65, 82"
+    },
+    "shaye": {
+      "canonical": "shaye",
+      "gloss": "Sai (island)",
+      "full_gloss": "Sai (island)",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) pp. 65, 82"
+    },
+    "tebwe": {
+      "canonical": "tebwe",
+      "gloss": "Abaton (Philae)",
+      "full_gloss": "Abaton (Philae)",
+      "category": "place",
+      "layer": "A1_gold_consensus",
+      "provenance": "F. Ll. Griffith (1911) pp. 62, 82"
+    },
+    "tebawe": {
+      "canonical": "tebawe",
+      "gloss": "Abaton (Philae)",
+      "full_gloss": "Abaton (Philae)",
+      "category": "place",
+      "layer": "A1_gold_variant",
+      "provenance": "F. Ll. Griffith (1911) pp. 62, 82"
+    },
+    "xrpxe": {
+      "canonical": "xrpxe",
+      "gloss": "governor (?)",
+      "full_gloss": "governor (?)",
+      "category": "title",
+      "layer": "A1_gold_consensus",
+      "provenance": "Nicholas B. Millet (1968) pp. 54, 77; F. Ll. Griffith (1911) pp. 62, 70"
+    },
+    "kharpkhe": {
+      "canonical": "kharpkhe",
+      "gloss": "governor (?)",
+      "full_gloss": "governor (?)",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Nicholas B. Millet (1968) pp. 54, 77; F. Ll. Griffith (1911) pp. 62, 70"
+    },
+    "xrpxn": {
+      "canonical": "xrpxn",
+      "gloss": "governor (?)",
+      "full_gloss": "governor (?)",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Nicholas B. Millet (1968) pp. 54, 77; F. Ll. Griffith (1911) pp. 62, 70"
+    },
+    "xrpxne": {
+      "canonical": "xrpxne",
+      "gloss": "governor (?)",
+      "full_gloss": "governor (?)",
+      "category": "title",
+      "layer": "A1_gold_variant",
+      "provenance": "Nicholas B. Millet (1968) pp. 54, 77; F. Ll. Griffith (1911) pp. 62, 70"
+    },
+    "tedxel": {
+      "canonical": "tedxel",
+      "gloss": "child born of (a named mother)",
+      "full_gloss": "child born of (a named mother)",
+      "category": "verb",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.231 (agreed by two scholars)"
+    },
+    "he": {
+      "canonical": "he",
+      "gloss": "probably to drink",
+      "full_gloss": "probably to drink; verb in blessings",
+      "category": "verb",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.91 (agreed by two scholars)"
+    },
+    "terikel": {
+      "canonical": "terikel",
+      "gloss": "child begotten by (a named father)",
+      "full_gloss": "child begotten by (a named father)",
+      "category": "verb",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.234 (agreed by two scholars)"
+    },
+    "xmlol": {
+      "canonical": "xmlol",
+      "gloss": "a fine meal",
+      "full_gloss": "a fine meal",
+      "category": "noun",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.86 (agreed by two scholars)"
+    },
+    "qowi": {
+      "canonical": "qowi",
+      "gloss": "this one is",
+      "full_gloss": "this one is",
+      "category": "function word",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.195 (agreed by two scholars)"
+    },
+    "kroro": {
+      "canonical": "kroro",
+      "gloss": "another form of akroro",
+      "full_gloss": "another form of akroro",
+      "category": "other",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.110 (agreed by two scholars)"
+    },
+    "qorene": {
+      "canonical": "qorene",
+      "gloss": "a title formed on qore",
+      "full_gloss": "a title formed on qore, 'king'",
+      "category": "title",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.191 (agreed by two scholars)"
+    },
+    "soni": {
+      "canonical": "soni",
+      "gloss": "priest (below ant) of Amun",
+      "full_gloss": "priest (below ant) of Amun, Amanap, Mash",
+      "category": "title",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.216 (agreed by two scholars)"
+    },
+    "dik": {
+      "canonical": "dik",
+      "gloss": "all the way (from X to Y)",
+      "full_gloss": "all the way (from X to Y)",
+      "category": "verb",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.71 (agreed by two scholars)"
+    },
+    "qorise": {
+      "canonical": "qorise",
+      "gloss": "the king's",
+      "full_gloss": "the king's, royal; also a title",
+      "category": "title",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.194 (agreed by two scholars)"
+    },
+    "qetrri": {
+      "canonical": "qetrri",
+      "gloss": "dialect or spelling form of wetrri",
+      "full_gloss": "dialect or spelling form of wetrri",
+      "category": "epithet",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.184 (agreed by two scholars)"
+    },
+    "stmdese": {
+      "canonical": "stmdese",
+      "gloss": "high official serving the viceroy",
+      "full_gloss": "high official serving the viceroy",
+      "category": "title",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.222 (agreed by two scholars)"
+    },
+    "beliloke": {
+      "canonical": "beliloke",
+      "gloss": "senior priestly title (variant of beloloke)",
+      "full_gloss": "senior priestly title (variant of beloloke)",
+      "category": "title",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.58 (agreed by two scholars)"
+    },
+    "dot": {
+      "canonical": "dot",
+      "gloss": "good",
+      "full_gloss": "good, favourable (in blessings)",
+      "category": "adjective",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.75 (agreed by two scholars)"
+    },
+    "siremroke": {
+      "canonical": "siremroke",
+      "gloss": "high administrative title",
+      "full_gloss": "high administrative title, central government",
+      "category": "title",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.209 (agreed by two scholars)"
+    },
+    "nlw": {
+      "canonical": "nlw",
+      "gloss": "before",
+      "full_gloss": "before; in someone's presence",
+      "category": "function word",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.156 (agreed by two scholars)"
+    },
+    "qoleb": {
+      "canonical": "qoleb",
+      "gloss": "these (plural demonstrative)",
+      "full_gloss": "these (plural demonstrative)",
+      "category": "function word",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.187 (agreed by two scholars)"
+    },
+    "qoresem": {
+      "canonical": "qoresem",
+      "gloss": "royal spouse: king's wife or queen's husband",
+      "full_gloss": "royal spouse: king's wife or queen's husband",
+      "category": "title",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.192 (agreed by two scholars)"
+    },
+    "qe": {
+      "canonical": "qe",
+      "gloss": "this",
+      "full_gloss": "this, this one (variant of qo)",
+      "category": "function word",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.181 (agreed by two scholars)"
+    },
+    "sqo": {
+      "canonical": "sqo",
+      "gloss": "this person",
+      "full_gloss": "this person, this master",
+      "category": "noun",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.218 (agreed by two scholars)"
+    },
+    "athe": {
+      "canonical": "athe",
+      "gloss": "bread and beer",
+      "full_gloss": "bread and beer, offered for royal dead",
+      "category": "noun",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.48 (agreed by two scholars)"
+    },
+    "plsn": {
+      "canonical": "plsn",
+      "gloss": "temple administrator",
+      "full_gloss": "temple administrator; chief priest (lesonis)",
+      "category": "title",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.175 (agreed by two scholars)"
+    },
+    "smlo": {
+      "canonical": "smlo",
+      "gloss": "a title",
+      "full_gloss": "a title, maybe 'good man'",
+      "category": "title",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.212 (agreed by two scholars)"
+    },
+    "mnitke": {
+      "canonical": "mnitke",
+      "gloss": "divine epithet built on Amun's name",
+      "full_gloss": "divine epithet built on Amun's name",
+      "category": "epithet",
+      "layer": "A1_agreed_two_scholars",
+      "provenance": "Rilly 2003 p.137 (agreed by two scholars)"
+    },
+    "bk": {
+      "canonical": "bk",
+      "gloss": "a male given name",
+      "full_gloss": "a male given name",
+      "category": "proper noun",
+      "layer": "A1_wiktionary_consensus",
+      "provenance": "Wiktionary Meroitic (Wiktionary (CC BY-SA 4.0), entry 'bk', https://en.wiktionary.org/wiki/bk#Meroitic; references on page: Meeks, Dimitri (1973), Liste des mots méroïtiques ayant une signification connue ou supposée, Meroitic Newsletter / Bulletin d'informations méroïtiques № 13, pages 3–20)"
+    },
+    "nobow": {
+      "canonical": "nobow",
+      "gloss": "The meaning of this term is uncertain. Possibilities include:",
+      "full_gloss": "The meaning of this term is uncertain. Possibilities include:",
+      "category": "noun",
+      "layer": "A1_wiktionary_consensus",
+      "provenance": "Wiktionary Meroitic (Wiktionary (CC BY-SA 4.0), entry 'nobow', https://en.wiktionary.org/wiki/nobow#Meroitic; references on page: Meeks, Dimitri (1973), Liste des mots méroïtiques ayant une signification connue ou supposée, Meroitic Newsletter / Bulletin d'informations méroïtiques № 13, pages 3–20)"
+    },
+    "atri": {
+      "canonical": "atri",
+      "gloss": "Hathor",
+      "full_gloss": "Hathor",
+      "category": "proper noun",
+      "layer": "A1_wiktionary_consensus",
+      "provenance": "Wiktionary Meroitic (Wiktionary (CC BY-SA 4.0), entry '𐦠𐦴𐦫𐦢', https://en.wiktionary.org/wiki/𐦠𐦴𐦫𐦢#Meroitic; references on page: Rowan, Kirsty (2006), Meroitic—A Phonological Investigation, Ann Arbor: ProQuest Dissertations Publishing, page 50 | Rilly, Claude; de Voogt, Alex (2012), The Meroitic Language and Writing System, New York: Cambridge University Press, ISBN, page 124)"
+    },
+    "yeto": {
+      "canonical": "yeto",
+      "gloss": "alternative form of 𐦠𐦶 (ato",
+      "full_gloss": "alternative form of 𐦠𐦶 (ato, “water”)",
+      "category": "noun",
+      "layer": "A1_wiktionary_consensus",
+      "provenance": "Wiktionary Meroitic (Wiktionary (CC BY-SA 4.0), entry '𐦤𐦡𐦶', https://en.wiktionary.org/wiki/𐦤𐦡𐦶#Meroitic; references on page: Meeks, Dimitri (1973), Liste des mots méroïtiques ayant une signification connue ou supposée, Meroitic Newsletter / Bulletin d'informations méroïtiques № 13, pages 3–20)"
+    },
+    "phome": {
+      "canonical": "phome",
+      "gloss": "a male given name from Egyptian",
+      "full_gloss": "a male given name from Egyptian",
+      "category": "proper noun",
+      "layer": "A1_wiktionary_consensus",
+      "provenance": "Wiktionary Meroitic (Wiktionary (CC BY-SA 4.0), entry '𐦧𐦮𐦣𐦨𐦡', https://en.wiktionary.org/wiki/𐦧𐦮𐦣𐦨𐦡#Meroitic; references on page: Rowan, Kirsty (2006), Meroitic—A Phonological Investigation, Ann Arbor: ProQuest Dissertations Publishing, page 49 | Rilly, Claude; de Voogt, Alex (2012), The Meroitic Language and Writing System, New York: Cambridge University Press, ISBN, page 116)"
+    },
+    "mt": {
+      "canonical": "mt",
+      "gloss": "The meaning of this term is uncertain. Possibilities include: the goddess Mut",
+      "full_gloss": "The meaning of this term is uncertain. Possibilities include: the goddess Mut",
+      "category": "proper noun",
+      "layer": "A1_wiktionary_consensus",
+      "provenance": "Wiktionary Meroitic (Wiktionary (CC BY-SA 4.0), entry '𐦨𐦴', https://en.wiktionary.org/wiki/𐦨𐦴#Meroitic; references on page: Rowan, Kirsty (2006), Meroitic—A Phonological Investigation, Ann Arbor: ProQuest Dissertations Publishing, page 50 | Rilly, Claude; de Voogt, Alex (2012), The Meroitic Language and Writing System, New York: Cambridge University Press, ISBN, page 124)"
+    },
+    "xs": {
+      "canonical": "xs",
+      "gloss": "The meaning of this term is uncertain. Possibilities include: Khonsu",
+      "full_gloss": "The meaning of this term is uncertain. Possibilities include: Khonsu",
+      "category": "proper noun",
+      "layer": "A1_wiktionary_consensus",
+      "provenance": "Wiktionary Meroitic (Wiktionary (CC BY-SA 4.0), entry '𐦭𐦯', https://en.wiktionary.org/wiki/𐦭𐦯#Meroitic; references on page: Rowan, Kirsty (2006), Meroitic—A Phonological Investigation, Ann Arbor: ProQuest Dissertations Publishing, page 48 | Rilly, Claude; de Voogt, Alex (2012), The Meroitic Language and Writing System, New York: Cambridge University Press, ISBN, pages 114, 116)"
+    },
+    "sipesiye": {
+      "canonical": "sipesiye",
+      "gloss": "a female given name from Egyptian",
+      "full_gloss": "a female given name from Egyptian",
+      "category": "proper noun",
+      "layer": "A1_wiktionary_consensus",
+      "provenance": "Wiktionary Meroitic (Wiktionary (CC BY-SA 4.0), entry '𐦯𐦢𐦧𐦡𐦯𐦢𐦤𐦡', https://en.wiktionary.org/wiki/𐦯𐦢𐦧𐦡𐦯𐦢𐦤𐦡#Meroitic; references on page: Rowan, Kirsty (2006), Meroitic—A Phonological Investigation, Ann Arbor: ProQuest Dissertations Publishing, page 46 | Rilly, Claude; de Voogt, Alex (2012), The Meroitic Language and Writing System, New York: Cambridge University Press, ISBN, page 115)"
+    },
+    "tyesi": {
+      "canonical": "tyesi",
+      "gloss": "a female given name from Egyptian",
+      "full_gloss": "a female given name from Egyptian",
+      "category": "proper noun",
+      "layer": "A1_wiktionary_consensus",
+      "provenance": "Wiktionary Meroitic (Wiktionary (CC BY-SA 4.0), entry '𐦴𐦤𐦡𐦯𐦢', https://en.wiktionary.org/wiki/𐦴𐦤𐦡𐦯𐦢#Meroitic; references on page: Rowan, Kirsty (2006), Meroitic—A Phonological Investigation, Ann Arbor: ProQuest Dissertations Publishing, page 45 | Rilly, Claude; de Voogt, Alex (2012), The Meroitic Language and Writing System, New York: Cambridge University Press, ISBN, page 115)"
+    }
+  },
+  "layer_a2": {
+    "kdwe": {
+      "canonical": "kdwe",
+      "anchor": "kdke",
+      "gloss": "queen mother (Kandake, var. kdwe)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012; REM 1003"
+    },
+    "ktke": {
+      "canonical": "ktke",
+      "anchor": "kdke",
+      "gloss": "queen mother (Kandake)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "qor": {
+      "canonical": "qor",
+      "anchor": "qore",
+      "gloss": "ruler/king",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "amni": {
+      "canonical": "amni",
+      "anchor": "amni",
+      "gloss": "Amun",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "mni": {
+      "canonical": "mni",
+      "anchor": "amni",
+      "gloss": "Amun (var. mni)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012; REM 1044"
+    },
+    "amani": {
+      "canonical": "amani",
+      "anchor": "amni",
+      "gloss": "Amun (var. amani)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012; REM 1044"
+    },
+    "amnp": {
+      "canonical": "amnp",
+      "anchor": "amnp",
+      "gloss": "Amanap / Amun of Napata-Luxor",
+      "category": "deity",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "arme": {
+      "canonical": "arme",
+      "anchor": "arme",
+      "gloss": "Rome / Roman (Arme)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Millet 1968; Rilly 2010; REM 1003"
+    },
+    "armey": {
+      "canonical": "armey",
+      "anchor": "armey",
+      "gloss": "Rome / Roman (var.)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Millet 1968; REM 1003"
+    },
+    "akin": {
+      "canonical": "akin",
+      "anchor": "akine",
+      "gloss": "Lower Nubia (Akin)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "sore": {
+      "canonical": "sore",
+      "anchor": "asori",
+      "gloss": "Osiris (var. sore)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "wosi": {
+      "canonical": "wosi",
+      "anchor": "wos",
+      "gloss": "Isis (voc.)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "wose": {
+      "canonical": "wose",
+      "anchor": "wos",
+      "gloss": "Isis (var.)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Griffith 1911"
+    },
+    "tdxe": {
+      "canonical": "tdxe",
+      "anchor": "tedxe",
+      "gloss": "born of (mother)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "tedhe": {
+      "canonical": "tedhe",
+      "anchor": "tedxe",
+      "gloss": "born of (mother)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "trike": {
+      "canonical": "trike",
+      "anchor": "terike",
+      "gloss": "begotten by (father)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "erike": {
+      "canonical": "erike",
+      "anchor": "terike",
+      "gloss": "beget (root)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "ytmde": {
+      "canonical": "ytmde",
+      "anchor": "yetmde",
+      "gloss": "maternal junior relative",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "mxe": {
+      "canonical": "mxe",
+      "anchor": "mhe",
+      "gloss": "abundant",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012; Lipinski 2011"
+    },
+    "lx": {
+      "canonical": "lx",
+      "anchor": "lh",
+      "gloss": "great/elder",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "xrpxe": {
+      "canonical": "xrpxe",
+      "anchor": "xrpxne",
+      "gloss": "governor/administrator",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012; REM 1003"
+    },
+    "xrpx": {
+      "canonical": "xrpx",
+      "anchor": "xrpxne",
+      "gloss": "governor/admin stem",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012; REM 1003"
+    },
+    "hrphe": {
+      "canonical": "hrphe",
+      "anchor": "xrpxne",
+      "gloss": "governor/administrator",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "aberse": {
+      "canonical": "aberse",
+      "anchor": "abr",
+      "gloss": "man (var. aber-se)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Kovetsky variants_confirmed"
+    },
+    "kdis": {
+      "canonical": "kdis",
+      "anchor": "kdise",
+      "gloss": "sister",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "psxr": {
+      "canonical": "psxr",
+      "anchor": "pshr",
+      "gloss": "give/present (benediction verb)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "pshr": {
+      "canonical": "pshr",
+      "anchor": "pshr",
+      "gloss": "give/present (benediction verb)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "pwrite": {
+      "canonical": "pwrite",
+      "anchor": "pwrite",
+      "gloss": "life / vital force (offering)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "pwr": {
+      "canonical": "pwr",
+      "anchor": "pwrite",
+      "gloss": "life / vital force",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "tnyidamani": {
+      "canonical": "tnyidamani",
+      "anchor": "tnyidamani",
+      "gloss": "King Taneyidamani",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "FHN I; Hintze 1960 (REM 1044)"
+    },
+    "amniren": {
+      "canonical": "amniren",
+      "anchor": "amniren",
+      "gloss": "Queen Amanirenas",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "FHN II; Griffith 1917 (REM 1003)"
+    },
+    "akinidd": {
+      "canonical": "akinidd",
+      "anchor": "akinidd",
+      "gloss": "Prince Akinidad",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "FHN II; Griffith 1917 (REM 1003)"
+    },
+    "xrmdoye": {
+      "canonical": "xrmdoye",
+      "anchor": "xrmdoye",
+      "gloss": "King Kharamadoye",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "FHN III; Millet 1968 (REM 0094)"
+    },
+    "xrmdye": {
+      "canonical": "xrmdye",
+      "anchor": "xrmdye",
+      "gloss": "King Kharamadoye (var.)",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "FHN III; REM 0094"
+    },
+    "amnpte": {
+      "canonical": "amnpte",
+      "anchor": "amnpte",
+      "gloss": "Amun of Napata",
+      "category": "deity",
+      "layer": "A2_onomasticon",
+      "provenance": "Hintze 1960; Rilly & de Voogt 2012"
+    },
+    "pilqoy": {
+      "canonical": "pilqoy",
+      "anchor": "pilqoy",
+      "gloss": "Philae (var.)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Griffith 1912; REM 0094"
+    },
+    "simlo": {
+      "canonical": "simlo",
+      "anchor": "simlo",
+      "gloss": "wife/consort (title)",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "simlok": {
+      "canonical": "simlok",
+      "anchor": "simlo",
+      "gloss": "wife/consort-SUF",
+      "category": "allograph",
+      "layer": "A2_variant",
+      "provenance": "Rilly & de Voogt 2012; REM 0094"
+    },
+    "amnirense": {
+      "canonical": "amnirense",
+      "anchor": "amnirense",
+      "gloss": "Queen Amanirenas (gen.)",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "FHN II; REM 1003"
+    },
+    "akinid": {
+      "canonical": "akinid",
+      "anchor": "akinid",
+      "gloss": "Prince Akinidad",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "FHN II; REM 1003"
+    },
+    "tnyidmni": {
+      "canonical": "tnyidmni",
+      "anchor": "tnyidmni",
+      "gloss": "King Taneyidamani (var.)",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "FHN I; REM 1044"
+    },
+    "ntkmni": {
+      "canonical": "ntkmni",
+      "anchor": "ntkmni",
+      "gloss": "King Natakamani",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012 (Naga/Meroe)"
+    },
+    "amnitore": {
+      "canonical": "amnitore",
+      "anchor": "amnitore",
+      "gloss": "Queen Amanitore",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012 (Naga/Meroe)"
+    },
+    "amnisxeto": {
+      "canonical": "amnisxeto",
+      "anchor": "amnisxeto",
+      "gloss": "Queen Amanishakheto",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "teriteqs": {
+      "canonical": "teriteqs",
+      "anchor": "teriteqs",
+      "gloss": "King Teriteqas",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "FHN II; REM 0092 (Dakka)"
+    },
+    "wyekiye": {
+      "canonical": "wyekiye",
+      "anchor": "wyekiye",
+      "gloss": "Wayekiye (high official)",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "FHN III; REM 0089 (Medik)"
+    },
+    "arqamni": {
+      "canonical": "arqamni",
+      "anchor": "arqamni",
+      "gloss": "King Arqamani (Ergamenes)",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "adixlmni": {
+      "canonical": "adixlmni",
+      "anchor": "adixlmni",
+      "gloss": "King Adikhalamani",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "mloqorebr": {
+      "canonical": "mloqorebr",
+      "anchor": "mloqorebr",
+      "gloss": "Maloqorebar",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "yesboxeamni": {
+      "canonical": "yesboxeamni",
+      "anchor": "yesboxeamni",
+      "gloss": "King Yesbokheamani",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "aritenyesbxe": {
+      "canonical": "aritenyesbxe",
+      "anchor": "aritenyesbxe",
+      "gloss": "King Aritenyesbokhe",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "tmi": {
+      "canonical": "tmi",
+      "anchor": "tmi",
+      "gloss": "Tami (envoy/tax collector)",
+      "category": "royal_name",
+      "layer": "A2_onomasticon",
+      "provenance": "FHN III; Philae"
+    },
+    "nlo": {
+      "canonical": "nlo",
+      "anchor": "nlo",
+      "gloss": "Karanog (Nalote)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "nlote": {
+      "canonical": "nlote",
+      "anchor": "nlote",
+      "gloss": "at Karanog (Nalote)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Griffith 1911"
+    },
+    "phrse": {
+      "canonical": "phrse",
+      "anchor": "phrse",
+      "gloss": "Faras (Pachoras)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Griffith 1922; Rilly & de Voogt 2012"
+    },
+    "pxrse": {
+      "canonical": "pxrse",
+      "anchor": "pxrse",
+      "gloss": "Faras (Pachoras)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Griffith 1922; Rilly & de Voogt 2012"
+    },
+    "sde": {
+      "canonical": "sde",
+      "anchor": "sde",
+      "gloss": "Sedeinga (Atiye)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "shye": {
+      "canonical": "shye",
+      "anchor": "shye",
+      "gloss": "Sai Island (Shaye)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "sye": {
+      "canonical": "sye",
+      "anchor": "sye",
+      "gloss": "Sai Island (var.)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "adere": {
+      "canonical": "adere",
+      "anchor": "adere",
+      "gloss": "Adere (Nubian town)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "pdeme": {
+      "canonical": "pdeme",
+      "anchor": "pdeme",
+      "gloss": "Primis / Qasr Ibrim",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "pilqe": {
+      "canonical": "pilqe",
+      "anchor": "pilqe",
+      "gloss": "Philae",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "npte": {
+      "canonical": "npte",
+      "anchor": "npte",
+      "gloss": "Napata (Gebel Barkal)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "bedewi": {
+      "canonical": "bedewi",
+      "anchor": "bedewi",
+      "gloss": "Meroe City (Bedewe)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "akine": {
+      "canonical": "akine",
+      "anchor": "akine",
+      "gloss": "Lower Nubia (Akin)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "qes": {
+      "canonical": "qes",
+      "anchor": "qes",
+      "gloss": "Kush (Qes)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "tene": {
+      "canonical": "tene",
+      "anchor": "tene",
+      "gloss": "West / Western region (Tene)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "teneke": {
+      "canonical": "teneke",
+      "anchor": "teneke",
+      "gloss": "West (Teneke)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "hrw": {
+      "canonical": "hrw",
+      "anchor": "hrw",
+      "gloss": "North (Hrw)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012; REM 0094"
+    },
+    "yereqe": {
+      "canonical": "yereqe",
+      "anchor": "yereqe",
+      "gloss": "South (Yereqe)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012; REM 0094"
+    },
+    "yireqe": {
+      "canonical": "yireqe",
+      "anchor": "yireqe",
+      "gloss": "South (Yireqe)",
+      "category": "toponym",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "apedmk": {
+      "canonical": "apedmk",
+      "anchor": "apedmk",
+      "gloss": "Apedemak (Lion God)",
+      "category": "deity",
+      "layer": "A2_onomasticon",
+      "provenance": "Griffith 1911; Rilly & de Voogt 2012"
+    },
+    "mk": {
+      "canonical": "mk",
+      "anchor": "mk",
+      "gloss": "god (Maka)",
+      "category": "deity",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "mke": {
+      "canonical": "mke",
+      "anchor": "mke",
+      "gloss": "god (var.)",
+      "category": "deity",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "ms": {
+      "canonical": "ms",
+      "anchor": "ms",
+      "gloss": "Mash (Sun God)",
+      "category": "deity",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "msn": {
+      "canonical": "msn",
+      "anchor": "msn",
+      "gloss": "Mash (Sun God, var.)",
+      "category": "deity",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "sbomkr": {
+      "canonical": "sbomkr",
+      "anchor": "sbomkr",
+      "gloss": "Sebiumeker (Creator God)",
+      "category": "deity",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "aremsn": {
+      "canonical": "aremsn",
+      "anchor": "aremsn",
+      "gloss": "Arensnuphis",
+      "category": "deity",
+      "layer": "A2_onomasticon",
+      "provenance": "Rilly & de Voogt 2012"
+    },
+    "l": {
+      "canonical": "l",
+      "anchor": "l",
+      "gloss": "DET",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "singular determiner (enclitic, Rilly & de Voogt 2012)"
+    },
+    "li": {
+      "canonical": "li",
+      "anchor": "li",
+      "gloss": "DET",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "singular determiner (var. li, Rilly & de Voogt 2012)"
+    },
+    "le": {
+      "canonical": "le",
+      "anchor": "le",
+      "gloss": "DET",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "singular determiner (var. le, Rilly & de Voogt 2012)"
+    },
+    "lo": {
+      "canonical": "lo",
+      "anchor": "lo",
+      "gloss": "DET.COP",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "determiner + copula (-l-o, Rilly & de Voogt 2012)"
+    },
+    "lw": {
+      "canonical": "lw",
+      "anchor": "lw",
+      "gloss": "DET.COP",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "determiner + copula (-l-w(i), Hintze 1960; REM 1044)"
+    },
+    "lowi": {
+      "canonical": "lowi",
+      "anchor": "lowi",
+      "gloss": "DET.COP",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "determiner + copula (-l-owi, Rilly & de Voogt 2012)"
+    },
+    "leb": {
+      "canonical": "leb",
+      "anchor": "leb",
+      "gloss": "DET.PL",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "plural determiner (enclitic, Rilly & de Voogt 2012)"
+    },
+    "lb": {
+      "canonical": "lb",
+      "anchor": "lb",
+      "gloss": "DET.PL",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "plural determiner (var. lb, Rilly & de Voogt 2012)"
+    },
+    "wi": {
+      "canonical": "wi",
+      "anchor": "wi",
+      "gloss": "COP",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "copula / predicative particle (Rilly & de Voogt 2012)"
+    },
+    "kwi": {
+      "canonical": "kwi",
+      "anchor": "kwi",
+      "gloss": "COP",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "copula / predicative (Rilly & de Voogt 2012)"
+    },
+    "se": {
+      "canonical": "se",
+      "anchor": "se",
+      "gloss": "GEN",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "genitive postposition ('of', Rilly & de Voogt 2012)"
+    },
+    "te": {
+      "canonical": "te",
+      "anchor": "te",
+      "gloss": "LOC",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "locative postposition ('in/at', Rilly & de Voogt 2012)"
+    },
+    "ke": {
+      "canonical": "ke",
+      "anchor": "ke",
+      "gloss": "ABL/ALL",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "ablative/allative postposition (Rilly & de Voogt 2012)"
+    },
+    "qo": {
+      "canonical": "qo",
+      "anchor": "qo",
+      "gloss": "DEM",
+      "category": "enclitic",
+      "layer": "A2_enclitic",
+      "provenance": "demonstrative ('this', Rilly & de Voogt 2012)"
+    },
+    "sirlmroke": {
+      "canonical": "sirlmroke",
+      "anchor": "siremroke",
+      "gloss": "high administrative title (var. siremroke)",
+      "category": "title",
+      "layer": "A2_confirmed_variant",
+      "provenance": "Kovetsky variants_confirmed.tsv (CC BY 4.0)"
+    },
+    "akdiyetedxelowi": {
+      "canonical": "akdiyetedxelowi",
+      "anchor": "dxe",
+      "gloss": "born of (mother) (var. dxe)",
+      "category": "kinship",
+      "layer": "A2_confirmed_variant",
+      "provenance": "Kovetsky variants_confirmed.tsv (CC BY 4.0)"
+    },
+    "bedewitel": {
+      "canonical": "bedewitel",
+      "anchor": "medewi",
+      "gloss": "Meroe (var. medewi)",
+      "category": "place",
+      "layer": "A2_confirmed_variant",
+      "provenance": "Kovetsky variants_confirmed.tsv (CC BY 4.0)"
+    },
+    "dtedxelowi": {
+      "canonical": "dtedxelowi",
+      "anchor": "tedxel",
+      "gloss": "child born of (a named mother) (var. tedxel)",
+      "category": "verb",
+      "layer": "A2_confirmed_variant",
+      "provenance": "Kovetsky variants_confirmed.tsv (CC BY 4.0)"
+    },
+    "eked": {
+      "canonical": "eked",
+      "anchor": "ked",
+      "gloss": "kill (var. ked)",
+      "category": "verb",
+      "layer": "A2_confirmed_variant",
+      "provenance": "Kovetsky variants_confirmed.tsv (CC BY 4.0)"
+    },
+    "kditebetowi": {
+      "canonical": "kditebetowi",
+      "anchor": "kdise",
+      "gloss": "sister (var. kdise)",
+      "category": "kinship",
+      "layer": "A2_confirmed_variant",
+      "provenance": "Kovetsky variants_confirmed.tsv (CC BY 4.0)"
+    },
+    "kditelewi": {
+      "canonical": "kditelewi",
+      "anchor": "kdise",
+      "gloss": "sister (var. kdise)",
+      "category": "kinship",
+      "layer": "A2_confirmed_variant",
+      "provenance": "Kovetsky variants_confirmed.tsv (CC BY 4.0)"
+    },
+    "qoriti": {
+      "canonical": "qoriti",
+      "anchor": "qoreti",
+      "gloss": "Qurta (city) (var. qoreti)",
+      "category": "place",
+      "layer": "A2_confirmed_variant",
+      "provenance": "Kovetsky variants_confirmed.tsv (CC BY 4.0)"
+    },
+    "tedxellwi": {
+      "canonical": "tedxellwi",
+      "anchor": "tedxel",
+      "gloss": "child born of (a named mother) (var. tedxel)",
+      "category": "verb",
+      "layer": "A2_confirmed_variant",
+      "provenance": "Kovetsky variants_confirmed.tsv (CC BY 4.0)"
+    },
+    "tedxli": {
+      "canonical": "tedxli",
+      "anchor": "tedxel",
+      "gloss": "child born of (a named mother) (var. tedxel)",
+      "category": "verb",
+      "layer": "A2_confirmed_variant",
+      "provenance": "Kovetsky variants_confirmed.tsv (CC BY 4.0)"
+    },
+    "terekelo": {
+      "canonical": "terekelo",
+      "anchor": "terikel",
+      "gloss": "child begotten by (a named father) (var. terikel)",
+      "category": "verb",
+      "layer": "A2_confirmed_variant",
+      "provenance": "Kovetsky variants_confirmed.tsv (CC BY 4.0)"
+    },
+    "xrpen": {
+      "canonical": "xrpen",
+      "anchor": "xrpxne",
+      "gloss": "governor (?) (var. xrpxne)",
+      "category": "title",
+      "layer": "A2_confirmed_variant",
+      "provenance": "Kovetsky variants_confirmed.tsv (CC BY 4.0)"
+    },
+    "xrpxte": {
+      "canonical": "xrpxte",
+      "anchor": "xrpxe",
+      "gloss": "governor (?) (var. xrpxe)",
+      "category": "title",
+      "layer": "A2_confirmed_variant",
+      "provenance": "Kovetsky variants_confirmed.tsv (CC BY 4.0)"
+    }
+  },
+  "quarantined_scholarly_trial": [
+    {
+      "canonical": "qo",
+      "raw_headword": "qo",
+      "kind": "function word",
+      "status": "disputed",
+      "proposed_gloss": "this, this one (demonstrative)",
+      "rilly_page": "185"
+    },
+    {
+      "canonical": "mlo",
+      "raw_headword": "mlo",
+      "kind": "adjective",
+      "status": "disputed",
+      "proposed_gloss": "good; a worthy person",
+      "rilly_page": "132"
+    },
+    {
+      "canonical": "mte",
+      "raw_headword": "mte",
+      "kind": "title",
+      "status": "disputed",
+      "proposed_gloss": "child; page (?) as title; small, young",
+      "rilly_page": "147"
+    },
+    {
+      "canonical": "xrpxe",
+      "raw_headword": "ḫrpḫe",
+      "kind": "verb",
+      "status": "stated by one",
+      "proposed_gloss": "to command, to give orders",
+      "rilly_page": "87"
+    },
+    {
+      "canonical": "ns",
+      "raw_headword": "ns",
+      "kind": "noun",
+      "status": "stated by one",
+      "proposed_gloss": "sacrifice, offering",
+      "rilly_page": "159"
+    },
+    {
+      "canonical": "nsedoke",
+      "raw_headword": "nse doke",
+      "kind": "noun",
+      "status": "disputed",
+      "proposed_gloss": "a fine offering, hoped for the dead",
+      "rilly_page": "159"
+    },
+    {
+      "canonical": "qor",
+      "raw_headword": "qor",
+      "kind": "other",
+      "status": "stated by one",
+      "proposed_gloss": "the ruler (qore with article)",
+      "rilly_page": "188"
+    },
+    {
+      "canonical": "tqi",
+      "raw_headword": "tqi",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "priestly title serving Amanap and Mash",
+      "rilly_page": "246"
+    },
+    {
+      "canonical": "pke",
+      "raw_headword": "pke",
+      "kind": "noun",
+      "status": "stated by one",
+      "proposed_gloss": "a blessing or favour (positive sense)",
+      "rilly_page": "173"
+    },
+    {
+      "canonical": "slhs",
+      "raw_headword": "slẖs",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "mid-ranking priestly title, Amanap's clergy",
+      "rilly_page": "211"
+    },
+    {
+      "canonical": "tewiseti",
+      "raw_headword": "tewiseti",
+      "kind": "noun",
+      "status": "stated by one",
+      "proposed_gloss": "worship, adoration (from Demotic)",
+      "rilly_page": "234"
+    },
+    {
+      "canonical": "pwrite",
+      "raw_headword": "pwrite (2)",
+      "kind": "noun",
+      "status": "disputed",
+      "proposed_gloss": "life, as a divine gift to rulers",
+      "rilly_page": "179"
+    },
+    {
+      "canonical": "teter",
+      "raw_headword": "teter",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "priestly title; gods include Amun and Mut",
+      "rilly_page": "234"
+    },
+    {
+      "canonical": "xlbine",
+      "raw_headword": "ḫlbine",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "title of an official under the viceroy",
+      "rilly_page": "86"
+    },
+    {
+      "canonical": "xlhl",
+      "raw_headword": "ḫlẖl",
+      "kind": "noun",
+      "status": "stated by one",
+      "proposed_gloss": "a great meal",
+      "rilly_page": "86"
+    },
+    {
+      "canonical": "pesto",
+      "raw_headword": "pesto",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "viceroy (short form of peseto)",
+      "rilly_page": "171"
+    },
+    {
+      "canonical": "tkk",
+      "raw_headword": "tkk",
+      "kind": "verb",
+      "status": "stated by one",
+      "proposed_gloss": "to plunder, loot",
+      "rilly_page": "239"
+    },
+    {
+      "canonical": "deseke",
+      "raw_headword": "deseke",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "priestly title",
+      "rilly_page": "69"
+    },
+    {
+      "canonical": "sleqene",
+      "raw_headword": "sleqene",
+      "kind": "title",
+      "status": "disputed",
+      "proposed_gloss": "title in both clergy and civil service",
+      "rilly_page": "210"
+    },
+    {
+      "canonical": "snte",
+      "raw_headword": "snte",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "senior priestly title (Amanap's high priests)",
+      "rilly_page": "215"
+    },
+    {
+      "canonical": "ssimete",
+      "raw_headword": "ssimete",
+      "kind": "title",
+      "status": "disputed",
+      "proposed_gloss": "a priestly or temple-service office",
+      "rilly_page": "220"
+    },
+    {
+      "canonical": "tk",
+      "raw_headword": "tk (2)",
+      "kind": "verb",
+      "status": "disputed",
+      "proposed_gloss": "to love, to honour",
+      "rilly_page": "237"
+    },
+    {
+      "canonical": "xbxne",
+      "raw_headword": "ḫbḫne",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "official of the royal household",
+      "rilly_page": "84"
+    },
+    {
+      "canonical": "mdese",
+      "raw_headword": "mdese",
+      "kind": "noun",
+      "status": "stated by one",
+      "proposed_gloss": "probably a god's direct descendant",
+      "rilly_page": "120"
+    },
+    {
+      "canonical": "qoro",
+      "raw_headword": "qor-o",
+      "kind": "other",
+      "status": "stated by one",
+      "proposed_gloss": "he is the ruler",
+      "rilly_page": "194"
+    },
+    {
+      "canonical": "ttne",
+      "raw_headword": "ttne",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "title of a royal household official",
+      "rilly_page": "248"
+    },
+    {
+      "canonical": "ye",
+      "raw_headword": "ye- (2)",
+      "kind": "function word",
+      "status": "proposed",
+      "proposed_gloss": "verbal prefix (?), like t- in naming parents",
+      "rilly_page": "266"
+    },
+    {
+      "canonical": "aqese",
+      "raw_headword": "aqese",
+      "kind": "function word",
+      "status": "stated by one",
+      "proposed_gloss": "his or her (possessive)",
+      "rilly_page": "33"
+    },
+    {
+      "canonical": "dime",
+      "raw_headword": "dime",
+      "kind": "noun",
+      "status": "disputed",
+      "proposed_gloss": "cow",
+      "rilly_page": "72"
+    },
+    {
+      "canonical": "mkesxe",
+      "raw_headword": "mkesḫe",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "senior priestly title (Mash, Amun, Amanap)",
+      "rilly_page": "129"
+    },
+    {
+      "canonical": "qetneyineqeli",
+      "raw_headword": "qetneyineqeli",
+      "kind": "epithet",
+      "status": "stated by one",
+      "proposed_gloss": "dialect spelling of the epithet wetneyiqeli",
+      "rilly_page": "184"
+    },
+    {
+      "canonical": "apotelh",
+      "raw_headword": "apote-lẖ",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "head envoy",
+      "rilly_page": "32"
+    },
+    {
+      "canonical": "ntki",
+      "raw_headword": "ntki",
+      "kind": "noun",
+      "status": "disputed",
+      "proposed_gloss": "probably strength, a divine gift",
+      "rilly_page": "161"
+    },
+    {
+      "canonical": "qoli",
+      "raw_headword": "qoli",
+      "kind": "function word",
+      "status": "disputed",
+      "proposed_gloss": "this (pronoun qo plus article)",
+      "rilly_page": "187"
+    },
+    {
+      "canonical": "trtekese",
+      "raw_headword": "trtekese",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "priestly title of Apedemak's cult, royal holders",
+      "rilly_page": "248"
+    },
+    {
+      "canonical": "xlbi",
+      "raw_headword": "ḫlbi",
+      "kind": "noun",
+      "status": "disputed",
+      "proposed_gloss": "bull",
+      "rilly_page": "85"
+    },
+    {
+      "canonical": "aqebese",
+      "raw_headword": "aqebese",
+      "kind": "function word",
+      "status": "proposed",
+      "proposed_gloss": "their (plural possessive pronoun)",
+      "rilly_page": "32"
+    },
+    {
+      "canonical": "axide",
+      "raw_headword": "aḫide",
+      "kind": "verb",
+      "status": "disputed",
+      "proposed_gloss": "to offer, hand over, send",
+      "rilly_page": "18"
+    },
+    {
+      "canonical": "ktke",
+      "raw_headword": "ktke",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "Kandake, Candace",
+      "rilly_page": "110"
+    },
+    {
+      "canonical": "mkdi",
+      "raw_headword": "mkdi",
+      "kind": "noun",
+      "status": "stated by one",
+      "proposed_gloss": "goddess",
+      "rilly_page": "127"
+    },
+    {
+      "canonical": "ntke",
+      "raw_headword": "ntke (1)",
+      "kind": "noun",
+      "status": "stated by one",
+      "proposed_gloss": "likely 'strength'",
+      "rilly_page": "160"
+    },
+    {
+      "canonical": "slh",
+      "raw_headword": "slẖ",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "priestly title in Amanap's cult",
+      "rilly_page": "211"
+    },
+    {
+      "canonical": "snmdese",
+      "raw_headword": "snmdese",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "viceroy's official; probably variant of stmdese",
+      "rilly_page": "214"
+    },
+    {
+      "canonical": "tbqo",
+      "raw_headword": "tbqo",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "a high administrative office",
+      "rilly_page": "227"
+    },
+    {
+      "canonical": "asente",
+      "raw_headword": "asente",
+      "kind": "title",
+      "status": "proposed",
+      "proposed_gloss": "senior priestly title (cf. snte)",
+      "rilly_page": "44"
+    },
+    {
+      "canonical": "ireqe",
+      "raw_headword": "ireqe",
+      "kind": "noun",
+      "status": "stated by one",
+      "proposed_gloss": "south; a form of yireqe",
+      "rilly_page": "96"
+    },
+    {
+      "canonical": "mleyi",
+      "raw_headword": "mleyi",
+      "kind": "adjective",
+      "status": "stated by one",
+      "proposed_gloss": "probably a form of mlowi (noun)",
+      "rilly_page": "131"
+    },
+    {
+      "canonical": "mloyose",
+      "raw_headword": "mloyose",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "title tied to Napatan Amun; form of mleyose",
+      "rilly_page": "135"
+    },
+    {
+      "canonical": "mtmte",
+      "raw_headword": "mtmte",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "title, maybe reduplicated from mte",
+      "rilly_page": "148"
+    },
+    {
+      "canonical": "mheyose",
+      "raw_headword": "mẖeyose",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "title formed from mẖe 'abundant'",
+      "rilly_page": "125"
+    },
+    {
+      "canonical": "qewi",
+      "raw_headword": "qewi",
+      "kind": "function word",
+      "status": "disputed",
+      "proposed_gloss": "this one is (form of qowi)",
+      "rilly_page": "185"
+    },
+    {
+      "canonical": "qorbse",
+      "raw_headword": "qorbse",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "title: belonging to the rulers (plural)",
+      "rilly_page": "188"
+    },
+    {
+      "canonical": "slw",
+      "raw_headword": "slw",
+      "kind": "noun",
+      "status": "stated by one",
+      "proposed_gloss": "one wielding authority, human or divine",
+      "rilly_page": "212"
+    },
+    {
+      "canonical": "snptete",
+      "raw_headword": "snptete",
+      "kind": "epithet",
+      "status": "disputed",
+      "proposed_gloss": "an epithet of the god Amun",
+      "rilly_page": "214"
+    },
+    {
+      "canonical": "wle",
+      "raw_headword": "wle",
+      "kind": "noun",
+      "status": "stated by one",
+      "proposed_gloss": "dog",
+      "rilly_page": "257"
+    },
+    {
+      "canonical": "ateqi",
+      "raw_headword": "ateqi",
+      "kind": "title",
+      "status": "stated by one",
+      "proposed_gloss": "priestly title; likely another spelling of tqi",
+      "rilly_page": "47"
+    },
+    {
+      "canonical": "dxno",
+      "raw_headword": "dḫno",
+      "kind": "other",
+      "status": "stated by one",
+      "proposed_gloss": "another form of ydḫno",
+      "rilly_page": "71"
+    },
+    {
+      "canonical": "esebe",
+      "raw_headword": "esebe",
+      "kind": "other",
+      "status": "stated by one",
+      "proposed_gloss": "another form of yesebe",
+      "rilly_page": "81"
+    },
+    {
+      "canonical": "mtekdi",
+      "raw_headword": "mtekdi",
+      "kind": "noun",
+      "status": "stated by one",
+      "proposed_gloss": "compound: mte plus kdi 'woman'",
+      "rilly_page": "148"
+    },
+    {
+      "canonical": "nobo",
+      "raw_headword": "nobo",
+      "kind": "adjective",
+      "status": "stated by one",
+      "proposed_gloss": "Nubian (of the Noba)",
+      "rilly_page": "157"
+    },
+    {
+      "canonical": "nsper",
+      "raw_headword": "ns per",
+      "kind": "noun",
+      "status": "disputed",
+      "proposed_gloss": "a kind of sacrifice; per unclear",
+      "rilly_page": "160"
+    },
+    {
+      "canonical": "qorode",
+      "raw_headword": "qorode",
+      "kind": "adjective",
+      "status": "disputed",
+      "proposed_gloss": "perhaps adjective derived from qore, 'king'",
+      "rilly_page": "194"
+    }
+  ],
+  "formulaic_phrases": [
+    {
+      "pattern": "wos asori",
+      "gloss": "O Isis, O Osiris! (funerary invocation)",
+      "domain": "funerary_invocation"
+    },
+    {
+      "pattern": "wosi soreyi",
+      "gloss": "O Isis, O Osiris! (vocative invocation)",
+      "domain": "funerary_invocation"
+    },
+    {
+      "pattern": "wos soreyi",
+      "gloss": "O Isis, O Osiris! (vocative invocation)",
+      "domain": "funerary_invocation"
+    },
+    {
+      "pattern": "ato mhe",
+      "gloss": "abundant water (libation formula)",
+      "domain": "funerary_offering"
+    },
+    {
+      "pattern": "ato mxe",
+      "gloss": "abundant water (libation formula)",
+      "domain": "funerary_offering"
+    },
+    {
+      "pattern": "at mhe",
+      "gloss": "abundant bread (food offering formula)",
+      "domain": "funerary_offering"
+    },
+    {
+      "pattern": "at mxe",
+      "gloss": "abundant bread (food offering formula)",
+      "domain": "funerary_offering"
+    },
+    {
+      "pattern": "mhe pshrkete",
+      "gloss": "may you give abundantly (benediction A)",
+      "domain": "funerary_offering"
+    },
+    {
+      "pattern": "mxe psxrkete",
+      "gloss": "may you give abundantly (benediction A)",
+      "domain": "funerary_offering"
+    },
+    {
+      "pattern": "qoreli kdweli",
+      "gloss": "the Ruler, the Kandake (royal protocol)",
+      "domain": "royal_protocol"
+    },
+    {
+      "pattern": "pqrneyi pestoneyi",
+      "gloss": "O Prince, O Viceroy (Akinidad titulary)",
+      "domain": "royal_protocol"
+    },
+    {
+      "pattern": "qore tnyidamani",
+      "gloss": "King Taneyidamani (royal protocol)",
+      "domain": "royal_protocol"
+    },
+    {
+      "pattern": "amni npte",
+      "gloss": "Amun of Napata (state cult)",
+      "domain": "divine_cult"
+    },
+    {
+      "pattern": "pelmos atolis",
+      "gloss": "general of the river/water (admiral)",
+      "domain": "title_compound"
+    },
+    {
+      "pattern": "pelmos adblis",
+      "gloss": "general of the land (army commander)",
+      "domain": "title_compound"
+    },
+    {
+      "pattern": "ant amni",
+      "gloss": "priest of Amun",
+      "domain": "title_compound"
+    },
+    {
+      "pattern": "ant wos",
+      "gloss": "priest of Isis",
+      "domain": "title_compound"
+    },
+    {
+      "pattern": "ant ms",
+      "gloss": "priest of Mash (Sun God)",
+      "domain": "title_compound"
+    }
+  ]
+}

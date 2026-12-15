@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Meroitic Computational Decipherment Laboratory (meroitic-decipherment-lab)"
+message: "If you use this software, monograph, or experimental pipeline, please cite it using these metadata."
+type: software
+authors:
+  - family-names: "Frąckiewicz"
+    given-names: "Jakub"
+repository-code: "https://github.com/KubaFracek/meroitic-decipherment-lab"
+abstract: "A reproducible, zero-leakage computational decipherment laboratory (Waves 1–5, EXP00–EXP32) for the Meroitic language (Kingdom of Kush), featuring an anti-augmentation epigraphic corpus (428 unique inscriptions, 8,110 clean tokens), unsupervised cross-genre agglutinative morphology, Egyptian/Demotic loanword calibration, a 15-language blind phylogenetic showdown resolving Rilly (NES) vs. Rowan (Afro-Asiatic), clean Orthogonal Procrustes alignment to Egyptian AES, Napatan royal annals comparison, non-ps Bayesian EM with negative controls, and deterministic Interlinear Reader v5."
+keywords:
+  - meroitic
+  - computational decipherment
+  - historical linguistics
+  - old nubian
+  - northern east sudanic
+  - epigraphy
+license: MIT
+version: "5.0.0"
+date-released: "2026-12-15"

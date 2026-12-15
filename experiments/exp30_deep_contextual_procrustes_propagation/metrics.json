@@ -1,0 +1,894 @@
+{
+  "experiment": "exp30_deep_contextual_procrustes_propagation",
+  "seed": 20261215,
+  "corpus_v5_vocab_size": 666,
+  "egyptian_aes_vocab_size": 184,
+  "procrustes_v5_to_egyptian_aes": {
+    "n_shared_anchors": 14,
+    "shared_pairs": [
+      [
+        "mk",
+        "nṯr"
+      ],
+      [
+        "amni",
+        "jmn"
+      ],
+      [
+        "wos",
+        "ꜣst"
+      ],
+      [
+        "asori",
+        "wsjr"
+      ],
+      [
+        "abr",
+        "z"
+      ],
+      [
+        "kdi",
+        "ḥmt"
+      ],
+      [
+        "ste",
+        "mwt"
+      ],
+      [
+        "ar",
+        "zꜣ"
+      ],
+      [
+        "kdise",
+        "snt"
+      ],
+      [
+        "wide",
+        "sn"
+      ],
+      [
+        "at",
+        "t"
+      ],
+      [
+        "to",
+        "tꜣ"
+      ],
+      [
+        "pwrite",
+        "ꜥnḫ"
+      ],
+      [
+        "npte",
+        "pr"
+      ]
+    ],
+    "loo_mean_cosine": 0.3857,
+    "null_mean_cosine": 0.2082,
+    "loo_roc_auc": 0.6444,
+    "loo_top1_recall": 0.0,
+    "loo_top3_recall": 0.3571,
+    "loo_mrr": 0.2593,
+    "perm_p": 0.01998,
+    "bh_q": 0.05994,
+    "passes_bh_fdr_005": false
+  },
+  "procrustes_v5_to_basque_control": {
+    "n_shared_anchors": 16,
+    "shared_pairs": [
+      [
+        "abr",
+        "gizon"
+      ],
+      [
+        "kdi",
+        "emakume"
+      ],
+      [
+        "ste",
+        "ama"
+      ],
+      [
+        "ar",
+        "haur"
+      ],
+      [
+        "ato",
+        "ur"
+      ],
+      [
+        "mlo",
+        "on"
+      ],
+      [
+        "lh",
+        "handi"
+      ],
+      [
+        "mhe",
+        "asko"
+      ],
+      [
+        "to",
+        "lur"
+      ],
+      [
+        "l",
+        "eman"
+      ],
+      [
+        "ked",
+        "hil"
+      ],
+      [
+        "dm",
+        "hartu"
+      ],
+      [
+        "are",
+        "eman"
+      ],
+      [
+        "k",
+        "ekarri"
+      ],
+      [
+        "sxe",
+        "txiki"
+      ],
+      [
+        "pwrite",
+        "bizi"
+      ]
+    ],
+    "loo_mean_cosine": 0.0661,
+    "null_mean_cosine": 0.236,
+    "loo_roc_auc": 0.2836,
+    "loo_top1_recall": 0.0,
+    "loo_top3_recall": 0.0,
+    "loo_mrr": 0.0896,
+    "perm_p": 0.98002,
+    "bh_q": 0.98002,
+    "passes_bh_fdr_005": false
+  },
+  "procrustes_v5_to_finnish_control": {
+    "n_shared_anchors": 13,
+    "shared_pairs": [
+      [
+        "abr",
+        "mies"
+      ],
+      [
+        "kdi",
+        "nainen"
+      ],
+      [
+        "ste",
+        "äiti"
+      ],
+      [
+        "ar",
+        "lapsi"
+      ],
+      [
+        "mlo",
+        "hyvä"
+      ],
+      [
+        "lh",
+        "suuri"
+      ],
+      [
+        "mhe",
+        "paljon"
+      ],
+      [
+        "to",
+        "maa"
+      ],
+      [
+        "l",
+        "antaa"
+      ],
+      [
+        "dm",
+        "ottaa"
+      ],
+      [
+        "k",
+        "tuoda"
+      ],
+      [
+        "sxe",
+        "pieni"
+      ],
+      [
+        "pwrite",
+        "elämä"
+      ]
+    ],
+    "loo_mean_cosine": 0.2465,
+    "null_mean_cosine": 0.2034,
+    "loo_roc_auc": 0.5271,
+    "loo_top1_recall": 0.0769,
+    "loo_top3_recall": 0.3077,
+    "loo_mrr": 0.285,
+    "perm_p": 0.30969,
+    "bh_q": 0.464535,
+    "passes_bh_fdr_005": false
+  },
+  "focus_royal_stem_projections": {
+    "qebe": {
+      "lemmatized_key": "qebe",
+      "in_v5_ppmi_vocab": true,
+      "meroitic_v5_neighbors": [
+        {
+          "stem": "emoqe",
+          "cos": 0.9141,
+          "gloss": "?"
+        },
+        {
+          "stem": "qom",
+          "cos": 0.7834,
+          "gloss": "?"
+        },
+        {
+          "stem": "tkt",
+          "cos": 0.7831,
+          "gloss": "?"
+        },
+        {
+          "stem": "mlew",
+          "cos": 0.7611,
+          "gloss": "?"
+        },
+        {
+          "stem": "yesebe",
+          "cos": 0.7583,
+          "gloss": "?"
+        }
+      ],
+      "projected_egyptian_aes_neighbors": [
+        {
+          "egyptian_aes": "ṯn",
+          "cos": 0.7267,
+          "gloss": "you (pl)/this"
+        },
+        {
+          "egyptian_aes": "swḏ",
+          "cos": 0.7181,
+          "gloss": "hand over/bequeath"
+        },
+        {
+          "egyptian_aes": "ḥr",
+          "cos": 0.6903,
+          "gloss": "upon/Horus"
+        },
+        {
+          "egyptian_aes": "ḏd",
+          "cos": 0.6809,
+          "gloss": "say/speak"
+        },
+        {
+          "egyptian_aes": "ḥtp",
+          "cos": 0.6604,
+          "gloss": "offering/peace"
+        }
+      ]
+    },
+    "seb": {
+      "lemmatized_key": "seb",
+      "in_v5_ppmi_vocab": true,
+      "meroitic_v5_neighbors": [
+        {
+          "stem": "enoqe",
+          "cos": 0.9318,
+          "gloss": "?"
+        },
+        {
+          "stem": "mke",
+          "cos": 0.8807,
+          "gloss": "?"
+        },
+        {
+          "stem": "lxe",
+          "cos": 0.8745,
+          "gloss": "?"
+        },
+        {
+          "stem": "en",
+          "cos": 0.8623,
+          "gloss": "?"
+        },
+        {
+          "stem": "no",
+          "cos": 0.8419,
+          "gloss": "?"
+        }
+      ],
+      "projected_egyptian_aes_neighbors": [
+        {
+          "egyptian_aes": "jm",
+          "cos": 0.6782,
+          "gloss": "therein/among"
+        },
+        {
+          "egyptian_aes": "nṯr",
+          "cos": 0.6526,
+          "gloss": "god"
+        },
+        {
+          "egyptian_aes": "pt",
+          "cos": 0.6447,
+          "gloss": "sky/heaven"
+        },
+        {
+          "egyptian_aes": "wtḥrw",
+          "cos": 0.6226,
+          "gloss": "embalmer/ritualist"
+        },
+        {
+          "egyptian_aes": "ꜥnḫt",
+          "cos": 0.6204,
+          "gloss": "(AES unglossed)"
+        }
+      ]
+    },
+    "wte": {
+      "lemmatized_key": "wte",
+      "in_v5_ppmi_vocab": true,
+      "meroitic_v5_neighbors": [
+        {
+          "stem": "kelw",
+          "cos": 0.8719,
+          "gloss": "and, also"
+        },
+        {
+          "stem": "ipx",
+          "cos": 0.8699,
+          "gloss": "?"
+        },
+        {
+          "stem": "asr",
+          "cos": 0.838,
+          "gloss": "meat, animal"
+        },
+        {
+          "stem": "de",
+          "cos": 0.8355,
+          "gloss": "?"
+        },
+        {
+          "stem": "tkk",
+          "cos": 0.8174,
+          "gloss": "plunder, pillage"
+        }
+      ],
+      "projected_egyptian_aes_neighbors": [
+        {
+          "egyptian_aes": "ḏd",
+          "cos": 0.6763,
+          "gloss": "say/speak"
+        },
+        {
+          "egyptian_aes": "ẖrdpl",
+          "cos": 0.6379,
+          "gloss": "children"
+        },
+        {
+          "egyptian_aes": "wꜣst",
+          "cos": 0.6291,
+          "gloss": "Thebes"
+        },
+        {
+          "egyptian_aes": "ḥtp",
+          "cos": 0.614,
+          "gloss": "offering/peace"
+        },
+        {
+          "egyptian_aes": "rḏit",
+          "cos": 0.6046,
+          "gloss": "(AES unglossed)"
+        }
+      ]
+    },
+    "yitnide": {
+      "lemmatized_key": "yitnide",
+      "in_v5_ppmi_vocab": true,
+      "meroitic_v5_neighbors": [
+        {
+          "stem": "tkk",
+          "cos": 0.8132,
+          "gloss": "plunder, pillage"
+        },
+        {
+          "stem": "SUF:xe",
+          "cos": 0.7889,
+          "gloss": "?"
+        },
+        {
+          "stem": "kdke",
+          "cos": 0.7752,
+          "gloss": "queen-mother (Candace)"
+        },
+        {
+          "stem": "asr",
+          "cos": 0.7699,
+          "gloss": "meat, animal"
+        },
+        {
+          "stem": "bl",
+          "cos": 0.7537,
+          "gloss": "?"
+        }
+      ],
+      "projected_egyptian_aes_neighbors": [
+        {
+          "egyptian_aes": "ḏd",
+          "cos": 0.7048,
+          "gloss": "say/speak"
+        },
+        {
+          "egyptian_aes": "wꜣst",
+          "cos": 0.6955,
+          "gloss": "Thebes"
+        },
+        {
+          "egyptian_aes": "ẖrdpl",
+          "cos": 0.646,
+          "gloss": "children"
+        },
+        {
+          "egyptian_aes": "ṯn",
+          "cos": 0.6421,
+          "gloss": "you (pl)/this"
+        },
+        {
+          "egyptian_aes": "jmnwꜣḥsw",
+          "cos": 0.6171,
+          "gloss": "(AES unglossed)"
+        }
+      ]
+    },
+    "trodeb": {
+      "lemmatized_key": "trode",
+      "in_v5_ppmi_vocab": true,
+      "meroitic_v5_neighbors": [
+        {
+          "stem": "im",
+          "cos": 0.7991,
+          "gloss": "?"
+        },
+        {
+          "stem": "kdke",
+          "cos": 0.7736,
+          "gloss": "queen-mother (Candace)"
+        },
+        {
+          "stem": "etk",
+          "cos": 0.7391,
+          "gloss": "?"
+        },
+        {
+          "stem": "ame",
+          "cos": 0.7011,
+          "gloss": "?"
+        },
+        {
+          "stem": "yd",
+          "cos": 0.688,
+          "gloss": "?"
+        }
+      ],
+      "projected_egyptian_aes_neighbors": [
+        {
+          "egyptian_aes": "prꜥnḫ",
+          "cos": 0.7918,
+          "gloss": "(AES unglossed)"
+        },
+        {
+          "egyptian_aes": "jdnw",
+          "cos": 0.7864,
+          "gloss": "deputy/viceroy"
+        },
+        {
+          "egyptian_aes": "ꜥmjpt",
+          "cos": 0.7819,
+          "gloss": "(AES unglossed)"
+        },
+        {
+          "egyptian_aes": "pr",
+          "cos": 0.7761,
+          "gloss": "house/temple"
+        },
+        {
+          "egyptian_aes": "rꜥwjtmw",
+          "cos": 0.7721,
+          "gloss": "(AES unglossed)"
+        }
+      ]
+    },
+    "kek": {
+      "lemmatized_key": "kek",
+      "in_v5_ppmi_vocab": true,
+      "meroitic_v5_neighbors": [
+        {
+          "stem": "mk",
+          "cos": 0.8733,
+          "gloss": "god, deity"
+        },
+        {
+          "stem": "arre",
+          "cos": 0.8183,
+          "gloss": "?"
+        },
+        {
+          "stem": "lte",
+          "cos": 0.7945,
+          "gloss": "?"
+        },
+        {
+          "stem": "sx",
+          "cos": 0.7733,
+          "gloss": "?"
+        },
+        {
+          "stem": "sor",
+          "cos": 0.763,
+          "gloss": "?"
+        }
+      ],
+      "projected_egyptian_aes_neighbors": [
+        {
+          "egyptian_aes": "pt",
+          "cos": 0.9034,
+          "gloss": "sky/heaven"
+        },
+        {
+          "egyptian_aes": "wtḥrw",
+          "cos": 0.8621,
+          "gloss": "embalmer/ritualist"
+        },
+        {
+          "egyptian_aes": "tꜣ",
+          "cos": 0.7648,
+          "gloss": "land/earth"
+        },
+        {
+          "egyptian_aes": "jm",
+          "cos": 0.7533,
+          "gloss": "therein/among"
+        },
+        {
+          "egyptian_aes": "nṯr",
+          "cos": 0.7305,
+          "gloss": "god"
+        }
+      ]
+    },
+    "ihlhto": {
+      "lemmatized_key": "ihlh",
+      "in_v5_ppmi_vocab": true,
+      "meroitic_v5_neighbors": [
+        {
+          "stem": "qes",
+          "cos": 0.8871,
+          "gloss": "Kush"
+        },
+        {
+          "stem": "wke",
+          "cos": 0.7742,
+          "gloss": "?"
+        },
+        {
+          "stem": "sor",
+          "cos": 0.7598,
+          "gloss": "?"
+        },
+        {
+          "stem": "yo",
+          "cos": 0.7461,
+          "gloss": "?"
+        },
+        {
+          "stem": "to",
+          "cos": 0.7309,
+          "gloss": "?"
+        }
+      ],
+      "projected_egyptian_aes_neighbors": [
+        {
+          "egyptian_aes": "znwsrt",
+          "cos": 0.7638,
+          "gloss": "(AES unglossed)"
+        },
+        {
+          "egyptian_aes": "zꜣtptḥ",
+          "cos": 0.7043,
+          "gloss": "(AES unglossed)"
+        },
+        {
+          "egyptian_aes": "tꜣ",
+          "cos": 0.6876,
+          "gloss": "land/earth"
+        },
+        {
+          "egyptian_aes": "jmn",
+          "cos": 0.6547,
+          "gloss": "Amun"
+        },
+        {
+          "egyptian_aes": "šmꜥyt",
+          "cos": 0.6343,
+          "gloss": "(AES unglossed)"
+        }
+      ]
+    },
+    "aleqese": {
+      "lemmatized_key": "aleqe",
+      "in_v5_ppmi_vocab": true,
+      "meroitic_v5_neighbors": [
+        {
+          "stem": "are",
+          "cos": 0.7955,
+          "gloss": "take, receive (seize)"
+        },
+        {
+          "stem": "arre",
+          "cos": 0.7671,
+          "gloss": "?"
+        },
+        {
+          "stem": "wd",
+          "cos": 0.7279,
+          "gloss": "?"
+        },
+        {
+          "stem": "wide",
+          "cos": 0.7246,
+          "gloss": "brother"
+        },
+        {
+          "stem": "yesebe",
+          "cos": 0.7171,
+          "gloss": "?"
+        }
+      ],
+      "projected_egyptian_aes_neighbors": [
+        {
+          "egyptian_aes": "wy",
+          "cos": 0.7787,
+          "gloss": "how! (exclam.)"
+        },
+        {
+          "egyptian_aes": "tꜣ",
+          "cos": 0.7572,
+          "gloss": "land/earth"
+        },
+        {
+          "egyptian_aes": "zẖꜣw",
+          "cos": 0.7553,
+          "gloss": "(AES unglossed)"
+        },
+        {
+          "egyptian_aes": "ꜥnḫwpl",
+          "cos": 0.7262,
+          "gloss": "(AES unglossed)"
+        },
+        {
+          "egyptian_aes": "ẖrjḥꜣbt",
+          "cos": 0.7252,
+          "gloss": "(AES unglossed)"
+        }
+      ]
+    },
+    "wse": {
+      "lemmatized_key": "wse",
+      "in_v5_ppmi_vocab": true,
+      "meroitic_v5_neighbors": [
+        {
+          "stem": "mtr",
+          "cos": 0.9535,
+          "gloss": "?"
+        },
+        {
+          "stem": "yireqw",
+          "cos": 0.9505,
+          "gloss": "?"
+        },
+        {
+          "stem": "adere",
+          "cos": 0.9442,
+          "gloss": "?"
+        },
+        {
+          "stem": "hrw",
+          "cos": 0.9181,
+          "gloss": "north"
+        },
+        {
+          "stem": "SUF:ke",
+          "cos": 0.8611,
+          "gloss": "?"
+        }
+      ],
+      "projected_egyptian_aes_neighbors": [
+        {
+          "egyptian_aes": "jdnw",
+          "cos": 0.619,
+          "gloss": "deputy/viceroy"
+        },
+        {
+          "egyptian_aes": "pr",
+          "cos": 0.6125,
+          "gloss": "house/temple"
+        },
+        {
+          "egyptian_aes": "zꜣ",
+          "cos": 0.558,
+          "gloss": "son"
+        },
+        {
+          "egyptian_aes": "tyjj",
+          "cos": 0.5385,
+          "gloss": "(AES unglossed)"
+        },
+        {
+          "egyptian_aes": "ꜥmjpt",
+          "cos": 0.4978,
+          "gloss": "(AES unglossed)"
+        }
+      ]
+    },
+    "eqe": {
+      "lemmatized_key": "eqe",
+      "in_v5_ppmi_vocab": true,
+      "meroitic_v5_neighbors": [
+        {
+          "stem": "sxe",
+          "cos": 0.7889,
+          "gloss": "?"
+        },
+        {
+          "stem": "to",
+          "cos": 0.7485,
+          "gloss": "?"
+        },
+        {
+          "stem": "em",
+          "cos": 0.733,
+          "gloss": "?"
+        },
+        {
+          "stem": "txn",
+          "cos": 0.7103,
+          "gloss": "?"
+        },
+        {
+          "stem": "en",
+          "cos": 0.7077,
+          "gloss": "?"
+        }
+      ],
+      "projected_egyptian_aes_neighbors": [
+        {
+          "egyptian_aes": "wy",
+          "cos": 0.7737,
+          "gloss": "how! (exclam.)"
+        },
+        {
+          "egyptian_aes": "rꜥms",
+          "cos": 0.7014,
+          "gloss": "Ramesses"
+        },
+        {
+          "egyptian_aes": "jmjsꜣ",
+          "cos": 0.6933,
+          "gloss": "(AES unglossed)"
+        },
+        {
+          "egyptian_aes": "nw",
+          "cos": 0.6872,
+          "gloss": "(AES unglossed)"
+        },
+        {
+          "egyptian_aes": "ḏt",
+          "cos": 0.6724,
+          "gloss": "forever"
+        }
+      ]
+    }
+  },
+  "three_way_convergence_matrix": [
+    {
+      "stem": "qebe",
+      "exp28_napatan_zone": "REM 1003:military_action(6)",
+      "exp29_em_pan_nes": "kab 'essen, pre-Nubian' (EM=-0.86, q=0.62, gate=FAIL)",
+      "exp30_meroitic_v5_nn": "emoqe(?:0.91), qom(?:0.78), tkt(?:0.78)",
+      "exp30_egyptian_aes_nn": "ṯn(you (pl)/this:0.73), swḏ(hand over/bequeath:0.72), ḥr(upon/Horus:0.69)",
+      "statistically_validated_meaning": false,
+      "status": "HYPOTHESIS_ONLY_UNVALIDATED"
+    },
+    {
+      "stem": "seb",
+      "exp28_napatan_zone": "REM 1003:geo_itinerary(16); REM 1044:royal_protocol(9)",
+      "exp29_em_pan_nes": "síbe 'mud, clay' (EM=-0.49, q=0.50, gate=FAIL)",
+      "exp30_meroitic_v5_nn": "enoqe(?:0.93), mke(?:0.88), lxe(?:0.87)",
+      "exp30_egyptian_aes_nn": "jm(therein/among:0.68), nṯr(god:0.65), pt(sky/heaven:0.64)",
+      "statistically_validated_meaning": false,
+      "status": "HYPOTHESIS_ONLY_UNVALIDATED"
+    },
+    {
+      "stem": "wte",
+      "exp28_napatan_zone": "REM 1003:military_action(4); REM 1044:captives_tallies(1); REM 0094:captives_tallies(1)",
+      "exp29_em_pan_nes": "w3lTe 'ear' (EM=-1.05, q=0.62, gate=FAIL)",
+      "exp30_meroitic_v5_nn": "kelw(and, also:0.87), ipx(?:0.87), asr(meat, animal:0.84)",
+      "exp30_egyptian_aes_nn": "ḏd(say/speak:0.68), ẖrdpl(children:0.64), wꜣst(Thebes:0.63)",
+      "statistically_validated_meaning": false,
+      "status": "HYPOTHESIS_ONLY_UNVALIDATED"
+    },
+    {
+      "stem": "yitnide",
+      "exp28_napatan_zone": "REM 1003:royal_protocol(1)",
+      "exp29_em_pan_nes": "téenàr 'give to us!' (EM=-1.07, q=0.62, gate=FAIL)",
+      "exp30_meroitic_v5_nn": "tkk(plunder, pilla:0.81), SUF:xe(?:0.79), kdke(queen-mother (:0.78)",
+      "exp30_egyptian_aes_nn": "ḏd(say/speak:0.70), wꜣst(Thebes:0.70), ẖrdpl(children:0.65)",
+      "statistically_validated_meaning": false,
+      "status": "HYPOTHESIS_ONLY_UNVALIDATED"
+    },
+    {
+      "stem": "trodeb",
+      "exp28_napatan_zone": "REM 1003:captives_tallies(1)",
+      "exp29_em_pan_nes": "tórba 'bauer' (EM=-1.01, q=0.62, gate=FAIL)",
+      "exp30_meroitic_v5_nn": "im(?:0.80), kdke(queen-mother (:0.77), etk(?:0.74)",
+      "exp30_egyptian_aes_nn": "prꜥnḫ((AES unglossed):0.79), jdnw(deputy/viceroy:0.79), ꜥmjpt((AES unglossed):0.78)",
+      "statistically_validated_meaning": false,
+      "status": "HYPOTHESIS_ONLY_UNVALIDATED"
+    },
+    {
+      "stem": "kek",
+      "exp28_napatan_zone": "REM 1044:geo_itinerary(5)",
+      "exp29_em_pan_nes": "n/a",
+      "exp30_meroitic_v5_nn": "mk(god, deity:0.87), arre(?:0.82), lte(?:0.79)",
+      "exp30_egyptian_aes_nn": "pt(sky/heaven:0.90), wtḥrw(embalmer/ritualist:0.86), tꜣ(land/earth:0.76)",
+      "statistically_validated_meaning": false,
+      "status": "HYPOTHESIS_ONLY_UNVALIDATED"
+    },
+    {
+      "stem": "ihlhto",
+      "exp28_napatan_zone": "REM 1044:divine_cult(4)",
+      "exp29_em_pan_nes": "*kɔr-t̪i 'shoe' (EM=-1.18, q=0.69, gate=FAIL)",
+      "exp30_meroitic_v5_nn": "qes(Kush:0.89), wke(?:0.77), sor(?:0.76)",
+      "exp30_egyptian_aes_nn": "znwsrt((AES unglossed):0.76), zꜣtptḥ((AES unglossed):0.70), tꜣ(land/earth:0.69)",
+      "statistically_validated_meaning": false,
+      "status": "HYPOTHESIS_ONLY_UNVALIDATED"
+    },
+    {
+      "stem": "aleqese",
+      "exp28_napatan_zone": "REM 1003:military_action(1); REM 1044:divine_cult(1)",
+      "exp29_em_pan_nes": "urse 'wurzel' (EM=-1.08, q=0.62, gate=FAIL)",
+      "exp30_meroitic_v5_nn": "are(take, receive :0.80), arre(?:0.77), wd(?:0.73)",
+      "exp30_egyptian_aes_nn": "wy(how! (exclam.):0.78), tꜣ(land/earth:0.76), zẖꜣw((AES unglossed):0.76)",
+      "statistically_validated_meaning": false,
+      "status": "HYPOTHESIS_ONLY_UNVALIDATED"
+    },
+    {
+      "stem": "wse",
+      "exp28_napatan_zone": "REM 1003:royal_protocol(2); REM 1044:geo_itinerary(1); REM 0094:captives_tallies(7)",
+      "exp29_em_pan_nes": "wEs 'dog' (EM=-0.42, q=0.39, gate=FAIL)",
+      "exp30_meroitic_v5_nn": "mtr(?:0.95), yireqw(?:0.95), adere(?:0.94)",
+      "exp30_egyptian_aes_nn": "jdnw(deputy/viceroy:0.62), pr(house/temple:0.61), zꜣ(son:0.56)",
+      "statistically_validated_meaning": false,
+      "status": "HYPOTHESIS_ONLY_UNVALIDATED"
+    },
+    {
+      "stem": "eqe",
+      "exp28_napatan_zone": "REM 1003:offerings_endow(8); REM 1044:divine_cult(14)",
+      "exp29_em_pan_nes": "n/a",
+      "exp30_meroitic_v5_nn": "sxe(?:0.79), to(?:0.75), em(?:0.73)",
+      "exp30_egyptian_aes_nn": "wy(how! (exclam.):0.77), rꜥms(Ramesses:0.70), jmjsꜣ((AES unglossed):0.69)",
+      "statistically_validated_meaning": false,
+      "status": "HYPOTHESIS_ONLY_UNVALIDATED"
+    }
+  ]
+}

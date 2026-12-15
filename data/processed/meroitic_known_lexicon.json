@@ -1,0 +1,1839 @@
+{
+  "schema_version": "1.0",
+  "provenance": "Derived from MikeKovetsky/meroitic gold_lexicon.json & gold_morphology.json (CC BY 4.0), synthesizing Griffith (1911), Rilly (2004, 2010, 2016), Rilly & de Voogt (2012), Lipinski (2011).",
+  "n_lexical_entries": 82,
+  "n_morphemes": 25,
+  "layer_counts": {
+    "confirmed_meroitic_core": 45,
+    "egyptian_demotic_loanword": 17,
+    "egyptian_loanword_proper": 12,
+    "proper_name_or_place": 8
+  },
+  "lexical_entries": [
+    {
+      "canonical": "abr",
+      "scholarly": "abr",
+      "unicode_cursive": "𐦠𐦦𐦫",
+      "variants": [
+        "br"
+      ],
+      "gloss": "man",
+      "category": "noun",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Royal war narratives count captured abr beside kdi (men vs women); Griffith-era translation kept by Rilly.",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) pp. 114-115"
+      ]
+    },
+    {
+      "canonical": "kdi",
+      "scholarly": "kdi",
+      "unicode_cursive": "𐦲𐦷𐦢",
+      "variants": [
+        "kadi"
+      ],
+      "gloss": "woman",
+      "category": "noun",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Hesychius glosses kandē as Greek \"woman\"; base of ktke \"Candace\"; paired with abr in captive lists; NES cognates.",
+      "sources": [
+        "Claude Rilly (2016) pp. 7, 9",
+        "Claude Rilly (2004) pp. 3, 5",
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "asr",
+      "scholarly": "asr",
+      "unicode_cursive": "𐦠𐦯𐦫",
+      "variants": [
+        "sr"
+      ],
+      "gloss": "meat, animal",
+      "category": "noun",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Griffith-era translation; Rilly 2004 lists \"meat\" among words solidly translated since Griffith.",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) p. 118"
+      ]
+    },
+    {
+      "canonical": "at",
+      "scholarly": "at",
+      "unicode_cursive": "𐦠𐦴",
+      "variants": [],
+      "gloss": "bread",
+      "category": "noun",
+      "confidence": "certain",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Funerary benediction B (\"at mẖe ...\", abundant bread); Griffith-era translation of the stereotyped epitaph formulas.",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) pp. 118-119",
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "ato",
+      "scholarly": "ato",
+      "unicode_cursive": "𐦠𐦶",
+      "variants": [
+        "ate"
+      ],
+      "gloss": "water",
+      "category": "noun",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Funerary benediction A (\"ato mẖe ...\", abundant water) on offering tables; Greek Asta- in Nile river names (Astaboras, Astapous).",
+      "sources": [
+        "Claude Rilly (2016) pp. 6, 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) pp. 119-120",
+        "F. Ll. Griffith (1911) p. 23",
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "kdite",
+      "scholarly": "kdite",
+      "unicode_cursive": "𐦲𐦷𐦢𐦵",
+      "variants": [
+        "kdise"
+      ],
+      "gloss": "sister",
+      "category": "kinship",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Relationship clauses of epitaphs; cognates Proto-Nubian *kedidi, Proto-Nara *kadete (Rilly 2016: 4).",
+      "sources": [
+        "Claude Rilly (2016) pp. 4, 7, 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) p. 128"
+      ]
+    },
+    {
+      "canonical": "ked",
+      "scholarly": "ked",
+      "unicode_cursive": "𐦲𐦡𐦷",
+      "variants": [
+        "kede"
+      ],
+      "gloss": "kill, slay",
+      "category": "verb",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Royal war narratives (lists of enemies killed); NES *kod- \"slaughter\".",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 5",
+        "Claude Rilly (2010) pp. 128-130"
+      ]
+    },
+    {
+      "canonical": "l",
+      "scholarly": "l-",
+      "unicode_cursive": "𐦬",
+      "variants": [],
+      "gloss": "give",
+      "category": "verb",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Royal prayers to the gods: pwrite l-ḫ-te \"Give him life!\" (REM 1151).",
+      "sources": [
+        "Claude Rilly (2016) pp. 7, 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) pp. 130-132"
+      ]
+    },
+    {
+      "canonical": "lh",
+      "scholarly": "lẖ",
+      "unicode_cursive": "𐦬𐦮",
+      "variants": [
+        "lah",
+        "lx"
+      ],
+      "gloss": "great, elder",
+      "category": "adjective",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Titles and epithets (mk-lẖ \"great god\", pelmos-lẖ \"chief general\"); kdite-lẖ \"elder sister\". Rilly 2016 prints it lx (font).",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) p. 132",
+        "F. Ll. Griffith (1911) p. 23",
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "mhe",
+      "scholarly": "mẖe",
+      "unicode_cursive": "𐦨𐦮𐦡",
+      "variants": [
+        "mxe"
+      ],
+      "gloss": "abundant, plenty",
+      "category": "adjective",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Funerary benedictions ato mẖe / at mẖe \"abundant water / bread\"; also spelled mḫe (Lipinski 2011: 97).",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) p. 133"
+      ]
+    },
+    {
+      "canonical": "mlo",
+      "scholarly": "mlo",
+      "unicode_cursive": "𐦨𐦬𐦣",
+      "variants": [],
+      "gloss": "good",
+      "category": "adjective",
+      "confidence": "certain",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Napatan names write mlo with Egyptian heart-and-trachea (nfr \"good\") ideogram; funerary mlo-l-o \"he/she was good\".",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly and Alex de Voogt (2012) p. 6",
+        "Claude Rilly (2010) pp. 133-134"
+      ]
+    },
+    {
+      "canonical": "mte",
+      "scholarly": "mte",
+      "unicode_cursive": "𐦨𐦵",
+      "variants": [
+        "mete",
+        "mse"
+      ],
+      "gloss": "child",
+      "category": "kinship",
+      "confidence": "certain",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Napatan names write mte with the Egyptian determinative of a child sucking its thumb; later spelling mse.",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly and Alex de Voogt (2012) p. 6",
+        "Claude Rilly (2022) p. 9",
+        "Claude Rilly (2010) p. 134"
+      ]
+    },
+    {
+      "canonical": "sem",
+      "scholarly": "sem",
+      "unicode_cursive": "𐦱𐦨",
+      "variants": [
+        "sm"
+      ],
+      "gloss": "wife",
+      "category": "kinship",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Relationship clauses of epitaphs (X sem-lowi \"she was the wife of X\"); Griffith-era translation.",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) p. 139"
+      ]
+    },
+    {
+      "canonical": "ste",
+      "scholarly": "ste",
+      "unicode_cursive": "𐦯𐦵",
+      "variants": [
+        "sete"
+      ],
+      "gloss": "mother (tutor)",
+      "category": "kinship",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Relationship clauses of epitaphs (X ste-lowi \"she was the mother of X\"); Rilly refines to \"tutor\".",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) p. 140"
+      ]
+    },
+    {
+      "canonical": "st",
+      "scholarly": "st",
+      "unicode_cursive": "𐦯𐦴",
+      "variants": [],
+      "gloss": "foot, feet",
+      "category": "noun",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Graffiti carved beside engraved footprints in temples (\"st qo\": these are the feet of N).",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) p. 139"
+      ]
+    },
+    {
+      "canonical": "tre",
+      "scholarly": "tre-",
+      "unicode_cursive": "𐦴𐦫𐦡",
+      "variants": [],
+      "gloss": "offer",
+      "category": "verb",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Offering contexts and benedictions; analysed by Rilly as verb stem in p-tre-kete.",
+      "sources": [
+        "Claude Rilly (2016) pp. 8-9",
+        "Claude Rilly (2010) pp. 143-144"
+      ]
+    },
+    {
+      "canonical": "wide",
+      "scholarly": "wide",
+      "unicode_cursive": "𐦥𐦢𐦷𐦡",
+      "variants": [
+        "wi"
+      ],
+      "gloss": "brother",
+      "category": "kinship",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Relationship clauses of epitaphs (X wi-lowi \"he was the brother of X\").",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) p. 144"
+      ]
+    },
+    {
+      "canonical": "mk",
+      "scholarly": "mk",
+      "unicode_cursive": "𐦨𐦲",
+      "variants": [],
+      "gloss": "god, deity",
+      "category": "noun",
+      "confidence": "certain",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Napatan names write mk with the Egyptian flag sign (ntr \"god\"); mk-leb \"the gods\"; in Apede-mk.",
+      "sources": [
+        "Claude Rilly (2016) p. 7",
+        "Claude Rilly and Alex de Voogt (2012) p. 6",
+        "Claude Rilly (2010) p. 153"
+      ]
+    },
+    {
+      "canonical": "mkdi",
+      "scholarly": "mkdi",
+      "unicode_cursive": "𐦨𐦲𐦷𐦢",
+      "variants": [],
+      "gloss": "goddess",
+      "category": "noun",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Compound of mk \"god\" and kdi \"woman\" used to mark female deities (Wos mkdi-lẖ \"Isis the great goddess\").",
+      "sources": [
+        "Claude Rilly (2016) p. 7"
+      ]
+    },
+    {
+      "canonical": "tedxe",
+      "scholarly": "tedḫe",
+      "unicode_cursive": "𐦵𐦷𐦭𐦡",
+      "variants": [
+        "dxe",
+        "edxe",
+        "tdxe",
+        "tedhe",
+        "yedxe"
+      ],
+      "gloss": "born of (mother)",
+      "category": "kinship",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Filiation clause of epitaphs: mother's name + tedḫe-lowi; Griffith 1911 already glossed it \"to bear\".",
+      "sources": [
+        "Claude Rilly and Alex de Voogt (2012) p. 14 (Filiation)",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) p. 120",
+        "F. Ll. Griffith (1911) p. 23",
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "terike",
+      "scholarly": "terike",
+      "unicode_cursive": "𐦵𐦫𐦢𐦲𐦡",
+      "variants": [
+        "erike",
+        "yerike"
+      ],
+      "gloss": "begotten by (father)",
+      "category": "kinship",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Filiation clause of epitaphs: father's name + terike-lowi, paired with tedhe for the mother.",
+      "sources": [
+        "Claude Rilly and Alex de Voogt (2012) p. 14 (Filiation)",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) pp. 122-123",
+        "F. Ll. Griffith (1911) p. 23",
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "yetmde",
+      "scholarly": "yetmde",
+      "unicode_cursive": "𐦤𐦡𐦴𐦨𐦷𐦡",
+      "variants": [],
+      "gloss": "relative (nephew, niece)",
+      "category": "kinship",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Most frequent relationship term in epitaphs; Rilly reads a collateral kinsman, translated \"nephew\"; exact degree debated.",
+      "sources": [
+        "Claude Rilly (2016) p. 8",
+        "Claude Rilly (2010) p. 147",
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "ar",
+      "scholarly": "ar",
+      "unicode_cursive": "𐦠𐦫",
+      "variants": [
+        "or"
+      ],
+      "gloss": "boy, son",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Rilly 2010 via contexts and NES comparison; element -or in names (Netror).",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) pp. 115-116"
+      ]
+    },
+    {
+      "canonical": "are",
+      "scholarly": "are-",
+      "unicode_cursive": "𐦠𐦫𐦡",
+      "variants": [
+        "erk"
+      ],
+      "gloss": "take, receive (seize)",
+      "category": "verb",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Razzia contexts in royal narratives; NES *ar \"take\".",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) pp. 3, 5",
+        "Claude Rilly (2010) pp. 116-117"
+      ]
+    },
+    {
+      "canonical": "dm",
+      "scholarly": "dm-",
+      "unicode_cursive": "𐦷𐦨",
+      "variants": [],
+      "gloss": "take, receive",
+      "category": "verb",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Rilly 2010: 82-86 from royal texts; NES *dom- \"pick up, take\".",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2022) p. 9",
+        "Claude Rilly (2004) p. 5",
+        "Claude Rilly (2010) p. 122"
+      ]
+    },
+    {
+      "canonical": "dime",
+      "scholarly": "dime",
+      "unicode_cursive": "𐦷𐦢𐦨𐦡",
+      "variants": [],
+      "gloss": "cow",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Counted livestock in royal texts (REM 0064, 0070); Lipinski suggests \"head (of cattle)\" instead.",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) pp. 120-121"
+      ]
+    },
+    {
+      "canonical": "xre",
+      "scholarly": "ḫre",
+      "unicode_cursive": "𐦭𐦫𐦡",
+      "variants": [
+        "hre",
+        "xr"
+      ],
+      "gloss": "meal, food (eat)",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Reconstructed from funerary benediction C (\"x-mlo-l\", a good meal); NES *go(o)r \"eat\".",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) pp. 3, 5",
+        "Claude Rilly (2010) p. 125"
+      ]
+    },
+    {
+      "canonical": "xlbi",
+      "scholarly": "ḫlbi",
+      "unicode_cursive": "𐦭𐦬𐦦𐦢",
+      "variants": [
+        "hlbi"
+      ],
+      "gloss": "bull, ox",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Cattle offering lists (REM 0064, 0070); in royal protocols the same spelling may be a deity (Lipinski 2011).",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) pp. 123-124"
+      ]
+    },
+    {
+      "canonical": "pwrite",
+      "scholarly": "pwrite",
+      "unicode_cursive": "𐦧𐦥𐦫𐦢𐦵",
+      "variants": [],
+      "gloss": "life",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Prayers for the king in temple texts, parallel to Egyptian ankh \"life\" formulas.",
+      "sources": [
+        "Claude Rilly (2016) pp. 7, 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) pp. 135-136"
+      ]
+    },
+    {
+      "canonical": "tke",
+      "scholarly": "tke-",
+      "unicode_cursive": "𐦴𐦲𐦡",
+      "variants": [],
+      "gloss": "love, revere",
+      "category": "verb",
+      "confidence": "probable",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Royal epithet Mni tke parallels Egyptian mry Jmn \"beloved of Amun\".",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) pp. 141-142"
+      ]
+    },
+    {
+      "canonical": "wle",
+      "scholarly": "wle",
+      "unicode_cursive": "𐦥𐦬𐦡",
+      "variants": [],
+      "gloss": "dog",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Graffito REM 1165 at Musawwarat beside a drawn dog; NES *wel \"dog\".",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2004) pp. 3, 5",
+        "Claude Rilly (2010) p. 145"
+      ]
+    },
+    {
+      "canonical": "yer",
+      "scholarly": "yer",
+      "unicode_cursive": "𐦤𐦡𐦫",
+      "variants": [],
+      "gloss": "milk",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Rilly 2010 from textual contexts; NES *er- \"milk, breast\".",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2022) p. 9",
+        "Claude Rilly (2004) pp. 3, 5",
+        "Claude Rilly (2010) p. 146"
+      ]
+    },
+    {
+      "canonical": "arohe",
+      "scholarly": "aroẖe-",
+      "unicode_cursive": "𐦠𐦫𐦣𐦮𐦡",
+      "variants": [],
+      "gloss": "protect",
+      "category": "verb",
+      "confidence": "probable",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Rilly 2004/2010 from royal and religious contexts; Lipinski compares Demotic hrh \"watch over\".",
+      "sources": [
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) p. 117"
+      ]
+    },
+    {
+      "canonical": "nse",
+      "scholarly": "nse",
+      "unicode_cursive": "𐦩𐦱",
+      "variants": [
+        "ns"
+      ],
+      "gloss": "sacrifice",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Rilly 2004/2010 from offering contexts (ns-per).",
+      "sources": [
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) p. 135"
+      ]
+    },
+    {
+      "canonical": "sdk",
+      "scholarly": "sdk",
+      "unicode_cursive": "𐦯𐦷𐦲",
+      "variants": [],
+      "gloss": "journey",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Prayers Wos-i Bedewi-k sdk p-ro-ḫe-ne for travel to Meroe; Millet translated \"safely\".",
+      "sources": [
+        "Claude Rilly (2004) p. 3",
+        "Claude Rilly (2010) p. 138",
+        "Edward Lipiński (2011) p. 99"
+      ]
+    },
+    {
+      "canonical": "sxi",
+      "scholarly": "sḫi",
+      "unicode_cursive": "𐦯𐦭𐦢",
+      "variants": [
+        "shi"
+      ],
+      "gloss": "small",
+      "category": "adjective",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Listed among Rilly 2010's 43 translated words; no wider confirmation found.",
+      "sources": [
+        "Claude Rilly (2010) p. 139"
+      ]
+    },
+    {
+      "canonical": "tbo",
+      "scholarly": "tbo",
+      "unicode_cursive": "𐦴𐦦𐦣",
+      "variants": [
+        "tbe"
+      ],
+      "gloss": "two, second",
+      "category": "number",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Rilly 2010: 140 marks the meaning with a query; Millet (1968) read tbE as \"two\" after pairs of names.",
+      "sources": [
+        "Claude Rilly (2010) p. 140",
+        "Edward Lipiński (2011) p. 101"
+      ]
+    },
+    {
+      "canonical": "teneke",
+      "scholarly": "teneke",
+      "unicode_cursive": "𐦵𐦪𐦲𐦡",
+      "variants": [],
+      "gloss": "west",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Rilly 2010 (cultural vocabulary, cardinal direction); no Nilo-Saharan parallel.",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2010) p. 141"
+      ]
+    },
+    {
+      "canonical": "yireqe",
+      "scholarly": "yireqe",
+      "unicode_cursive": "𐦤𐦢𐦫𐦡𐦳𐦡",
+      "variants": [
+        "yereqe"
+      ],
+      "gloss": "south",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Kharamadoye inscription: directional terms paired with frontier places; Rilly 2010.",
+      "sources": [
+        "Claude Rilly (2010) p. 147",
+        "Edward Lipiński (2011) p. 102"
+      ]
+    },
+    {
+      "canonical": "yirewke",
+      "scholarly": "yirewke",
+      "unicode_cursive": "𐦤𐦢𐦫𐦡𐦥𐦲𐦡",
+      "variants": [],
+      "gloss": "east",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Rilly 2010 from directional contexts.",
+      "sources": [
+        "Claude Rilly (2010) p. 147",
+        "Edward Lipiński (2011) p. 102"
+      ]
+    },
+    {
+      "canonical": "hr",
+      "scholarly": "ẖr",
+      "unicode_cursive": "𐦮𐦫",
+      "variants": [
+        "hrw"
+      ],
+      "gloss": "north",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Kharamadoye inscription: ẖrw ... pilqo-ke, northwards to Philae; Rilly 2010.",
+      "sources": [
+        "Claude Rilly (2010) p. 126",
+        "Edward Lipiński (2011) p. 95"
+      ]
+    },
+    {
+      "canonical": "kelw",
+      "scholarly": "kelw",
+      "unicode_cursive": "𐦲𐦡𐦬𐦥",
+      "variants": [
+        "kelwe"
+      ],
+      "gloss": "and, also",
+      "category": "other",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Coordinates lists of persons and offerings in epitaphs and ostraca.",
+      "sources": [
+        "Claude Rilly (2010) p. 86",
+        "Edward Lipiński (2011) p. 103"
+      ]
+    },
+    {
+      "canonical": "abese",
+      "scholarly": "abese",
+      "unicode_cursive": "𐦠𐦦𐦡𐦱",
+      "variants": [],
+      "gloss": "gazelle",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Added by Rilly 2010 in the addendum among animal names.",
+      "sources": [
+        "Claude Rilly (2010) p. 411 (addendum)",
+        "Edward Lipiński (2011) pp. 102-103"
+      ]
+    },
+    {
+      "canonical": "pete",
+      "scholarly": "pete",
+      "unicode_cursive": "𐦧𐦡𐦵",
+      "variants": [],
+      "gloss": "snake",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Added by Rilly 2010 in the addendum among animal names.",
+      "sources": [
+        "Claude Rilly (2010) p. 411 (addendum)",
+        "Edward Lipiński (2011) p. 103"
+      ]
+    },
+    {
+      "canonical": "abore",
+      "scholarly": "abore",
+      "unicode_cursive": "𐦠𐦦𐦣𐦫𐦡",
+      "variants": [],
+      "gloss": "elephant",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Rilly 2010: 370-371; Lipinski 2011 calls the meaning well known.",
+      "sources": [
+        "Claude Rilly (2010) pp. 370-371",
+        "Edward Lipiński (2011) p. 103"
+      ]
+    },
+    {
+      "canonical": "ms",
+      "scholarly": "ms",
+      "unicode_cursive": "𐦨𐦯",
+      "variants": [
+        "mash",
+        "mos"
+      ],
+      "gloss": "sun (god)",
+      "category": "deity",
+      "confidence": "probable",
+      "origin_layer": "egyptian_loanword_proper",
+      "evidence_note": "Divine name in proto-Meroitic names and Meroitic titles; Old Nubian masal \"sun\" borrowed from Meroitic masa-l.",
+      "sources": [
+        "Claude Rilly and Alex de Voogt (2012) p. 5",
+        "Claude Rilly (2010) pp. 192-193, 371-372",
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "nob",
+      "scholarly": "nob",
+      "unicode_cursive": "𐦩𐦣𐦦",
+      "variants": [],
+      "gloss": "slave; Nubian",
+      "category": "people",
+      "confidence": "probable",
+      "origin_layer": "proper_name_or_place",
+      "evidence_note": "Name of the Noba people, also used for captives; Proto-Nubian *nogu.",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2022) p. 9",
+        "Claude Rilly (2011) p. 16"
+      ]
+    },
+    {
+      "canonical": "qore",
+      "scholarly": "qore",
+      "unicode_cursive": "𐦳𐦣𐦫𐦡",
+      "variants": [
+        "qor",
+        "qr"
+      ],
+      "gloss": "ruler, king",
+      "category": "title",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Royal title of male and female sovereigns in royal inscriptions (qore Tanyidamani; Amanirenas qore).",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly (2010) p. 136",
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "ktke",
+      "scholarly": "ktke",
+      "unicode_cursive": "𐦲𐦴𐦲𐦡",
+      "variants": [
+        "kdke"
+      ],
+      "gloss": "queen-mother (Candace)",
+      "category": "title",
+      "confidence": "certain",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Greek kandakē, Latin Candace, Egyptian kntky; nasal before consonant not written.",
+      "sources": [
+        "Claude Rilly (2016) pp. 8-9",
+        "Claude Rilly (2022) p. 9",
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "pqr",
+      "scholarly": "pqr",
+      "unicode_cursive": "𐦧𐦳𐦫",
+      "variants": [
+        "pqore"
+      ],
+      "gloss": "prince, crown prince",
+      "category": "title",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Title of royal princes such as Akinidad (pqr qorise \"prince of the ruler\").",
+      "sources": [
+        "Claude Rilly (2016) pp. 8-9",
+        "F. Ll. Griffith (1911) p. 55"
+      ]
+    },
+    {
+      "canonical": "ant",
+      "scholarly": "ant",
+      "unicode_cursive": "𐦠𐦩𐦴",
+      "variants": [
+        "at"
+      ],
+      "gloss": "priest, prophet",
+      "category": "title",
+      "confidence": "certain",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Egyptian loan from hm-ntr \"prophet\" (Coptic hont); ant Mnp \"priest of Amanap\".",
+      "sources": [
+        "Claude Rilly (2016) pp. 7-9",
+        "Edward Lipiński (2011) p. 99"
+      ]
+    },
+    {
+      "canonical": "apote",
+      "scholarly": "apote",
+      "unicode_cursive": "𐦠𐦧𐦣𐦵",
+      "variants": [
+        "apete",
+        "epote"
+      ],
+      "gloss": "envoy",
+      "category": "title",
+      "confidence": "certain",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Egyptian loan wpwtj \"messenger\"; apote arome-li-se \"envoy to Rome\".",
+      "sources": [
+        "Claude Rilly (2016) pp. 8-9",
+        "Josefine Kuckertz (2021) p. 19",
+        "F. Ll. Griffith (1911) p. 11"
+      ]
+    },
+    {
+      "canonical": "pelmos",
+      "scholarly": "pelmos",
+      "unicode_cursive": "𐦧𐦡𐦬𐦨𐦣𐦯",
+      "variants": [
+        "pelamos",
+        "plmos"
+      ],
+      "gloss": "general (strategos)",
+      "category": "title",
+      "confidence": "certain",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Egyptian loan p3-mr-msa \"the general\"; read /pelamusa/.",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "Claude Rilly and Alex de Voogt (2012) p. 9",
+        "Josefine Kuckertz (2021) p. 18",
+        "F. Ll. Griffith (1911) p. 22"
+      ]
+    },
+    {
+      "canonical": "ssor",
+      "scholarly": "ssor",
+      "unicode_cursive": "𐦯𐦯𐦣𐦫",
+      "variants": [
+        "sesor"
+      ],
+      "gloss": "scribe",
+      "category": "title",
+      "confidence": "certain",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Egyptian loan from ss \"scribe\".",
+      "sources": [
+        "Claude Rilly (2016) p. 9"
+      ]
+    },
+    {
+      "canonical": "tewiseti",
+      "scholarly": "tewiseti",
+      "unicode_cursive": "𐦵𐦥𐦢𐦱𐦴𐦢",
+      "variants": [
+        "tewisti"
+      ],
+      "gloss": "adoration",
+      "category": "noun",
+      "confidence": "certain",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Demotic loan \"adoration\"; opens pilgrims' proskynema graffiti.",
+      "sources": [
+        "Claude Rilly (2016) p. 9",
+        "F. Ll. Griffith (1911) pp. 9, 22"
+      ]
+    },
+    {
+      "canonical": "nbr",
+      "scholarly": "nbr",
+      "unicode_cursive": "𐦩𐦦𐦫",
+      "variants": [],
+      "gloss": "gold",
+      "category": "noun",
+      "confidence": "certain",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Egyptian loan nbw \"gold\".",
+      "sources": [
+        "Claude Rilly (2016) p. 9"
+      ]
+    },
+    {
+      "canonical": "wos",
+      "scholarly": "wos",
+      "unicode_cursive": "𐦥𐦣𐦯",
+      "variants": [
+        "wosi"
+      ],
+      "gloss": "Isis",
+      "category": "deity",
+      "confidence": "certain",
+      "origin_layer": "egyptian_loanword_proper",
+      "evidence_note": "Invocation opening epitaphs, Wos-i \"O Isis!\", from Egyptian 3st (Coptic Ese).",
+      "sources": [
+        "Claude Rilly and Alex de Voogt (2012) p. 10",
+        "Claude Rilly (2016) p. 8",
+        "F. Ll. Griffith (1911) pp. 23, 34"
+      ]
+    },
+    {
+      "canonical": "sorey",
+      "scholarly": "sorey",
+      "unicode_cursive": "𐦯𐦣𐦫𐦡𐦤",
+      "variants": [
+        "asorey",
+        "asori",
+        "sori"
+      ],
+      "gloss": "Osiris",
+      "category": "deity",
+      "confidence": "certain",
+      "origin_layer": "egyptian_loanword_proper",
+      "evidence_note": "Second member of the epitaph invocation (A)sorey-i \"O Osiris!\", from Egyptian Wsir.",
+      "sources": [
+        "Claude Rilly and Alex de Voogt (2012) p. 10",
+        "Claude Rilly (2022) p. 9",
+        "F. Ll. Griffith (1911) p. 11"
+      ]
+    },
+    {
+      "canonical": "amni",
+      "scholarly": "amni",
+      "unicode_cursive": "𐦠𐦨𐦩𐦢",
+      "variants": [
+        "amn",
+        "mni"
+      ],
+      "gloss": "Amun",
+      "category": "deity",
+      "confidence": "certain",
+      "origin_layer": "egyptian_loanword_proper",
+      "evidence_note": "Name of the god Amun (Egyptian Jmn), main god of the Meroites; in royal names (Natakamani).",
+      "sources": [
+        "Claude Rilly (2016) p. 4",
+        "Claude Rilly (2011) p. 13",
+        "F. Ll. Griffith (1911) p. 23"
+      ]
+    },
+    {
+      "canonical": "amnpte",
+      "scholarly": "amnpte",
+      "unicode_cursive": "𐦠𐦨𐦩𐦧𐦵",
+      "variants": [
+        "amnp",
+        "mnp"
+      ],
+      "gloss": "Amun of Napata",
+      "category": "deity",
+      "confidence": "certain",
+      "origin_layer": "egyptian_loanword_proper",
+      "evidence_note": "From Egyptian Jmn-Npt \"Amun of Napata\"; ant Mnp \"priest of Amanap\".",
+      "sources": [
+        "Claude Rilly (2016) p. 8",
+        "Claude Rilly (2022) p. 9"
+      ]
+    },
+    {
+      "canonical": "apedemk",
+      "scholarly": "apedemk",
+      "unicode_cursive": "𐦠𐦧𐦡𐦷𐦡𐦨𐦲",
+      "variants": [
+        "apdmk",
+        "pdmk"
+      ],
+      "gloss": "Apedemak (lion god)",
+      "category": "deity",
+      "confidence": "certain",
+      "origin_layer": "proper_name_or_place",
+      "evidence_note": "Lion god (Griffith 1911: \"the Lion-god\"); Rilly analyses Apede + mk \"god\", with Apede from Proto-NES *Ebede \"Creator God\".",
+      "sources": [
+        "Claude Rilly (2011) p. 16",
+        "Claude Rilly (2004) p. 5",
+        "Claude Rilly and Alex de Voogt (2012) p. 5",
+        "F. Ll. Griffith (1911) p. 23"
+      ]
+    },
+    {
+      "canonical": "bedewe",
+      "scholarly": "bedewe",
+      "unicode_cursive": "𐦦𐦡𐦷𐦡𐦥𐦡",
+      "variants": [
+        "bedewi",
+        "medewe",
+        "medewi"
+      ],
+      "gloss": "Meroe",
+      "category": "place",
+      "confidence": "certain",
+      "origin_layer": "egyptian_loanword_proper",
+      "evidence_note": "Matches Egyptian Mrw.t and Greek Meroe; intervocalic d heard as r by Egyptians and Greeks.",
+      "sources": [
+        "Claude Rilly (2016) p. 6",
+        "Claude Rilly (2016) p. 8"
+      ]
+    },
+    {
+      "canonical": "tolkte",
+      "scholarly": "tolkte",
+      "unicode_cursive": "𐦶𐦬𐦲𐦵",
+      "variants": [],
+      "gloss": "Naga (city)",
+      "category": "place",
+      "confidence": "certain",
+      "origin_layer": "proper_name_or_place",
+      "evidence_note": "Meroitic name of the city of Naga, from royal temple inscriptions.",
+      "sources": [
+        "Claude Rilly (2016) p. 6"
+      ]
+    },
+    {
+      "canonical": "qoreti",
+      "scholarly": "qoreti",
+      "unicode_cursive": "𐦳𐦣𐦫𐦡𐦴𐦢",
+      "variants": [],
+      "gloss": "Qurta (city)",
+      "category": "place",
+      "confidence": "certain",
+      "origin_layer": "proper_name_or_place",
+      "evidence_note": "Rilly cites the Greek transcription of Qurta in Lower Nubia; read /kwurti/.",
+      "sources": [
+        "Claude Rilly (2016) p. 5",
+        "Claude Rilly (2022) p. 9"
+      ]
+    },
+    {
+      "canonical": "akine",
+      "scholarly": "akine",
+      "unicode_cursive": "𐦠𐦲𐦢𐦪",
+      "variants": [
+        "akin"
+      ],
+      "gloss": "Lower Nubia",
+      "category": "place",
+      "confidence": "certain",
+      "origin_layer": "proper_name_or_place",
+      "evidence_note": "Province of Lower Nubia governed by the peseto (Akinidad); Rilly reads /akin(e)/.",
+      "sources": [
+        "Claude Rilly (2022) p. 9",
+        "Josefine Kuckertz (2021) p. 20",
+        "F. Ll. Griffith (1911) p. 55"
+      ]
+    },
+    {
+      "canonical": "qo",
+      "scholarly": "qo",
+      "unicode_cursive": "𐦳𐦣",
+      "variants": [],
+      "gloss": "this (demonstrative)",
+      "category": "other",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Nomination clause N qo-wi \"this is N\" in epitaphs; older readings (Griffith, Millet) took qe/qo as \"noble one\".",
+      "sources": [
+        "Claude Rilly (2016) p. 8",
+        "Edward Lipiński (2011) p. 93"
+      ]
+    },
+    {
+      "canonical": "peseto",
+      "scholarly": "peseto",
+      "unicode_cursive": "𐦧𐦡𐦱𐦶",
+      "variants": [
+        "pesate",
+        "peste",
+        "pesto"
+      ],
+      "gloss": "viceroy",
+      "category": "title",
+      "confidence": "certain",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Title of the governors (viceroys) of the province Akine (Lower Nubia), e.g. Akinidad; also in Demotic and Greek graffiti at Philae.",
+      "sources": [
+        "Josefine Kuckertz (2021) pp. 18, 20",
+        "F. Ll. Griffith (1911) p. 55",
+        "Penn Museum (None)"
+      ]
+    },
+    {
+      "canonical": "perite",
+      "scholarly": "perite",
+      "unicode_cursive": "𐦧𐦡𐦫𐦢𐦵",
+      "variants": [
+        "prite"
+      ],
+      "gloss": "agent (administrator)",
+      "category": "title",
+      "confidence": "certain",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Egyptian loan (Coptic prit \"agent\"); perite Wos-se \"agent of Isis\" in Philae and Karanog texts.",
+      "sources": [
+        "F. Ll. Griffith (1911) p. 22",
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "beloloke",
+      "scholarly": "beloloke",
+      "unicode_cursive": "𐦦𐦡𐦬𐦣𐦬𐦣𐦲𐦡",
+      "variants": [
+        "beleleke",
+        "belileke"
+      ],
+      "gloss": "priest (a rank)",
+      "category": "title",
+      "confidence": "probable",
+      "origin_layer": "egyptian_demotic_loanword",
+      "evidence_note": "Title attached to gods (beloloke of Amanap / of Amun) and temple towns, hence a priestly rank; exact office unknown.",
+      "sources": [
+        "F. Ll. Griffith (1911) p. 55"
+      ]
+    },
+    {
+      "canonical": "arome",
+      "scholarly": "arome",
+      "unicode_cursive": "𐦠𐦫𐦣𐦨𐦡",
+      "variants": [
+        "areme",
+        "arme"
+      ],
+      "gloss": "Rome",
+      "category": "place",
+      "confidence": "certain",
+      "origin_layer": "egyptian_loanword_proper",
+      "evidence_note": "Matches Demotic Hrme in the title \"great envoy to Rome\" (apote arome-li-se) of Philae graffiti.",
+      "sources": [
+        "F. Ll. Griffith (1911) p. 11",
+        "Josefine Kuckertz (2021) p. 19"
+      ]
+    },
+    {
+      "canonical": "atiye",
+      "scholarly": "atiye",
+      "unicode_cursive": "𐦠𐦴𐦢𐦤𐦡",
+      "variants": [
+        "atiyete"
+      ],
+      "gloss": "Sedeinga",
+      "category": "place",
+      "confidence": "certain",
+      "origin_layer": "egyptian_loanword_proper",
+      "evidence_note": "From Egyptian Hwt-Tiye, the temple of Queen Tiye at Sedeinga.",
+      "sources": [
+        "F. Ll. Griffith (1911) p. 9",
+        "Josefine Kuckertz (2021) p. 20"
+      ]
+    },
+    {
+      "canonical": "npte",
+      "scholarly": "npte",
+      "unicode_cursive": "𐦩𐦧𐦵",
+      "variants": [
+        "napate",
+        "npt"
+      ],
+      "gloss": "Napata",
+      "category": "place",
+      "confidence": "certain",
+      "origin_layer": "egyptian_loanword_proper",
+      "evidence_note": "Egyptian Npt, Greek Napata; also inside the god name Amnpte \"Amun of Napata\".",
+      "sources": [
+        "F. Ll. Griffith (1911) p. 23",
+        "Claude Rilly (2022) p. 9"
+      ]
+    },
+    {
+      "canonical": "pilqe",
+      "scholarly": "pilqe",
+      "unicode_cursive": "𐦧𐦢𐦬𐦳𐦡",
+      "variants": [
+        "pilaqe",
+        "pileqe",
+        "pilqo"
+      ],
+      "gloss": "Philae",
+      "category": "place",
+      "confidence": "certain",
+      "origin_layer": "egyptian_loanword_proper",
+      "evidence_note": "Matches Demotic and Coptic names of Philae; Wos Pilqe-te-li \"Isis in Philae\" in pilgrims' graffiti.",
+      "sources": [
+        "F. Ll. Griffith (1911) pp. 8, 34"
+      ]
+    },
+    {
+      "canonical": "phrs",
+      "scholarly": "pẖrs",
+      "unicode_cursive": "𐦧𐦮𐦫𐦯",
+      "variants": [
+        "pakharas",
+        "pakhoras"
+      ],
+      "gloss": "Faras (Pachoras)",
+      "category": "place",
+      "confidence": "probable",
+      "origin_layer": "egyptian_loanword_proper",
+      "evidence_note": "Matches Greek/Coptic Pachoras, the ancient name of Faras; Griffith once marks the identification with a query.",
+      "sources": [
+        "F. Ll. Griffith (1911) pp. 62, 82"
+      ]
+    },
+    {
+      "canonical": "pedeme",
+      "scholarly": "pedeme",
+      "unicode_cursive": "𐦧𐦡𐦷𐦡𐦨𐦡",
+      "variants": [
+        "pezeme"
+      ],
+      "gloss": "Qasr Ibrim (Primis)",
+      "category": "place",
+      "confidence": "probable",
+      "origin_layer": "proper_name_or_place",
+      "evidence_note": "Modern view: Pedeme > Greek/Latin Primis (Qasr Ibrim); Griffith 1911 identified it with Amara instead.",
+      "sources": [
+        "Trismegistos (KU Leuven) (2026)",
+        "F. Ll. Griffith (1911) p. 55"
+      ]
+    },
+    {
+      "canonical": "kisri",
+      "scholarly": "kisri",
+      "unicode_cursive": "𐦲𐦢𐦯𐦫𐦢",
+      "variants": [],
+      "gloss": "Caesar (Roman emperor)",
+      "category": "title",
+      "confidence": "certain",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Transcription of Greek Kaisar; only the second element of the diphthong is written.",
+      "sources": [
+        "Claude Rilly (2022) p. 9",
+        "Claude Rilly and Alex de Voogt (2012) p. 9"
+      ]
+    },
+    {
+      "canonical": "adb",
+      "scholarly": "adb",
+      "unicode_cursive": "𐦠𐦷𐦦",
+      "variants": [
+        "adebe"
+      ],
+      "gloss": "land, territory",
+      "category": "noun",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Title pelmos adb-li-se, contrasted with pelmos ato-li-se \"general of the water\"; Millet read \"desert\".",
+      "sources": [
+        "Josefine Kuckertz (2021) p. 18"
+      ]
+    },
+    {
+      "canonical": "qes",
+      "scholarly": "qes",
+      "unicode_cursive": "𐦳𐦡𐦯",
+      "variants": [
+        "qesw",
+        "qos"
+      ],
+      "gloss": "Kush",
+      "category": "place",
+      "confidence": "probable",
+      "origin_layer": "egyptian_loanword_proper",
+      "evidence_note": "Endonym matching Egyptian K3s \"Kush\", attested in royal inscriptions (Hamadab stela).",
+      "sources": [
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "tkk",
+      "scholarly": "tkk",
+      "unicode_cursive": "𐦴𐦲𐦲",
+      "variants": [
+        "tk"
+      ],
+      "gloss": "plunder, pillage",
+      "category": "verb",
+      "confidence": "probable",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "Royal war narratives (Akinidad stela REM 1003, Hamadab stela) in razzia passages.",
+      "sources": [
+        "Claude Rilly (2010) pp. 77-78, 142-143",
+        "Edward Lipiński (2011) p. 102"
+      ]
+    },
+    {
+      "canonical": "sye",
+      "scholarly": "sye",
+      "unicode_cursive": "𐦯𐦤𐦡",
+      "variants": [
+        "saye",
+        "shaye"
+      ],
+      "gloss": "Sai (island)",
+      "category": "place",
+      "confidence": "probable",
+      "origin_layer": "proper_name_or_place",
+      "evidence_note": "Place name in titles of Karanog epitaphs (X in Shaye); Griffith equates it with Sai island.",
+      "sources": [
+        "F. Ll. Griffith (1911) pp. 65, 82"
+      ]
+    },
+    {
+      "canonical": "tebwe",
+      "scholarly": "tebwe",
+      "unicode_cursive": "𐦵𐦦𐦥𐦡",
+      "variants": [
+        "tebawe"
+      ],
+      "gloss": "Abaton (Philae)",
+      "category": "place",
+      "confidence": "probable",
+      "origin_layer": "proper_name_or_place",
+      "evidence_note": "Paired with Philae in phrases naming forms of Isis and Osiris (Wos Pilqe-te-l, Wos Tebwe-te-l); Griffith hedges with \"perhaps\".",
+      "sources": [
+        "F. Ll. Griffith (1911) pp. 62, 82"
+      ]
+    },
+    {
+      "canonical": "xrpxe",
+      "scholarly": "ḫrpḫe",
+      "unicode_cursive": "𐦭𐦫𐦧𐦭𐦡",
+      "variants": [
+        "kharpkhe",
+        "xrpxn",
+        "xrpxne"
+      ],
+      "gloss": "governor (?)",
+      "category": "title",
+      "confidence": "debated",
+      "origin_layer": "confirmed_meroitic_core",
+      "evidence_note": "High administrative title often tied to a place (ḫrpḫne Pẖrs-te \"in Faras\"); Griffith left it untranslated; the gloss \"governor\" rests on Millet only.",
+      "sources": [
+        "Nicholas B. Millet (1968) pp. 54, 77",
+        "F. Ll. Griffith (1911) pp. 62, 70"
+      ]
+    }
+  ],
+  "morphemes": [
+    {
+      "canonical": "l",
+      "scholarly": "-l",
+      "unicode_cursive": "𐦬",
+      "position": "suffix",
+      "variants": [
+        "le",
+        "li"
+      ],
+      "function": "singular determiner (article); links the members of a noun phrase and is required before genitive and postpositional suffixes; often best translated \"a\"",
+      "confidence": "certain",
+      "evidence_note": "Identified by Griffith as the suffix of a qualified word; Rilly derives it from Proto-NES *de (Nara demonstrative te).",
+      "sources": [
+        "Claude Rilly (2016) pp. 7-8",
+        "Claude Rilly and Alex de Voogt (2012) pp. 138-143 (The Determinant)",
+        "Claude Rilly (2004) p. 6",
+        "F. Ll. Griffith (1911) p. 23"
+      ]
+    },
+    {
+      "canonical": "leb",
+      "scholarly": "-leb",
+      "unicode_cursive": "𐦬𐦡𐦦",
+      "position": "suffix",
+      "variants": [
+        "lb"
+      ],
+      "function": "plural determiner (article)",
+      "confidence": "certain",
+      "evidence_note": "Plural of -l in all contexts (pqr-leb, mk-leb); the only regular marker of noun plurality.",
+      "sources": [
+        "Claude Rilly (2016) p. 7",
+        "Claude Rilly (2004) p. 6",
+        "F. Ll. Griffith (1911) p. 23"
+      ]
+    },
+    {
+      "canonical": "b",
+      "scholarly": "-b-",
+      "unicode_cursive": "𐦦",
+      "position": "infix",
+      "variants": [],
+      "function": "plural marker inside the determiner and pronouns (/ba/)",
+      "confidence": "certain",
+      "evidence_note": "Seen in -l/-leb, -ḫ(e)/-bḫ(e) and plural verb forms; Rilly derives it from Proto-NES *-gu.",
+      "sources": [
+        "Claude Rilly (2016) p. 8",
+        "Claude Rilly and Alex de Voogt (2012) pp. 153-154",
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "se",
+      "scholarly": "-se",
+      "unicode_cursive": "𐦱",
+      "position": "suffix",
+      "variants": [
+        "s"
+      ],
+      "function": "genitive \"of\" (analytic genitive for alienable relations), placed after the possessor and its determiner: ant mk-li-se \"priest of the god\"",
+      "confidence": "certain",
+      "evidence_note": "Griffith from phrases like \"prophet of Isis\" (ant Wos-se); Rilly distinguishes it from the juxtaposed genitive.",
+      "sources": [
+        "Claude Rilly (2016) p. 7",
+        "Claude Rilly (2022) p. 8",
+        "Claude Rilly and Alex de Voogt (2012) pp. 146-150",
+        "F. Ll. Griffith (1911) p. 23"
+      ]
+    },
+    {
+      "canonical": "te",
+      "scholarly": "-te",
+      "unicode_cursive": "𐦵",
+      "position": "suffix",
+      "variants": [],
+      "function": "locative \"in, at\"",
+      "confidence": "certain",
+      "evidence_note": "Place names + -te in titles and pilgrims' graffiti (Isis in Philae, priest in Meroe).",
+      "sources": [
+        "Claude Rilly (2016) p. 8",
+        "Claude Rilly (2022) p. 8",
+        "F. Ll. Griffith (1911) pp. 23, 34",
+        "Claude Rilly and Alex de Voogt (2012) p. 152"
+      ]
+    },
+    {
+      "canonical": "yte",
+      "scholarly": "-yte",
+      "unicode_cursive": "𐦤𐦵",
+      "position": "suffix",
+      "variants": [
+        "ite",
+        "yete"
+      ],
+      "function": "directional locative after place names, in \"from X to Y\" phrases; direction of the relation is read differently by different scholars",
+      "confidence": "debated",
+      "evidence_note": "Kharamadoye inscription: Simlo-k dik Selele-yte. Wikipedia reads -yte as \"to\" and -ke as \"from\"; Millet translated the reverse.",
+      "sources": [
+        "Wikipedia contributors (2026)",
+        "Edward Lipiński (2011) p. 99"
+      ]
+    },
+    {
+      "canonical": "ke",
+      "scholarly": "-ke",
+      "unicode_cursive": "𐦲𐦡",
+      "position": "suffix",
+      "variants": [
+        "k"
+      ],
+      "function": "local postposition in \"from X to Y\" phrases (ablative \"from\" or terminative \"as far as\"); allative \"to\" in Lipinski's reading of Bedewi-k sdk \"to Meroe\"",
+      "confidence": "debated",
+      "evidence_note": "Kharamadoye inscription and travel prayers; scholars disagree on the direction.",
+      "sources": [
+        "Wikipedia contributors (2026)",
+        "Edward Lipiński (2011) p. 99"
+      ]
+    },
+    {
+      "canonical": "i",
+      "scholarly": "-i",
+      "unicode_cursive": "𐦢",
+      "position": "suffix",
+      "variants": [
+        "yi"
+      ],
+      "function": "vocative \"O ...!\" on divine names (Wos-i \"O Isis!\", Sorey-i \"O Osiris!\")",
+      "confidence": "certain",
+      "evidence_note": "Invocation opening epitaphs, syntactically independent of the rest of the text; Griffith identified it as vocative.",
+      "sources": [
+        "Claude Rilly (2016) p. 8",
+        "Claude Rilly and Alex de Voogt (2012) p. 10",
+        "Claude Rilly and Alex de Voogt (2012) p. 155",
+        "F. Ll. Griffith (1911) p. 23"
+      ]
+    },
+    {
+      "canonical": "o",
+      "scholarly": "-o",
+      "unicode_cursive": "𐦣",
+      "position": "suffix",
+      "variants": [],
+      "function": "copula, singular (\"is/was\"), attached to the determiner (-l-o)",
+      "confidence": "certain",
+      "evidence_note": "Non-verbal predication in epitaphs; Old Nubian -lo continues -l + -o.",
+      "sources": [
+        "Claude Rilly (2016) p. 8",
+        "Claude Rilly and Alex de Voogt (2012) p. 164",
+        "Wikipedia contributors (2026)"
+      ]
+    },
+    {
+      "canonical": "lowi",
+      "scholarly": "-lowi",
+      "unicode_cursive": "𐦬𐦣𐦥𐦢",
+      "position": "suffix",
+      "variants": [
+        "lo"
+      ],
+      "function": "predicative ending of epitaph clauses: determiner -l + copula -o + emphatic -wi, \"he/she is (was) the ...\" (X tedḫe-lowi \"born of X\")",
+      "confidence": "certain",
+      "evidence_note": "Ends nearly every descriptive clause of epitaphs; Rilly segments it as -l-o-wi.",
+      "sources": [
+        "Claude Rilly (2016) p. 8",
+        "F. Ll. Griffith (1911) p. 23"
+      ]
+    },
+    {
+      "canonical": "wi",
+      "scholarly": "-wi",
+      "unicode_cursive": "𐦥𐦢",
+      "position": "suffix",
+      "variants": [],
+      "function": "emphatic marker after the singular copula (-o-wi)",
+      "confidence": "probable",
+      "evidence_note": "Optional element after -o; Rilly reports it as an emphatic marker.",
+      "sources": [
+        "Claude Rilly (2016) p. 8"
+      ]
+    },
+    {
+      "canonical": "kwi",
+      "scholarly": "-kwi",
+      "unicode_cursive": "𐦲𐦥𐦢",
+      "position": "suffix",
+      "variants": [
+        "lebkwi"
+      ],
+      "function": "copula, plural (\"they are/were\")",
+      "confidence": "certain",
+      "evidence_note": "Plural epitaphs; cognate with Old Nubian -agoue and Proto-Taman *agi.",
+      "sources": [
+        "Claude Rilly (2016) pp. 4, 8",
+        "Claude Rilly and Alex de Voogt (2012) p. 164",
+        "F. Ll. Griffith (1911) p. 23"
+      ]
+    },
+    {
+      "canonical": "qowi",
+      "scholarly": "qo-wi",
+      "unicode_cursive": "𐦳𐦣𐦥𐦢",
+      "position": "suffix",
+      "variants": [
+        "qo"
+      ],
+      "function": "presentative with personal names: demonstrative qo \"this\" + copula, \"this is N\" (nomination clause of epitaphs)",
+      "confidence": "certain",
+      "evidence_note": "Follows the deceased's name after the invocation; older readings (Griffith, Millet) took qo/qe as \"noble\".",
+      "sources": [
+        "Claude Rilly (2016) pp. 8-9",
+        "Claude Rilly and Alex de Voogt (2012) p. 12 (Nomination); pp. 163-166"
+      ]
+    },
+    {
+      "canonical": "x",
+      "scholarly": "-ḫ(e)",
+      "unicode_cursive": "𐦭",
+      "position": "suffix",
+      "variants": [
+        "kh",
+        "xe"
+      ],
+      "function": "verbal dative / object pronoun, 3rd person singular (\"to him/her\"), placed inside the verb",
+      "confidence": "probable",
+      "evidence_note": "Royal prayers for life; contrasts with plural -bḫ(e).",
+      "sources": [
+        "Claude Rilly (2016) p. 7",
+        "Claude Rilly and Alex de Voogt (2012) p. 158"
+      ]
+    },
+    {
+      "canonical": "bx",
+      "scholarly": "-bḫ(e)",
+      "unicode_cursive": "𐦦𐦭",
+      "position": "suffix",
+      "variants": [
+        "bkh",
+        "bxe"
+      ],
+      "function": "verbal dative / object pronoun, plural (\"to them\"); appears in benedictions for several deceased",
+      "confidence": "probable",
+      "evidence_note": "Same prayers with plural beneficiaries; plural funerary benedictions add -bḫ- to the verb.",
+      "sources": [
+        "Claude Rilly (2016) p. 7",
+        "Claude Rilly and Alex de Voogt (2012) p. 158"
+      ]
+    },
+    {
+      "canonical": "te",
+      "scholarly": "-te (imperative)",
+      "unicode_cursive": "𐦵",
+      "position": "suffix",
+      "variants": [],
+      "function": "imperative singular verbal ending",
+      "confidence": "probable",
+      "evidence_note": "Rilly reads it in royal prayers; homonymous with locative -te.",
+      "sources": [
+        "Claude Rilly (2016) p. 8"
+      ]
+    },
+    {
+      "canonical": "kete",
+      "scholarly": "-kete",
+      "unicode_cursive": "𐦲𐦡𐦵",
+      "position": "suffix",
+      "variants": [
+        "kes",
+        "kese"
+      ],
+      "function": "plural imperative/optative ending of the funerary benediction verbs, addressed to Isis and Osiris (\"may you (pl.) ...\")",
+      "confidence": "probable",
+      "evidence_note": "Benedictions A (ato mẖe ps-...-kete, water) and B (at mẖe ps-...-kete, bread) after the invocation of Isis and Osiris.",
+      "sources": [
+        "Claude Rilly (2016) p. 8",
+        "Claude Rilly and Alex de Voogt (2012) pp. 19-30 (Formulas A to X)"
+      ]
+    },
+    {
+      "canonical": "p",
+      "scholarly": "p-",
+      "unicode_cursive": "𐦧",
+      "position": "prefix",
+      "variants": [
+        "b",
+        "pi"
+      ],
+      "function": "verbal prefix of benediction and prayer verbs, possibly an optative auxiliary (\"may ...\")",
+      "confidence": "debated",
+      "evidence_note": "Initial element of benediction verbs (p-tre-kete, psi-...-kete); Rilly gives the optative reading with reservation.",
+      "sources": [
+        "Claude Rilly (2016) p. 8"
+      ]
+    },
+    {
+      "canonical": "ps",
+      "scholarly": "ps-",
+      "unicode_cursive": "𐦧𐦯",
+      "position": "prefix",
+      "variants": [
+        "pis",
+        "psi",
+        "pso"
+      ],
+      "function": "prefix complex of the water and bread benediction verbs (p- + s-element); function of the s-element unknown",
+      "confidence": "debated",
+      "evidence_note": "Constant in formulas A and B (ato mẖe ps-...-kete, at mẖe ps-...-kete); segmentation varies between authors.",
+      "sources": [
+        "Claude Rilly (2016) p. 8",
+        "Claude Rilly and Alex de Voogt (2012) pp. 19-30 (Formulas A to X)"
+      ]
+    },
+    {
+      "canonical": "w",
+      "scholarly": "-w",
+      "unicode_cursive": "𐦥",
+      "position": "suffix",
+      "variants": [
+        "xe"
+      ],
+      "function": "accusative/dative case marking on nouns (rare survivals)",
+      "confidence": "probable",
+      "evidence_note": "Rilly 2010: 394-395; local variants of one old case suffix.",
+      "sources": [
+        "Claude Rilly (2016) p. 7"
+      ]
+    },
+    {
+      "canonical": "m",
+      "scholarly": "m-",
+      "unicode_cursive": "𐦨",
+      "position": "prefix",
+      "variants": [],
+      "function": "negative marker",
+      "confidence": "probable",
+      "evidence_note": "Rilly 2010 compares Proto-NES negation; kdi-m-dḫe in epitaphs.",
+      "sources": [
+        "Claude Rilly and Alex de Voogt (2012) p. 171",
+        "Edward Lipiński (2011) pp. 93, 104"
+      ]
+    },
+    {
+      "canonical": "se",
+      "scholarly": "-se (each)",
+      "unicode_cursive": "𐦱",
+      "position": "suffix",
+      "variants": [],
+      "function": "distributive \"each\", distinct from the genitive -se",
+      "confidence": "debated",
+      "evidence_note": "Listed by Rilly 2010 among translated items; context-based, no wider confirmation found.",
+      "sources": [
+        "Claude Rilly (2010) p. 138",
+        "Edward Lipiński (2011) p. 99"
+      ]
+    },
+    {
+      "canonical": "tedxe",
+      "scholarly": "tedḫe",
+      "unicode_cursive": "𐦵𐦷𐦭𐦡",
+      "position": "suffix",
+      "variants": [
+        "dxe",
+        "tdxe",
+        "tedhe",
+        "yedxe"
+      ],
+      "function": "filiation predicate for the mother: mother's name + tedḫe-lowi \"(he/she was) born of\"",
+      "confidence": "certain",
+      "evidence_note": "Filiation clause; follows women's names (mother); t-/y- initial element varies.",
+      "sources": [
+        "Claude Rilly and Alex de Voogt (2012) p. 14 (Filiation)",
+        "F. Ll. Griffith (1911) p. 23",
+        "Claude Rilly (2010) p. 120"
+      ]
+    },
+    {
+      "canonical": "terike",
+      "scholarly": "terike",
+      "unicode_cursive": "𐦵𐦫𐦢𐦲𐦡",
+      "position": "suffix",
+      "variants": [
+        "erike",
+        "yerike"
+      ],
+      "function": "filiation predicate for the father: father's name + terike-lowi \"(he/she was) begotten by\"",
+      "confidence": "certain",
+      "evidence_note": "Filiation clause; follows men's names (father).",
+      "sources": [
+        "Claude Rilly and Alex de Voogt (2012) p. 14 (Filiation)",
+        "F. Ll. Griffith (1911) p. 23",
+        "Claude Rilly (2010) pp. 122-123"
+      ]
+    },
+    {
+      "canonical": "yetmde",
+      "scholarly": "yetmde",
+      "unicode_cursive": "𐦤𐦡𐦴𐦨𐦷𐦡",
+      "position": "suffix",
+      "variants": [],
+      "function": "relationship predicate: X yetmde-lowi \"(he/she was) a relative (nephew/niece) of X\"",
+      "confidence": "certain",
+      "evidence_note": "Most frequent term in the description of relatives in epitaphs; exact degree debated.",
+      "sources": [
+        "Claude Rilly (2016) p. 8",
+        "Claude Rilly (2010) p. 147",
+        "Claude Rilly and Alex de Voogt (2012) p. 17 (Description of relatives)"
+      ]
+    }
+  ]
+}

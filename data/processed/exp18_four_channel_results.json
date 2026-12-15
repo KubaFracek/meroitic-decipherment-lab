@@ -1,0 +1,573 @@
+{
+  "experiment": "exp18_four_channel_joint_decipherment",
+  "seed": 20261215,
+  "part_a_core_4channel_benchmark": {
+    "pan_nubian_5branch": {
+      "family": "Pan-Nubian 5-Branch",
+      "1ch_top1": 0.0833,
+      "1ch_top3": 0.2917,
+      "1ch_mrr": 0.2505,
+      "4ch_top1": 0.375,
+      "4ch_top3": 0.75,
+      "4ch_mrr": 0.5764,
+      "within_pos_z": 2.768,
+      "within_pos_perm_p": 0.003996,
+      "global_1ch_perm_p": 0.000999,
+      "within_pos_bh_q": 0.015984,
+      "passes_within_pos_bh_fdr": true
+    },
+    "control_basque": {
+      "family": "Basque Control",
+      "1ch_top1": 0.0833,
+      "1ch_top3": 0.2083,
+      "1ch_mrr": 0.1966,
+      "4ch_top1": 0.1667,
+      "4ch_top3": 0.25,
+      "4ch_mrr": 0.3185,
+      "within_pos_z": 1.352,
+      "within_pos_perm_p": 0.102897,
+      "global_1ch_perm_p": 0.146853,
+      "within_pos_bh_q": 0.205794,
+      "passes_within_pos_bh_fdr": false
+    },
+    "control_finnish": {
+      "family": "Finnish Control",
+      "1ch_top1": 0.0417,
+      "1ch_top3": 0.25,
+      "1ch_mrr": 0.212,
+      "4ch_top1": 0.2083,
+      "4ch_top3": 0.4583,
+      "4ch_mrr": 0.3702,
+      "within_pos_z": 0.335,
+      "within_pos_perm_p": 0.374625,
+      "global_1ch_perm_p": 0.211788,
+      "within_pos_bh_q": 0.4995,
+      "passes_within_pos_bh_fdr": false
+    },
+    "control_swahili": {
+      "family": "Swahili Control",
+      "1ch_top1": 0.125,
+      "1ch_top3": 0.125,
+      "1ch_mrr": 0.2034,
+      "4ch_top1": 0.1667,
+      "4ch_top3": 0.2083,
+      "4ch_mrr": 0.2833,
+      "within_pos_z": -0.166,
+      "within_pos_perm_p": 0.559441,
+      "global_1ch_perm_p": 0.366633,
+      "within_pos_bh_q": 0.559441,
+      "passes_within_pos_bh_fdr": false
+    }
+  },
+  "part_b_domain_constrained_unknown_frontier": {
+    "n_unknown_stems_screened_freq4plus": 92,
+    "global_domain_constrained_vs_basque": {
+      "mean_pan_nubian": 0.5694,
+      "mean_control": 0.6063,
+      "diff": -0.0369,
+      "perm_p": 0.986014
+    },
+    "global_domain_constrained_vs_finnish": {
+      "mean_pan_nubian": 0.5694,
+      "mean_control": 0.6079,
+      "diff": -0.0385,
+      "perm_p": 0.994006
+    },
+    "n_passing_individual_bh_fdr_005": 4,
+    "passing_candidates": [
+      {
+        "meroitic_stem": "wse",
+        "freq": 9,
+        "n_inscriptions": 3,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "wse"
+        ],
+        "best_pan_nubian_gloss": "star",
+        "best_pan_nubian_branches": {
+          "fia": "wínji",
+          "dgl": "wíssi",
+          "xnz": "wissi",
+          "mei": "ònyèdì",
+          "pnu": "oɲe ~ wiɲe, sg oɲedi ~ wiɲedi"
+        },
+        "pan_nubian_sim": 0.694,
+        "null_max_k_mean": 0.4699,
+        "basque_k_sim": 0.5129,
+        "finnish_k_sim": 0.4856,
+        "perm_p": 0.000999,
+        "bh_q": 0.022977,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "wte",
+        "freq": 7,
+        "n_inscriptions": 5,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "wte",
+          "wteb",
+          "wteli"
+        ],
+        "best_pan_nubian_gloss": "star",
+        "best_pan_nubian_branches": {
+          "fia": "wínji",
+          "dgl": "wíssi",
+          "xnz": "wissi",
+          "mei": "ònyèdì",
+          "pnu": "oɲe ~ wiɲe, sg oɲedi ~ wiɲedi"
+        },
+        "pan_nubian_sim": 0.6718,
+        "null_max_k_mean": 0.4848,
+        "basque_k_sim": 0.4225,
+        "finnish_k_sim": 0.5455,
+        "perm_p": 0.000999,
+        "bh_q": 0.022977,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "wit",
+        "freq": 4,
+        "n_inscriptions": 2,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "wit"
+        ],
+        "best_pan_nubian_gloss": "star",
+        "best_pan_nubian_branches": {
+          "fia": "wínji",
+          "dgl": "wíssi",
+          "xnz": "wissi",
+          "mei": "ònyèdì",
+          "pnu": "oɲe ~ wiɲe, sg oɲedi ~ wiɲedi"
+        },
+        "pan_nubian_sim": 0.6332,
+        "null_max_k_mean": 0.4366,
+        "basque_k_sim": 0.499,
+        "finnish_k_sim": 0.4434,
+        "perm_p": 0.000999,
+        "bh_q": 0.022977,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "wid",
+        "freq": 6,
+        "n_inscriptions": 3,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "wido"
+        ],
+        "best_pan_nubian_gloss": "star",
+        "best_pan_nubian_branches": {
+          "fia": "wínji",
+          "dgl": "wíssi",
+          "xnz": "wissi",
+          "mei": "ònyèdì",
+          "pnu": "oɲe ~ wiɲe, sg oɲedi ~ wiɲedi"
+        },
+        "pan_nubian_sim": 0.5943,
+        "null_max_k_mean": 0.439,
+        "basque_k_sim": 0.5763,
+        "finnish_k_sim": 0.3288,
+        "perm_p": 0.000999,
+        "bh_q": 0.022977,
+        "passes_bh_fdr_005": true
+      }
+    ],
+    "top_15_overall": [
+      {
+        "meroitic_stem": "wse",
+        "freq": 9,
+        "n_inscriptions": 3,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "wse"
+        ],
+        "best_pan_nubian_gloss": "star",
+        "best_pan_nubian_branches": {
+          "fia": "wínji",
+          "dgl": "wíssi",
+          "xnz": "wissi",
+          "mei": "ònyèdì",
+          "pnu": "oɲe ~ wiɲe, sg oɲedi ~ wiɲedi"
+        },
+        "pan_nubian_sim": 0.694,
+        "null_max_k_mean": 0.4699,
+        "basque_k_sim": 0.5129,
+        "finnish_k_sim": 0.4856,
+        "perm_p": 0.000999,
+        "bh_q": 0.022977,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "wte",
+        "freq": 7,
+        "n_inscriptions": 5,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "wte",
+          "wteb",
+          "wteli"
+        ],
+        "best_pan_nubian_gloss": "star",
+        "best_pan_nubian_branches": {
+          "fia": "wínji",
+          "dgl": "wíssi",
+          "xnz": "wissi",
+          "mei": "ònyèdì",
+          "pnu": "oɲe ~ wiɲe, sg oɲedi ~ wiɲedi"
+        },
+        "pan_nubian_sim": 0.6718,
+        "null_max_k_mean": 0.4848,
+        "basque_k_sim": 0.4225,
+        "finnish_k_sim": 0.5455,
+        "perm_p": 0.000999,
+        "bh_q": 0.022977,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "wit",
+        "freq": 4,
+        "n_inscriptions": 2,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "wit"
+        ],
+        "best_pan_nubian_gloss": "star",
+        "best_pan_nubian_branches": {
+          "fia": "wínji",
+          "dgl": "wíssi",
+          "xnz": "wissi",
+          "mei": "ònyèdì",
+          "pnu": "oɲe ~ wiɲe, sg oɲedi ~ wiɲedi"
+        },
+        "pan_nubian_sim": 0.6332,
+        "null_max_k_mean": 0.4366,
+        "basque_k_sim": 0.499,
+        "finnish_k_sim": 0.4434,
+        "perm_p": 0.000999,
+        "bh_q": 0.022977,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "wid",
+        "freq": 6,
+        "n_inscriptions": 3,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "wido"
+        ],
+        "best_pan_nubian_gloss": "star",
+        "best_pan_nubian_branches": {
+          "fia": "wínji",
+          "dgl": "wíssi",
+          "xnz": "wissi",
+          "mei": "ònyèdì",
+          "pnu": "oɲe ~ wiɲe, sg oɲedi ~ wiɲedi"
+        },
+        "pan_nubian_sim": 0.5943,
+        "null_max_k_mean": 0.439,
+        "basque_k_sim": 0.5763,
+        "finnish_k_sim": 0.3288,
+        "perm_p": 0.000999,
+        "bh_q": 0.022977,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic_stem": "tese",
+        "freq": 7,
+        "n_inscriptions": 5,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "tese"
+        ],
+        "best_pan_nubian_gloss": "iron",
+        "best_pan_nubian_branches": {
+          "fia": "trissi",
+          "mei": "tessi"
+        },
+        "pan_nubian_sim": 0.8946,
+        "null_max_k_mean": 0.7175,
+        "basque_k_sim": 0.6617,
+        "finnish_k_sim": 0.6846,
+        "perm_p": 0.037962,
+        "bh_q": 0.698501,
+        "passes_bh_fdr_005": false
+      },
+      {
+        "meroitic_stem": "nete",
+        "freq": 6,
+        "n_inscriptions": 3,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "nete",
+          "netese"
+        ],
+        "best_pan_nubian_gloss": "moon, month",
+        "best_pan_nubian_branches": {
+          "fia": "unátti",
+          "dgl": "úun, unátti",
+          "xnz": "un, unátti",
+          "mei": "ə́nngə́l"
+        },
+        "pan_nubian_sim": 0.7937,
+        "null_max_k_mean": 0.6384,
+        "basque_k_sim": 0.6554,
+        "finnish_k_sim": 0.6004,
+        "perm_p": 0.052947,
+        "bh_q": 0.811854,
+        "passes_bh_fdr_005": false
+      },
+      {
+        "meroitic_stem": "kek",
+        "freq": 5,
+        "n_inscriptions": 1,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "kek"
+        ],
+        "best_pan_nubian_gloss": "hill, heap",
+        "best_pan_nubian_branches": {
+          "xnz": "kóom",
+          "dgl": "kóom",
+          "fia": "koom"
+        },
+        "pan_nubian_sim": 0.7939,
+        "null_max_k_mean": 0.642,
+        "basque_k_sim": 0.7543,
+        "finnish_k_sim": 0.5435,
+        "perm_p": 0.092907,
+        "bh_q": 0.949716,
+        "passes_bh_fdr_005": false
+      },
+      {
+        "meroitic_stem": "bye",
+        "freq": 4,
+        "n_inscriptions": 4,
+        "pos_slot": "VERB",
+        "context_domain": "offering_food",
+        "domain_pool_size": 10,
+        "sample_forms": [
+          "bye",
+          "yebye"
+        ],
+        "best_pan_nubian_gloss": "to pour, to drop",
+        "best_pan_nubian_branches": {
+          "fia": "fog",
+          "xnz": "bóog",
+          "dgl": "bóog"
+        },
+        "pan_nubian_sim": 0.7213,
+        "null_max_k_mean": 0.5694,
+        "basque_k_sim": 0.517,
+        "finnish_k_sim": 0.6212,
+        "perm_p": 0.075924,
+        "bh_q": 0.949716,
+        "passes_bh_fdr_005": false
+      },
+      {
+        "meroitic_stem": "tedx",
+        "freq": 34,
+        "n_inscriptions": 30,
+        "pos_slot": "VERB",
+        "context_domain": "offering_food",
+        "domain_pool_size": 10,
+        "sample_forms": [
+          "tedx",
+          "tedxli",
+          "tedxlo",
+          "tedxlowi"
+        ],
+        "best_pan_nubian_gloss": "to milk",
+        "best_pan_nubian_branches": {
+          "xnz": "dakki",
+          "fia": "dak",
+          "mei": "tòkkàhêm"
+        },
+        "pan_nubian_sim": 0.7011,
+        "null_max_k_mean": 0.5941,
+        "basque_k_sim": 0.5781,
+        "finnish_k_sim": 0.578,
+        "perm_p": 0.083916,
+        "bh_q": 0.949716,
+        "passes_bh_fdr_005": false
+      },
+      {
+        "meroitic_stem": "tel",
+        "freq": 4,
+        "n_inscriptions": 4,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "tel",
+          "teli",
+          "telis",
+          "telo"
+        ],
+        "best_pan_nubian_gloss": "west(ern)",
+        "best_pan_nubian_branches": {
+          "xnz": "tin",
+          "dgl": "tín",
+          "fia": "tinno, tiino"
+        },
+        "pan_nubian_sim": 0.8078,
+        "null_max_k_mean": 0.8044,
+        "basque_k_sim": 0.7457,
+        "finnish_k_sim": 0.8989,
+        "perm_p": 0.539461,
+        "bh_q": 0.991009,
+        "passes_bh_fdr_005": false
+      },
+      {
+        "meroitic_stem": "med",
+        "freq": 4,
+        "n_inscriptions": 4,
+        "pos_slot": "NOUN",
+        "context_domain": "offering_food",
+        "domain_pool_size": 15,
+        "sample_forms": [
+          "medo"
+        ],
+        "best_pan_nubian_gloss": "ear (of grain)",
+        "best_pan_nubian_branches": {
+          "dgl": "núud",
+          "xnz": "núud"
+        },
+        "pan_nubian_sim": 0.8039,
+        "null_max_k_mean": 0.6399,
+        "basque_k_sim": 0.4935,
+        "finnish_k_sim": 0.7807,
+        "perm_p": 0.1998,
+        "bh_q": 0.991009,
+        "passes_bh_fdr_005": false
+      },
+      {
+        "meroitic_stem": "dse",
+        "freq": 8,
+        "n_inscriptions": 6,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "dse",
+          "dseke"
+        ],
+        "best_pan_nubian_gloss": "iron",
+        "best_pan_nubian_branches": {
+          "fia": "trissi",
+          "mei": "tessi"
+        },
+        "pan_nubian_sim": 0.7968,
+        "null_max_k_mean": 0.7067,
+        "basque_k_sim": 0.6053,
+        "finnish_k_sim": 0.685,
+        "perm_p": 0.313686,
+        "bh_q": 0.991009,
+        "passes_bh_fdr_005": false
+      },
+      {
+        "meroitic_stem": "ere",
+        "freq": 6,
+        "n_inscriptions": 3,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "ere",
+          "erese"
+        ],
+        "best_pan_nubian_gloss": "rain, sky",
+        "best_pan_nubian_branches": {
+          "xnz": "áru",
+          "dgl": "áru",
+          "fia": "haram",
+          "mei": "arri",
+          "pnu": "are"
+        },
+        "pan_nubian_sim": 0.7935,
+        "null_max_k_mean": 0.7044,
+        "basque_k_sim": 0.649,
+        "finnish_k_sim": 0.6752,
+        "perm_p": 0.212787,
+        "bh_q": 0.991009,
+        "passes_bh_fdr_005": false
+      },
+      {
+        "meroitic_stem": "ted",
+        "freq": 5,
+        "n_inscriptions": 5,
+        "pos_slot": "NOUN",
+        "context_domain": "offering_food",
+        "domain_pool_size": 15,
+        "sample_forms": [
+          "ted",
+          "tedlowi",
+          "tedoke"
+        ],
+        "best_pan_nubian_gloss": "head of cattle",
+        "best_pan_nubian_branches": {
+          "dgl": "tiigan",
+          "mei": "tur",
+          "pnu": "tegi ~ tei"
+        },
+        "pan_nubian_sim": 0.7854,
+        "null_max_k_mean": 0.7819,
+        "basque_k_sim": 0.718,
+        "finnish_k_sim": 0.7464,
+        "perm_p": 0.471528,
+        "bh_q": 0.991009,
+        "passes_bh_fdr_005": false
+      },
+      {
+        "meroitic_stem": "tme",
+        "freq": 4,
+        "n_inscriptions": 4,
+        "pos_slot": "NOUN",
+        "context_domain": "royal_geo_cult",
+        "domain_pool_size": 17,
+        "sample_forms": [
+          "tme",
+          "tmenesel",
+          "tmes",
+          "tmeteke"
+        ],
+        "best_pan_nubian_gloss": "west(ern)",
+        "best_pan_nubian_branches": {
+          "xnz": "tin",
+          "dgl": "tín",
+          "fia": "tinno, tiino"
+        },
+        "pan_nubian_sim": 0.7797,
+        "null_max_k_mean": 0.6782,
+        "basque_k_sim": 0.6508,
+        "finnish_k_sim": 0.6497,
+        "perm_p": 0.207792,
+        "bh_q": 0.991009,
+        "passes_bh_fdr_005": false
+      }
+    ]
+  }
+}

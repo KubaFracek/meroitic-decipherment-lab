@@ -1,0 +1,261 @@
+{
+  "experiment": "exp27_open_epigraphic_scaling_v5",
+  "seed": 20261215,
+  "v1_inscriptions": 397,
+  "v5_inscriptions": 428,
+  "added_unique_inscriptions": 31,
+  "v1_clean_tokens": 7068,
+  "v5_clean_tokens": 8110,
+  "token_gain_pct": 14.74,
+  "scaling_comparison": {
+    "v1_surface": {
+      "heaps": {
+        "n_tokens": 7068,
+        "n_types": 2959,
+        "K": 2.2192,
+        "beta": 0.8141,
+        "r2": 0.9995,
+        "curve_points": [
+          [
+            176,
+            140.8
+          ],
+          [
+            882,
+            561.1
+          ],
+          [
+            1589,
+            911.2
+          ],
+          [
+            2296,
+            1228.1
+          ],
+          [
+            3003,
+            1518.7
+          ],
+          [
+            3710,
+            1799.4
+          ],
+          [
+            4417,
+            2057.2
+          ],
+          [
+            5124,
+            2308.9
+          ],
+          [
+            5830,
+            2557.8
+          ],
+          [
+            6537,
+            2791.3
+          ]
+        ]
+      },
+      "zipf": {
+        "n_types": 2959,
+        "alpha": 0.6418,
+        "r2": 0.8685,
+        "hapax_count": 2247,
+        "hapax_ratio": 0.7594,
+        "dis_legomena_count": 333,
+        "recurring_3plus_types": 379,
+        "recurring_3plus_type_ratio": 0.1281,
+        "recurring_3plus_token_share": 0.5879
+      }
+    },
+    "v5_surface": {
+      "heaps": {
+        "n_tokens": 8110,
+        "n_types": 3295,
+        "K": 2.2541,
+        "beta": 0.8115,
+        "r2": 0.9996,
+        "curve_points": [
+          [
+            202,
+            157.6
+          ],
+          [
+            1013,
+            627.8
+          ],
+          [
+            1824,
+            1012.8
+          ],
+          [
+            2635,
+            1364.3
+          ],
+          [
+            3446,
+            1689.6
+          ],
+          [
+            4257,
+            1996.8
+          ],
+          [
+            5068,
+            2289.8
+          ],
+          [
+            5879,
+            2569.1
+          ],
+          [
+            6690,
+            2836.1
+          ],
+          [
+            7501,
+            3099.6
+          ]
+        ]
+      },
+      "zipf": {
+        "n_types": 3295,
+        "alpha": 0.6524,
+        "r2": 0.8624,
+        "hapax_count": 2530,
+        "hapax_ratio": 0.7678,
+        "dis_legomena_count": 333,
+        "recurring_3plus_types": 432,
+        "recurring_3plus_type_ratio": 0.1311,
+        "recurring_3plus_token_share": 0.6059
+      }
+    },
+    "v1_lemmatized_stems": {
+      "heaps": {
+        "n_tokens": 7068,
+        "n_types": 2092,
+        "K": 3.2184,
+        "beta": 0.7325,
+        "r2": 0.9993,
+        "curve_points": [
+          [
+            176,
+            131.9
+          ],
+          [
+            882,
+            472.2
+          ],
+          [
+            1589,
+            722.7
+          ],
+          [
+            2296,
+            942.5
+          ],
+          [
+            3003,
+            1142.7
+          ],
+          [
+            3710,
+            1331.0
+          ],
+          [
+            4417,
+            1504.0
+          ],
+          [
+            5124,
+            1669.1
+          ],
+          [
+            5830,
+            1827.2
+          ],
+          [
+            6537,
+            1981.3
+          ]
+        ]
+      },
+      "zipf": {
+        "n_types": 2092,
+        "alpha": 0.831,
+        "r2": 0.9125,
+        "hapax_count": 1460,
+        "hapax_ratio": 0.6979,
+        "dis_legomena_count": 243,
+        "recurring_3plus_types": 389,
+        "recurring_3plus_type_ratio": 0.1859,
+        "recurring_3plus_token_share": 0.7247
+      }
+    },
+    "v5_lemmatized_stems": {
+      "heaps": {
+        "n_tokens": 8110,
+        "n_types": 2331,
+        "K": 3.3257,
+        "beta": 0.7291,
+        "r2": 0.9995,
+        "curve_points": [
+          [
+            202,
+            149.6
+          ],
+          [
+            1013,
+            524.6
+          ],
+          [
+            1824,
+            805.3
+          ],
+          [
+            2635,
+            1048.5
+          ],
+          [
+            3446,
+            1267.2
+          ],
+          [
+            4257,
+            1474.5
+          ],
+          [
+            5068,
+            1669.2
+          ],
+          [
+            5879,
+            1852.5
+          ],
+          [
+            6690,
+            2034.5
+          ],
+          [
+            7501,
+            2206.4
+          ]
+        ]
+      },
+      "zipf": {
+        "n_types": 2331,
+        "alpha": 0.8386,
+        "r2": 0.9058,
+        "hapax_count": 1656,
+        "hapax_ratio": 0.7104,
+        "dis_legomena_count": 239,
+        "recurring_3plus_types": 436,
+        "recurring_3plus_type_ratio": 0.187,
+        "recurring_3plus_token_share": 0.7369
+      }
+    }
+  },
+  "zero_blind_leakage_verified": true
+}

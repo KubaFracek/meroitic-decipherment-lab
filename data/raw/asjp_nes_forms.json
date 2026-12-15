@@ -1,0 +1,8170 @@
+{
+  "source": "lexibank/asjp (CC BY 4.0)",
+  "languages": {
+    "AFITTI": {
+      "name": "AFITTI",
+      "family": "Nyimang",
+      "iso": "aft"
+    },
+    "AMA_AFRICA": {
+      "name": "AMA_AFRICA",
+      "family": "Nyimang",
+      "iso": "nyi"
+    },
+    "BIRKED": {
+      "name": "BIRKED",
+      "family": "Nubian",
+      "iso": "brk"
+    },
+    "DAIR": {
+      "name": "DAIR",
+      "family": "Nubian",
+      "iso": "drb"
+    },
+    "DILLING": {
+      "name": "DILLING",
+      "family": "Nubian",
+      "iso": "dil"
+    },
+    "DONGOLESE_NUBIAN": {
+      "name": "DONGOLESE_NUBIAN",
+      "family": "Nubian",
+      "iso": "dgl"
+    },
+    "EL_HUGEIRAT": {
+      "name": "EL_HUGEIRAT",
+      "family": "Nubian",
+      "iso": "elh"
+    },
+    "KADARU": {
+      "name": "KADARU",
+      "family": "Nubian",
+      "iso": "kdu"
+    },
+    "KARKO": {
+      "name": "KARKO",
+      "family": "Nubian",
+      "iso": "kko"
+    },
+    "KENZI": {
+      "name": "KENZI",
+      "family": "Nubian",
+      "iso": "xnz"
+    },
+    "KUNUZ_NUBIAN": {
+      "name": "KUNUZ_NUBIAN",
+      "family": "Nubian",
+      "iso": "xnz"
+    },
+    "MEIDOB_NUBIAN": {
+      "name": "MEIDOB_NUBIAN",
+      "family": "Nubian",
+      "iso": "mei"
+    },
+    "NARA": {
+      "name": "NARA",
+      "family": "Nara",
+      "iso": "nrb"
+    },
+    "NOBIIN": {
+      "name": "NOBIIN",
+      "family": "Nubian",
+      "iso": "fia"
+    },
+    "NUBIAN_OF_DONGOLA": {
+      "name": "NUBIAN_OF_DONGOLA",
+      "family": "Nubian",
+      "iso": "dgl"
+    },
+    "OLD_NUBIAN": {
+      "name": "OLD_NUBIAN",
+      "family": "Nubian",
+      "iso": "onw"
+    },
+    "UNCUNWEE": {
+      "name": "UNCUNWEE",
+      "family": "Nubian",
+      "iso": "ghl"
+    },
+    "WALI_SUDAN": {
+      "name": "WALI_SUDAN",
+      "family": "Nubian",
+      "iso": "wll"
+    }
+  },
+  "forms": [
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*I",
+      "form": "oy",
+      "value": "oy"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*you",
+      "form": "i",
+      "value": "i"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*we",
+      "form": "ou",
+      "value": "ou"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "all",
+      "form": "kwudutum",
+      "value": "kwudutum"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "many",
+      "form": "dila",
+      "value": "dila"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*one",
+      "form": "anda",
+      "value": "anda"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*two",
+      "form": "armak",
+      "value": "armak"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "big",
+      "form": "dubo",
+      "value": "dubo"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "long",
+      "form": "s3nda",
+      "value": "s3nda"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "small",
+      "form": "kiCa",
+      "value": "kiCa"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "woman",
+      "form": "kiri",
+      "value": "kiri"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "man",
+      "form": "agwor",
+      "value": "agwor"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "man",
+      "form": "kor",
+      "value": "kor"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*person",
+      "form": "wi",
+      "value": "wi"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*person",
+      "form": "wiaNgor",
+      "value": "wiaNgor"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*fish",
+      "form": "samak",
+      "value": "samak"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "bird",
+      "form": "ordo",
+      "value": "ordo"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*dog",
+      "form": "wul",
+      "value": "wul"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*dog",
+      "form": "wil",
+      "value": "wil"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*louse",
+      "form": "Nwuna",
+      "value": "Nwuna"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*tree",
+      "form": "Sidara",
+      "value": "Sidara"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "seed",
+      "form": "armanak",
+      "value": "armanak"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*leaf",
+      "form": "laluwa",
+      "value": "laluwa"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "root",
+      "form": "kuru",
+      "value": "kuru"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "bark",
+      "form": "kwusiya",
+      "value": "kwusiya"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*skin",
+      "form": "alko",
+      "value": "alko"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "flesh",
+      "form": "kwun",
+      "value": "kwun"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*blood",
+      "form": "olE",
+      "value": "olE"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*bone",
+      "form": "ama",
+      "value": "ama"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "grease",
+      "form": "kwol",
+      "value": "kwol"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "egg",
+      "form": "domi",
+      "value": "domi"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*horn",
+      "form": "gwurtun",
+      "value": "gwurtun"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "tail",
+      "form": "weya",
+      "value": "weya"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "feather",
+      "form": "sorwa",
+      "value": "sorwa"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "hair",
+      "form": "iya",
+      "value": "iya"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "head",
+      "form": "or",
+      "value": "or"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*ear",
+      "form": "5orwa",
+      "value": "5orwa"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*eye",
+      "form": "aNwa",
+      "value": "aNwa"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*nose",
+      "form": "Nwuta",
+      "value": "Nwuta"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "mouth",
+      "form": "Ngila",
+      "value": "Ngila"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*tooth",
+      "form": "Ngil",
+      "value": "Ngil"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*tongue",
+      "form": "olo",
+      "value": "olo"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "claw",
+      "form": "fala",
+      "value": "fala"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "foot",
+      "form": "magila",
+      "value": "magila"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*knee",
+      "form": "kwu5uN",
+      "value": "kwu5uN"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*hand",
+      "form": "ata",
+      "value": "ata"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "belly",
+      "form": "karnda",
+      "value": "karnda"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "belly",
+      "form": "ar3k",
+      "value": "ar3k"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "neck",
+      "form": "b3ta",
+      "value": "b3ta"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*breasts",
+      "form": "kasE",
+      "value": "kasE"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "heart",
+      "form": "tilim",
+      "value": "tilim"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*liver",
+      "form": "mari5",
+      "value": "mari5"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*drink",
+      "form": "dai",
+      "value": "dai"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "eat",
+      "form": "tulo",
+      "value": "tulo"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "bite",
+      "form": "NwodE",
+      "value": "NwodE"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*see",
+      "form": "tiNili",
+      "value": "tiNili"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*see",
+      "form": "nar",
+      "value": "nar"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*hear",
+      "form": "kidi",
+      "value": "kidi"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "know",
+      "form": "mai",
+      "value": "mai"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "sleep",
+      "form": "togi",
+      "value": "togi"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*die",
+      "form": "luE",
+      "value": "luE"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "kill",
+      "form": "ni",
+      "value": "ni"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "swim",
+      "form": "t3sE",
+      "value": "t3sE"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "fly",
+      "form": "biri",
+      "value": "biri"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "walk",
+      "form": "tEg",
+      "value": "tEg"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "walk",
+      "form": "kEg",
+      "value": "kEg"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*come",
+      "form": "tar",
+      "value": "tar"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "lie",
+      "form": "togi",
+      "value": "togi"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "sit",
+      "form": "do5i",
+      "value": "do5i"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "stand",
+      "form": "tigi",
+      "value": "tigi"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "give",
+      "form": "t3gE",
+      "value": "t3gE"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "say",
+      "form": "iti",
+      "value": "iti"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*sun",
+      "form": "niji",
+      "value": "niji"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "moon",
+      "form": "ars3n",
+      "value": "ars3n"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*star",
+      "form": "midi",
+      "value": "midi"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*water",
+      "form": "boN",
+      "value": "boN"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "rain",
+      "form": "ar3Nga",
+      "value": "ar3Nga"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "sand",
+      "form": "sua",
+      "value": "sua"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "earth",
+      "form": "kwoya",
+      "value": "kwoya"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "cloud",
+      "form": "leja",
+      "value": "leja"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "smoke",
+      "form": "losga",
+      "value": "losga"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*fire",
+      "form": "mb3r",
+      "value": "mb3r"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "ash",
+      "form": "fi5in",
+      "value": "fi5in"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "burn",
+      "form": "toji",
+      "value": "toji"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "burn",
+      "form": "tosi",
+      "value": "tosi"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*path",
+      "form": "bori",
+      "value": "bori"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*mountain",
+      "form": "motir",
+      "value": "motir"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "red",
+      "form": "gila",
+      "value": "gila"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "green",
+      "form": "sosa",
+      "value": "sosa"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "yellow",
+      "form": "gila",
+      "value": "gila"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "white",
+      "form": "tab3ra",
+      "value": "tab3ra"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "black",
+      "form": "tibia",
+      "value": "tibia"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*night",
+      "form": "tuni",
+      "value": "tuni"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "hot",
+      "form": "jukarE",
+      "value": "jukarE"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "cold",
+      "form": "kwol3Nga",
+      "value": "kwol3Nga"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "cold",
+      "form": "orE7orEk",
+      "value": "orE7orEk"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*new",
+      "form": "5iri",
+      "value": "5iri"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "good",
+      "form": "kwonjigE",
+      "value": "kwonjigE"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "round",
+      "form": "karo",
+      "value": "karo"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "dry",
+      "form": "f3raf3ra",
+      "value": "f3raf3ra"
+    },
+    {
+      "language_id": "AFITTI",
+      "language": "AFITTI",
+      "branch": "Nyimang",
+      "iso": "aft",
+      "concept": "*name",
+      "form": "ordoN",
+      "value": "ordoN"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*I",
+      "form": "a",
+      "value": "a"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*I",
+      "form": "ai",
+      "value": "ai"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*you",
+      "form": "i",
+      "value": "i"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*we",
+      "form": "aNi",
+      "value": "aNi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "this",
+      "form": "no",
+      "value": "no"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "that",
+      "form": "dol",
+      "value": "dol"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "who",
+      "form": "Na",
+      "value": "Na"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "who",
+      "form": "NanE",
+      "value": "NanE"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "what",
+      "form": "ki tagi",
+      "value": "ki tagi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "not",
+      "form": "a",
+      "value": "a"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "all",
+      "form": "kwErEn",
+      "value": "kwErEn"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "all",
+      "form": "kworEn",
+      "value": "kworEn"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "many",
+      "form": "kadoN",
+      "value": "kadoN"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*one",
+      "form": "5ala",
+      "value": "5ala"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*two",
+      "form": "armba",
+      "value": "armba"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "big",
+      "form": "dia",
+      "value": "dia"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "long",
+      "form": "towuro",
+      "value": "towuro"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "small",
+      "form": "kEdiN",
+      "value": "kEdiN"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "woman",
+      "form": "kEr",
+      "value": "kEr"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "man",
+      "form": "kwai",
+      "value": "kwai"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "man",
+      "form": "kaSEl",
+      "value": "kaSEl"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*person",
+      "form": "wadaN",
+      "value": "wadaN"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*person",
+      "form": "wodaN",
+      "value": "wodaN"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*fish",
+      "form": "samag",
+      "value": "samag"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "bird",
+      "form": "wor",
+      "value": "wor"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*dog",
+      "form": "gil",
+      "value": "gil"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*louse",
+      "form": "wini",
+      "value": "wini"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*tree",
+      "form": "toma",
+      "value": "toma"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*tree",
+      "form": "tuma",
+      "value": "tuma"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "seed",
+      "form": "tuda",
+      "value": "tuda"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*leaf",
+      "form": "kwo",
+      "value": "kwo"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "root",
+      "form": "sul",
+      "value": "sul"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "bark",
+      "form": "amu",
+      "value": "amu"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*skin",
+      "form": "lum",
+      "value": "lum"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "flesh",
+      "form": "kwon",
+      "value": "kwon"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "flesh",
+      "form": "kwun",
+      "value": "kwun"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*blood",
+      "form": "wili",
+      "value": "wili"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*blood",
+      "form": "wuli",
+      "value": "wuli"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*bone",
+      "form": "ambi",
+      "value": "ambi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "grease",
+      "form": "kwol",
+      "value": "kwol"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "egg",
+      "form": "dami",
+      "value": "dami"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*horn",
+      "form": "gurSi",
+      "value": "gurSi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "tail",
+      "form": "je",
+      "value": "je"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "feather",
+      "form": "kwarSi",
+      "value": "kwarSi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "feather",
+      "form": "kworSi",
+      "value": "kworSi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "hair",
+      "form": "je",
+      "value": "je"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "head",
+      "form": "woro",
+      "value": "woro"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*ear",
+      "form": "5ogor",
+      "value": "5ogor"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*ear",
+      "form": "5owor",
+      "value": "5owor"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*eye",
+      "form": "aNE",
+      "value": "aNE"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*nose",
+      "form": "amudu",
+      "value": "amudu"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "mouth",
+      "form": "Nal",
+      "value": "Nal"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*tooth",
+      "form": "ile",
+      "value": "ile"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*tooth",
+      "form": "ele",
+      "value": "ele"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*tongue",
+      "form": "Nildi",
+      "value": "Nildi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "claw",
+      "form": "falE",
+      "value": "falE"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "foot",
+      "form": "kire",
+      "value": "kire"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*knee",
+      "form": "kwiyum",
+      "value": "kwiyum"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*knee",
+      "form": "kwuyum",
+      "value": "kwuyum"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*hand",
+      "form": "aiyi",
+      "value": "aiyi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*hand",
+      "form": "aiji",
+      "value": "aiji"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "belly",
+      "form": "bwiSi",
+      "value": "bwiSi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "belly",
+      "form": "bwuSi",
+      "value": "bwuSi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "neck",
+      "form": "taNa",
+      "value": "taNa"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "neck",
+      "form": "bEdE",
+      "value": "bEdE"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*breasts",
+      "form": "kaSi",
+      "value": "kaSi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*breasts",
+      "form": "kofurka",
+      "value": "kofurka"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "heart",
+      "form": "wilin wel",
+      "value": "wilin wel"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*liver",
+      "form": "mari5",
+      "value": "mari5"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*drink",
+      "form": "li",
+      "value": "li"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*drink",
+      "form": "twil",
+      "value": "twil"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "eat",
+      "form": "tam",
+      "value": "tam"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "eat",
+      "form": "tal",
+      "value": "tal"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "bite",
+      "form": "bwidi",
+      "value": "bwidi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*see",
+      "form": "toilE",
+      "value": "toilE"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*see",
+      "form": "tElE",
+      "value": "tElE"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*hear",
+      "form": "kin",
+      "value": "kin"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*hear",
+      "form": "kil",
+      "value": "kil"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "know",
+      "form": "mai",
+      "value": "mai"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "know",
+      "form": "tumei",
+      "value": "tumei"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "sleep",
+      "form": "finiEtuN",
+      "value": "finiEtuN"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*die",
+      "form": "lwe",
+      "value": "lwe"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*die",
+      "form": "lua",
+      "value": "lua"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "kill",
+      "form": "ni",
+      "value": "ni"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "swim",
+      "form": "sobai",
+      "value": "sobai"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "fly",
+      "form": "mwuSEg",
+      "value": "mwuSEg"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "fly",
+      "form": "tumoso",
+      "value": "tumoso"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "walk",
+      "form": "laidi",
+      "value": "laidi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "walk",
+      "form": "lado",
+      "value": "lado"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*come",
+      "form": "kwudo",
+      "value": "kwudo"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*come",
+      "form": "tor",
+      "value": "tor"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "lie",
+      "form": "finiEtuN",
+      "value": "finiEtuN"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "sit",
+      "form": "do5",
+      "value": "do5"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "stand",
+      "form": "tog",
+      "value": "tog"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "stand",
+      "form": "tig",
+      "value": "tig"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "give",
+      "form": "tEg",
+      "value": "tEg"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "give",
+      "form": "togon",
+      "value": "togon"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "say",
+      "form": "Se",
+      "value": "Se"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*sun",
+      "form": "5iNaN",
+      "value": "5iNaN"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "moon",
+      "form": "kwur",
+      "value": "kwur"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*star",
+      "form": "kworSilE",
+      "value": "kworSilE"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*water",
+      "form": "boN",
+      "value": "boN"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "rain",
+      "form": "ariNE",
+      "value": "ariNE"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*stone",
+      "form": "mindr",
+      "value": "mindr"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*stone",
+      "form": "midir",
+      "value": "midir"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "sand",
+      "form": "kwei",
+      "value": "kwei"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "sand",
+      "form": "kwegou",
+      "value": "kwegou"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "earth",
+      "form": "kEgEl",
+      "value": "kEgEl"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "cloud",
+      "form": "ariNo kwol",
+      "value": "ariNo kwol"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "smoke",
+      "form": "NESi",
+      "value": "NESi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*fire",
+      "form": "mir",
+      "value": "mir"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "ash",
+      "form": "finan",
+      "value": "finan"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "burn",
+      "form": "swi",
+      "value": "swi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*path",
+      "form": "bwir",
+      "value": "bwir"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*mountain",
+      "form": "mEdE",
+      "value": "mEdE"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "red",
+      "form": "tEgile",
+      "value": "tEgile"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "green",
+      "form": "alawai",
+      "value": "alawai"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "yellow",
+      "form": "abwESi",
+      "value": "abwESi"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "white",
+      "form": "tabar",
+      "value": "tabar"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "black",
+      "form": "tEbio",
+      "value": "tEbio"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*night",
+      "form": "twin",
+      "value": "twin"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*night",
+      "form": "lowum",
+      "value": "lowum"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "hot",
+      "form": "kabar",
+      "value": "kabar"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "cold",
+      "form": "kwESil",
+      "value": "kwESil"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "cold",
+      "form": "kwoSil",
+      "value": "kwoSil"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*full",
+      "form": "a5uai",
+      "value": "a5uai"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*new",
+      "form": "ka5Er",
+      "value": "ka5Er"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "good",
+      "form": "kEru",
+      "value": "kEru"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "round",
+      "form": "agworoN",
+      "value": "agworoN"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "dry",
+      "form": "afor",
+      "value": "afor"
+    },
+    {
+      "language_id": "AMA_AFRICA",
+      "language": "AMA_AFRICA",
+      "branch": "Nyimang",
+      "iso": "nyi",
+      "concept": "*name",
+      "form": "aNEr",
+      "value": "aNEr"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*I",
+      "form": "ama",
+      "value": "ama"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*you",
+      "form": "edi",
+      "value": "edi"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*we",
+      "form": "adi",
+      "value": "adi"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*one",
+      "form": "melug",
+      "value": "melug"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*two",
+      "form": "ulug",
+      "value": "ulug"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*dog",
+      "form": "mEl",
+      "value": "mEl"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*tree",
+      "form": "kon",
+      "value": "kon"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*leaf",
+      "form": "aware",
+      "value": "aware"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*blood",
+      "form": "igir",
+      "value": "igir"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*bone",
+      "form": "kizidi",
+      "value": "kizidi"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*horn",
+      "form": "Nisti",
+      "value": "Nisti"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*ear",
+      "form": "oNEldi",
+      "value": "oNEldi"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*eye",
+      "form": "koldi",
+      "value": "koldi"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*nose",
+      "form": "mi5",
+      "value": "mi5"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*tooth",
+      "form": "5ildi",
+      "value": "5ildi"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*tongue",
+      "form": "nati",
+      "value": "nati"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*knee",
+      "form": "kurtinur",
+      "value": "kurtinur"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*hand",
+      "form": "esigafai",
+      "value": "esigafai"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*breasts",
+      "form": "une",
+      "value": "une"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*liver",
+      "form": "fiSi",
+      "value": "fiSi"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*drink",
+      "form": "5i",
+      "value": "5i"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*sun",
+      "form": "izi",
+      "value": "izi"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*star",
+      "form": "wo5di",
+      "value": "wo5di"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*water",
+      "form": "eTi",
+      "value": "eTi"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*stone",
+      "form": "kuldi",
+      "value": "kuldi"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*fire",
+      "form": "uzug",
+      "value": "uzug"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*path",
+      "form": "tondi",
+      "value": "tondi"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*mountain",
+      "form": "kur",
+      "value": "kur"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*night",
+      "form": "nergi",
+      "value": "nergi"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*full",
+      "form": "iNin",
+      "value": "iNin"
+    },
+    {
+      "language_id": "BIRKED",
+      "language": "BIRKED",
+      "branch": "Nubian",
+      "iso": "brk",
+      "concept": "*new",
+      "form": "er",
+      "value": "er"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*I",
+      "form": "e",
+      "value": "e"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*you",
+      "form": "ai",
+      "value": "ai"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*we",
+      "form": "a",
+      "value": "a"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*one",
+      "form": "ber",
+      "value": "ber"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*two",
+      "form": "ora",
+      "value": "ora"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*tree",
+      "form": "or",
+      "value": "or"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*horn",
+      "form": "do8u",
+      "value": "do8u"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*hand",
+      "form": "oSi",
+      "value": "oSi"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*see",
+      "form": "Nel",
+      "value": "Nel"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*die",
+      "form": "ti",
+      "value": "ti"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*come",
+      "form": "ta",
+      "value": "ta"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*water",
+      "form": "o8o",
+      "value": "o8o"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*fire",
+      "form": "ika",
+      "value": "ika"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*path",
+      "form": "ob",
+      "value": "ob"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*mountain",
+      "form": "ku8u",
+      "value": "ku8u"
+    },
+    {
+      "language_id": "DAIR",
+      "language": "DAIR",
+      "branch": "Nubian",
+      "iso": "drb",
+      "concept": "*name",
+      "form": "or",
+      "value": "or"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*I",
+      "form": "e",
+      "value": "e"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*you",
+      "form": "a",
+      "value": "a"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*we",
+      "form": "i",
+      "value": "i"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*one",
+      "form": "ben",
+      "value": "ben"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*two",
+      "form": "oren",
+      "value": "oren"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*dog",
+      "form": "bol",
+      "value": "bol"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*louse",
+      "form": "itid",
+      "value": "itid"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*tree",
+      "form": "hor",
+      "value": "hor"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*leaf",
+      "form": "aidaN",
+      "value": "aidaN"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*skin",
+      "form": "dor",
+      "value": "dor"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*blood",
+      "form": "ogor",
+      "value": "ogor"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*horn",
+      "form": "doti",
+      "value": "doti"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*ear",
+      "form": "ulTe",
+      "value": "ulTe"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*eye",
+      "form": "kalti",
+      "value": "kalti"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*tooth",
+      "form": "Tili",
+      "value": "Tili"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*tongue",
+      "form": "Tale",
+      "value": "Tale"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*hand",
+      "form": "iSi",
+      "value": "iSi"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*breasts",
+      "form": "oki",
+      "value": "oki"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*liver",
+      "form": "hegin",
+      "value": "hegin"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*drink",
+      "form": "di",
+      "value": "di"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*see",
+      "form": "gel",
+      "value": "gel"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*hear",
+      "form": "ki",
+      "value": "ki"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*die",
+      "form": "tirg",
+      "value": "tirg"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*come",
+      "form": "ta",
+      "value": "ta"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*sun",
+      "form": "ed",
+      "value": "ed"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*star",
+      "form": "ornund~u",
+      "value": "ornund~u"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*stone",
+      "form": "kugor",
+      "value": "kugor"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*fire",
+      "form": "ike",
+      "value": "ike"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*path",
+      "form": "ob",
+      "value": "ob"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*mountain",
+      "form": "kulini",
+      "value": "kulini"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*night",
+      "form": "kwalol",
+      "value": "kwalol"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*full",
+      "form": "entegad",
+      "value": "entegad"
+    },
+    {
+      "language_id": "DILLING",
+      "language": "DILLING",
+      "branch": "Nubian",
+      "iso": "dil",
+      "concept": "*name",
+      "form": "or",
+      "value": "or"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*I",
+      "form": "ai",
+      "value": "ai"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*you",
+      "form": "Er",
+      "value": "Er"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*we",
+      "form": "ar",
+      "value": "ar"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "this",
+      "form": "in",
+      "value": "in"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "that",
+      "form": "man",
+      "value": "man"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "who",
+      "form": "ni",
+      "value": "ni"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "what",
+      "form": "mindE",
+      "value": "mindE"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "not",
+      "form": "munun",
+      "value": "munun"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "all",
+      "form": "malE",
+      "value": "malE"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "many",
+      "form": "degri",
+      "value": "degri"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*one",
+      "form": "wEr",
+      "value": "wEr"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*two",
+      "form": "ow",
+      "value": "ow"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "big",
+      "form": "dul",
+      "value": "dul"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "long",
+      "form": "noso",
+      "value": "noso"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "small",
+      "form": "ki5a",
+      "value": "ki5a"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "woman",
+      "form": "En",
+      "value": "En"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "man",
+      "form": "ogij",
+      "value": "ogij"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*person",
+      "form": "adEm",
+      "value": "adEm"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*fish",
+      "form": "karE",
+      "value": "karE"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "bird",
+      "form": "kawirtE",
+      "value": "kawirtE"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*dog",
+      "form": "wEl",
+      "value": "wEl"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*louse",
+      "form": "is",
+      "value": "is"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*tree",
+      "form": "gow",
+      "value": "gow"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "seed",
+      "form": "tEri",
+      "value": "tEri"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*leaf",
+      "form": "ulug",
+      "value": "ulug"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "root",
+      "form": "ursE",
+      "value": "ursE"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "bark",
+      "form": "kaC",
+      "value": "kaC"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "bark",
+      "form": "gabad",
+      "value": "gabad"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*skin",
+      "form": "agin",
+      "value": "agin"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "flesh",
+      "form": "kusu",
+      "value": "kusu"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*blood",
+      "form": "gEu",
+      "value": "gEu"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*bone",
+      "form": "kihid",
+      "value": "kihid"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "grease",
+      "form": "wadag",
+      "value": "wadag"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "egg",
+      "form": "kumbu",
+      "value": "kumbu"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*horn",
+      "form": "niS",
+      "value": "niS"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "tail",
+      "form": "Eu",
+      "value": "Eu"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "feather",
+      "form": "sibir",
+      "value": "sibir"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "hair",
+      "form": "dilt",
+      "value": "dilt"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "head",
+      "form": "ur",
+      "value": "ur"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*ear",
+      "form": "ulug",
+      "value": "ulug"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*eye",
+      "form": "mis",
+      "value": "mis"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*nose",
+      "form": "sori5",
+      "value": "sori5"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "mouth",
+      "form": "agil",
+      "value": "agil"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*tooth",
+      "form": "nEl",
+      "value": "nEl"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*tongue",
+      "form": "nEd",
+      "value": "nEd"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "claw",
+      "form": "sunt",
+      "value": "sunt"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "foot",
+      "form": "os",
+      "value": "os"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*knee",
+      "form": "kurt",
+      "value": "kurt"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*hand",
+      "form": "i",
+      "value": "i"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "belly",
+      "form": "tu",
+      "value": "tu"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "neck",
+      "form": "gumur",
+      "value": "gumur"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*breasts",
+      "form": "Ert",
+      "value": "Ert"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "heart",
+      "form": "a",
+      "value": "a"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*liver",
+      "form": "kibdad",
+      "value": "kibdad"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*drink",
+      "form": "ni",
+      "value": "ni"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "eat",
+      "form": "kal",
+      "value": "kal"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "bite",
+      "form": "aC",
+      "value": "aC"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*see",
+      "form": "nal",
+      "value": "nal"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*hear",
+      "form": "gijir",
+      "value": "gijir"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "know",
+      "form": "u5ur",
+      "value": "u5ur"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "sleep",
+      "form": "nEr",
+      "value": "nEr"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*die",
+      "form": "di",
+      "value": "di"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "kill",
+      "form": "bE",
+      "value": "bE"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "swim",
+      "form": "bow",
+      "value": "bow"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "fly",
+      "form": "fir",
+      "value": "fir"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "walk",
+      "form": "nog",
+      "value": "nog"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*come",
+      "form": "ta",
+      "value": "ta"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*come",
+      "form": "jubu",
+      "value": "jubu"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*come",
+      "form": "bida",
+      "value": "bida"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "lie",
+      "form": "turb",
+      "value": "turb"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "sit",
+      "form": "tEg",
+      "value": "tEg"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "stand",
+      "form": "tEb",
+      "value": "tEb"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "give",
+      "form": "dEn",
+      "value": "dEn"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "give",
+      "form": "tir",
+      "value": "tir"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "say",
+      "form": "E",
+      "value": "E"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "say",
+      "form": "wE",
+      "value": "wE"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "say",
+      "form": "an",
+      "value": "an"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*sun",
+      "form": "masil",
+      "value": "masil"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "moon",
+      "form": "unat",
+      "value": "unat"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*star",
+      "form": "wis",
+      "value": "wis"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*water",
+      "form": "Es",
+      "value": "Es"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "rain",
+      "form": "aru",
+      "value": "aru"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*stone",
+      "form": "kulu",
+      "value": "kulu"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "sand",
+      "form": "siu",
+      "value": "siu"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "earth",
+      "form": "gu",
+      "value": "gu"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "cloud",
+      "form": "niC",
+      "value": "niC"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "cloud",
+      "form": "sahab",
+      "value": "sahab"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "smoke",
+      "form": "tula",
+      "value": "tula"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*fire",
+      "form": "ig",
+      "value": "ig"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "ash",
+      "form": "uburt",
+      "value": "uburt"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "burn",
+      "form": "jug",
+      "value": "jug"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "burn",
+      "form": "jugur",
+      "value": "jugur"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*path",
+      "form": "darib",
+      "value": "darib"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*mountain",
+      "form": "jEbEl",
+      "value": "jEbEl"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "red",
+      "form": "gElE",
+      "value": "gElE"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "green",
+      "form": "dEsE",
+      "value": "dEsE"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "yellow",
+      "form": "gElindEl",
+      "value": "gElindEl"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "white",
+      "form": "aro",
+      "value": "aro"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "black",
+      "form": "urumE",
+      "value": "urumE"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*night",
+      "form": "ugu",
+      "value": "ugu"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "hot",
+      "form": "jugri",
+      "value": "jugri"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "cold",
+      "form": "orofEl",
+      "value": "orofEl"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*full",
+      "form": "jaNgibul",
+      "value": "jaNgibul"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*new",
+      "form": "Er",
+      "value": "Er"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "good",
+      "form": "sErE",
+      "value": "sErE"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "round",
+      "form": "giridEbul",
+      "value": "giridEbul"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "dry",
+      "form": "sowEd",
+      "value": "sowEd"
+    },
+    {
+      "language_id": "DONGOLESE_NUBIAN",
+      "language": "DONGOLESE_NUBIAN",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*name",
+      "form": "Er",
+      "value": "Er"
+    },
+    {
+      "language_id": "EL_HUGEIRAT",
+      "language": "EL_HUGEIRAT",
+      "branch": "Nubian",
+      "iso": "elh",
+      "concept": "*blood",
+      "form": "our",
+      "value": "our"
+    },
+    {
+      "language_id": "EL_HUGEIRAT",
+      "language": "EL_HUGEIRAT",
+      "branch": "Nubian",
+      "iso": "elh",
+      "concept": "*horn",
+      "form": "iyiNa",
+      "value": "iyiNa"
+    },
+    {
+      "language_id": "EL_HUGEIRAT",
+      "language": "EL_HUGEIRAT",
+      "branch": "Nubian",
+      "iso": "elh",
+      "concept": "*tongue",
+      "form": "doldu",
+      "value": "doldu"
+    },
+    {
+      "language_id": "EL_HUGEIRAT",
+      "language": "EL_HUGEIRAT",
+      "branch": "Nubian",
+      "iso": "elh",
+      "concept": "*breasts",
+      "form": "ulda",
+      "value": "ulda"
+    },
+    {
+      "language_id": "EL_HUGEIRAT",
+      "language": "EL_HUGEIRAT",
+      "branch": "Nubian",
+      "iso": "elh",
+      "concept": "*sun",
+      "form": "iNaldu",
+      "value": "iNaldu"
+    },
+    {
+      "language_id": "EL_HUGEIRAT",
+      "language": "EL_HUGEIRAT",
+      "branch": "Nubian",
+      "iso": "elh",
+      "concept": "*water",
+      "form": "oti",
+      "value": "oti"
+    },
+    {
+      "language_id": "EL_HUGEIRAT",
+      "language": "EL_HUGEIRAT",
+      "branch": "Nubian",
+      "iso": "elh",
+      "concept": "*water",
+      "form": "uti",
+      "value": "uti"
+    },
+    {
+      "language_id": "EL_HUGEIRAT",
+      "language": "EL_HUGEIRAT",
+      "branch": "Nubian",
+      "iso": "elh",
+      "concept": "*fire",
+      "form": "iku",
+      "value": "iku"
+    },
+    {
+      "language_id": "EL_HUGEIRAT",
+      "language": "EL_HUGEIRAT",
+      "branch": "Nubian",
+      "iso": "elh",
+      "concept": "*fire",
+      "form": "iki",
+      "value": "iki"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*one",
+      "form": "bEro",
+      "value": "bEro"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*two",
+      "form": "oro",
+      "value": "oro"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*dog",
+      "form": "bol",
+      "value": "bol"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*blood",
+      "form": "og3r",
+      "value": "og3r"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*bone",
+      "form": "kwedE",
+      "value": "kwedE"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*ear",
+      "form": "w3lTe",
+      "value": "w3lTe"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*eye",
+      "form": "kaldo",
+      "value": "kaldo"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*nose",
+      "form": "ijiN",
+      "value": "ijiN"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*tooth",
+      "form": "Tildu",
+      "value": "Tildu"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*tongue",
+      "form": "Taldo",
+      "value": "Taldo"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*breasts",
+      "form": "oko",
+      "value": "oko"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*drink",
+      "form": "di",
+      "value": "di"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*see",
+      "form": "Neli",
+      "value": "Neli"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*come",
+      "form": "tiri",
+      "value": "tiri"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*sun",
+      "form": "eTu",
+      "value": "eTu"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*star",
+      "form": "wonontu",
+      "value": "wonontu"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*water",
+      "form": "oto",
+      "value": "oto"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*stone",
+      "form": "kakar",
+      "value": "kakar"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*fire",
+      "form": "ike",
+      "value": "ike"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*path",
+      "form": "op",
+      "value": "op"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*mountain",
+      "form": "kuldu",
+      "value": "kuldu"
+    },
+    {
+      "language_id": "KADARU",
+      "language": "KADARU",
+      "branch": "Nubian",
+      "iso": "kdu",
+      "concept": "*night",
+      "form": "kwalEl",
+      "value": "kwalEl"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*I",
+      "form": "iya",
+      "value": "iya"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*you",
+      "form": "ya",
+      "value": "ya"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*we",
+      "form": "a",
+      "value": "a"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*one",
+      "form": "biE7",
+      "value": "biE7"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*two",
+      "form": "are",
+      "value": "are"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*person",
+      "form": "kwote",
+      "value": "kwote"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*fish",
+      "form": "fute",
+      "value": "fute"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*dog",
+      "form": "bol",
+      "value": "bol"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*louse",
+      "form": "ite",
+      "value": "ite"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*tree",
+      "form": "kutE7",
+      "value": "kutE7"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*leaf",
+      "form": "al",
+      "value": "al"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*skin",
+      "form": "do",
+      "value": "do"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*blood",
+      "form": "ugo",
+      "value": "ugo"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*bone",
+      "form": "kwiEd3",
+      "value": "kwiEd3"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*horn",
+      "form": "nutu",
+      "value": "nutu"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*ear",
+      "form": "uSi",
+      "value": "uSi"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*eye",
+      "form": "kate",
+      "value": "kate"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*nose",
+      "form": "i5e",
+      "value": "i5e"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*tooth",
+      "form": "Tile",
+      "value": "Tile"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*tongue",
+      "form": "TarE",
+      "value": "TarE"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*knee",
+      "form": "kute",
+      "value": "kute"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*hand",
+      "form": "oSe",
+      "value": "oSe"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*breasts",
+      "form": "urde",
+      "value": "urde"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*liver",
+      "form": "Sigidy~E",
+      "value": "Sigidy~E"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*drink",
+      "form": "di",
+      "value": "di"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*see",
+      "form": "gil",
+      "value": "gil"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*hear",
+      "form": "kier",
+      "value": "kier"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*die",
+      "form": "timinTa",
+      "value": "timinTa"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*come",
+      "form": "tamTa",
+      "value": "tamTa"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*sun",
+      "form": "iT",
+      "value": "iT"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*star",
+      "form": "ond3",
+      "value": "ond3"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*water",
+      "form": "oto",
+      "value": "oto"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*stone",
+      "form": "kokonde",
+      "value": "kokonde"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*fire",
+      "form": "uko",
+      "value": "uko"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*path",
+      "form": "kok",
+      "value": "kok"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*mountain",
+      "form": "kuru",
+      "value": "kuru"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*night",
+      "form": "kwalno",
+      "value": "kwalno"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*full",
+      "form": "mandE7",
+      "value": "mandE7"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*new",
+      "form": "e7",
+      "value": "e7"
+    },
+    {
+      "language_id": "KARKO",
+      "language": "KARKO",
+      "branch": "Nubian",
+      "iso": "kko",
+      "concept": "*name",
+      "form": "akwo",
+      "value": "akwo"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*one",
+      "form": "wer",
+      "value": "wer"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*two",
+      "form": "owi",
+      "value": "owi"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*dog",
+      "form": "wEl",
+      "value": "wEl"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*blood",
+      "form": "geu",
+      "value": "geu"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*bone",
+      "form": "kid",
+      "value": "kid"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*ear",
+      "form": "ulug",
+      "value": "ulug"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*eye",
+      "form": "misi",
+      "value": "misi"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*nose",
+      "form": "sori5",
+      "value": "sori5"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*tooth",
+      "form": "nel",
+      "value": "nel"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*tongue",
+      "form": "ned",
+      "value": "ned"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*breasts",
+      "form": "og",
+      "value": "og"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*drink",
+      "form": "ni",
+      "value": "ni"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*see",
+      "form": "nal",
+      "value": "nal"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*come",
+      "form": "to",
+      "value": "to"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*sun",
+      "form": "masil",
+      "value": "masil"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*star",
+      "form": "wiNi",
+      "value": "wiNi"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*water",
+      "form": "esi",
+      "value": "esi"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*stone",
+      "form": "kulu",
+      "value": "kulu"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*fire",
+      "form": "ig",
+      "value": "ig"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*path",
+      "form": "gir",
+      "value": "gir"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*mountain",
+      "form": "gurna",
+      "value": "gurna"
+    },
+    {
+      "language_id": "KENZI",
+      "language": "KENZI",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*night",
+      "form": "ugu",
+      "value": "ugu"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*I",
+      "form": "ay",
+      "value": "ay"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*you",
+      "form": "er",
+      "value": "er"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*we",
+      "form": "argu",
+      "value": "argu"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*one",
+      "form": "wer",
+      "value": "wer"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*two",
+      "form": "owi",
+      "value": "owi"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*person",
+      "form": "id",
+      "value": "id"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*fish",
+      "form": "kare",
+      "value": "kare"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*dog",
+      "form": "wel",
+      "value": "wel"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*louse",
+      "form": "isi",
+      "value": "isi"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*tree",
+      "form": "itil",
+      "value": "itil"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*blood",
+      "form": "gew",
+      "value": "gew"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*bone",
+      "form": "kid",
+      "value": "kid"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*ear",
+      "form": "ulug",
+      "value": "ulug"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*eye",
+      "form": "misi",
+      "value": "misi"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*nose",
+      "form": "sorin",
+      "value": "sorin"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*tongue",
+      "form": "ned",
+      "value": "ned"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*knee",
+      "form": "kurti",
+      "value": "kurti"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*hand",
+      "form": "i",
+      "value": "i"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*breasts",
+      "form": "erti",
+      "value": "erti"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*drink",
+      "form": "ni",
+      "value": "ni"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*see",
+      "form": "nal",
+      "value": "nal"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*hear",
+      "form": "giTir",
+      "value": "giTir"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*die",
+      "form": "di",
+      "value": "di"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*come",
+      "form": "ta",
+      "value": "ta"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*sun",
+      "form": "masil",
+      "value": "masil"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*star",
+      "form": "wisi",
+      "value": "wisi"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*water",
+      "form": "esi",
+      "value": "esi"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*stone",
+      "form": "kulu",
+      "value": "kulu"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*fire",
+      "form": "ig",
+      "value": "ig"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*path",
+      "form": "git",
+      "value": "git"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*mountain",
+      "form": "metar",
+      "value": "metar"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*night",
+      "form": "ugu",
+      "value": "ugu"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*full",
+      "form": "ber",
+      "value": "ber"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*new",
+      "form": "er",
+      "value": "er"
+    },
+    {
+      "language_id": "KUNUZ_NUBIAN",
+      "language": "KUNUZ_NUBIAN",
+      "branch": "Nubian",
+      "iso": "xnz",
+      "concept": "*name",
+      "form": "eri",
+      "value": "eri"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*I",
+      "form": "3i",
+      "value": "3i"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*you",
+      "form": "uNu",
+      "value": "uNu"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*we",
+      "form": "aNa",
+      "value": "aNa"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*one",
+      "form": "parTi",
+      "value": "parTi"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*two",
+      "form": "3ddi",
+      "value": "3ddi"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*person",
+      "form": "ir",
+      "value": "ir"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*dog",
+      "form": "p3l",
+      "value": "p3l"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*louse",
+      "form": "idi",
+      "value": "idi"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*tree",
+      "form": "kar",
+      "value": "kar"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*leaf",
+      "form": "pididi",
+      "value": "pididi"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*skin",
+      "form": "adaNi",
+      "value": "adaNi"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*blood",
+      "form": "3gg3r",
+      "value": "3gg3r"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*bone",
+      "form": "3di",
+      "value": "3di"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*horn",
+      "form": "k3Ti",
+      "value": "k3Ti"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*ear",
+      "form": "ulgi",
+      "value": "ulgi"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*eye",
+      "form": "pidi",
+      "value": "pidi"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*nose",
+      "form": "eseNi",
+      "value": "eseNi"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*tooth",
+      "form": "k3ddi",
+      "value": "k3ddi"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*tongue",
+      "form": "kadaNi",
+      "value": "kadaNi"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*knee",
+      "form": "urud",
+      "value": "urud"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*hand",
+      "form": "3ssi",
+      "value": "3ssi"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*breasts",
+      "form": "arti",
+      "value": "arti"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*liver",
+      "form": "temmeji",
+      "value": "temmeji"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*drink",
+      "form": "ti",
+      "value": "ti"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*see",
+      "form": "kodna",
+      "value": "kodna"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*hear",
+      "form": "3NN3",
+      "value": "3NN3"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*die",
+      "form": "tit",
+      "value": "tit"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*come",
+      "form": "i",
+      "value": "i"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*sun",
+      "form": "passar",
+      "value": "passar"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*star",
+      "form": "oNedi",
+      "value": "oNedi"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*water",
+      "form": "3Ti",
+      "value": "3Ti"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*stone",
+      "form": "ulli",
+      "value": "ulli"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*fire",
+      "form": "ussi",
+      "value": "ussi"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*path",
+      "form": "ta",
+      "value": "ta"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*mountain",
+      "form": "or",
+      "value": "or"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*night",
+      "form": "ot",
+      "value": "ot"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*full",
+      "form": "katare",
+      "value": "katare"
+    },
+    {
+      "language_id": "MEIDOB_NUBIAN",
+      "language": "MEIDOB_NUBIAN",
+      "branch": "Nubian",
+      "iso": "mei",
+      "concept": "*name",
+      "form": "3ri",
+      "value": "3ri"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*I",
+      "form": "ag",
+      "value": "ag"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*you",
+      "form": "iNa",
+      "value": "iNa"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*we",
+      "form": "aga",
+      "value": "aga"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "this",
+      "form": "yi",
+      "value": "yi"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "that",
+      "form": "te",
+      "value": "te"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "who",
+      "form": "nanan",
+      "value": "nanan"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "what",
+      "form": "ndanan",
+      "value": "ndanan"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "not",
+      "form": "ka",
+      "value": "ka"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "not",
+      "form": "ma",
+      "value": "ma"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "all",
+      "form": "gEdid",
+      "value": "gEdid"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "many",
+      "form": "musak",
+      "value": "musak"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*one",
+      "form": "doku",
+      "value": "doku"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*two",
+      "form": "Eriga",
+      "value": "Eriga"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "big",
+      "form": "dub",
+      "value": "dub"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "long",
+      "form": "Nir",
+      "value": "Nir"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "small",
+      "form": "Sin",
+      "value": "Sin"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "woman",
+      "form": "anEn",
+      "value": "anEn"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "man",
+      "form": "ku",
+      "value": "ku"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*person",
+      "form": "ku",
+      "value": "ku"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*fish",
+      "form": "asa",
+      "value": "asa"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "bird",
+      "form": "kErba",
+      "value": "kErba"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*dog",
+      "form": "wEs",
+      "value": "wEs"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*louse",
+      "form": "Siti",
+      "value": "Siti"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*tree",
+      "form": "kEl",
+      "value": "kEl"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "seed",
+      "form": "terab",
+      "value": "terab"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*leaf",
+      "form": "tifini",
+      "value": "tifini"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "root",
+      "form": "tErba",
+      "value": "tErba"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "bark",
+      "form": "kErEf",
+      "value": "kErEf"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*skin",
+      "form": "hadi",
+      "value": "hadi"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "flesh",
+      "form": "noti",
+      "value": "noti"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*blood",
+      "form": "kito",
+      "value": "kito"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*bone",
+      "form": "kEti",
+      "value": "kEti"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*bone",
+      "form": "kEtin",
+      "value": "kEtin"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "grease",
+      "form": "kasa",
+      "value": "kasa"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "egg",
+      "form": "wari",
+      "value": "wari"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*horn",
+      "form": "keli",
+      "value": "keli"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "tail",
+      "form": "tawa",
+      "value": "tawa"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "feather",
+      "form": "sEbi",
+      "value": "sEbi"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "hair",
+      "form": "sEbi",
+      "value": "sEbi"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "head",
+      "form": "kEla",
+      "value": "kEla"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*ear",
+      "form": "tus",
+      "value": "tus"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*eye",
+      "form": "no",
+      "value": "no"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*nose",
+      "form": "dEmo",
+      "value": "dEmo"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "mouth",
+      "form": "awlo",
+      "value": "awlo"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*tooth",
+      "form": "nihi",
+      "value": "nihi"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*tongue",
+      "form": "hage",
+      "value": "hage"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "claw",
+      "form": "Sokna",
+      "value": "Sokna"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "foot",
+      "form": "Sokna",
+      "value": "Sokna"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*knee",
+      "form": "gumbe",
+      "value": "gumbe"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*hand",
+      "form": "at",
+      "value": "at"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "belly",
+      "form": "tawa",
+      "value": "tawa"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "neck",
+      "form": "habe",
+      "value": "habe"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*breasts",
+      "form": "kina",
+      "value": "kina"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "heart",
+      "form": "Esma",
+      "value": "Esma"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*liver",
+      "form": "tile",
+      "value": "tile"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*drink",
+      "form": "li",
+      "value": "li"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "eat",
+      "form": "kElo",
+      "value": "kElo"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "bite",
+      "form": "dEs",
+      "value": "dEs"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*see",
+      "form": "lE",
+      "value": "lE"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*hear",
+      "form": "EsElo",
+      "value": "EsElo"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "know",
+      "form": "3say",
+      "value": "3say"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "sleep",
+      "form": "notEy",
+      "value": "notEy"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*die",
+      "form": "di",
+      "value": "di"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "kill",
+      "form": "si",
+      "value": "si"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "swim",
+      "form": "buNE",
+      "value": "buNE"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "walk",
+      "form": "garuhn",
+      "value": "garuhn"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*come",
+      "form": "wo",
+      "value": "wo"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "lie",
+      "form": "t3p",
+      "value": "t3p"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "sit",
+      "form": "ta",
+      "value": "ta"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "stand",
+      "form": "doley",
+      "value": "doley"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "give",
+      "form": "ni",
+      "value": "ni"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "say",
+      "form": "walay",
+      "value": "walay"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*sun",
+      "form": "kos",
+      "value": "kos"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "moon",
+      "form": "feta",
+      "value": "feta"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*star",
+      "form": "wini",
+      "value": "wini"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*water",
+      "form": "mb~a",
+      "value": "mb~a"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "rain",
+      "form": "hala",
+      "value": "hala"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*stone",
+      "form": "tana",
+      "value": "tana"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "sand",
+      "form": "sase",
+      "value": "sase"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "earth",
+      "form": "log",
+      "value": "log"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "cloud",
+      "form": "jim",
+      "value": "jim"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "smoke",
+      "form": "asuro",
+      "value": "asuro"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*fire",
+      "form": "Sita",
+      "value": "Sita"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "ash",
+      "form": "hibid",
+      "value": "hibid"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "burn",
+      "form": "kElay",
+      "value": "kElay"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*path",
+      "form": "kita",
+      "value": "kita"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*mountain",
+      "form": "kofa",
+      "value": "kofa"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "red",
+      "form": "Sol",
+      "value": "Sol"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "green",
+      "form": "CilmaN",
+      "value": "CilmaN"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "yellow",
+      "form": "kurkum",
+      "value": "kurkum"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "white",
+      "form": "ErEn",
+      "value": "ErEn"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "black",
+      "form": "sur",
+      "value": "sur"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*night",
+      "form": "kiS3ne",
+      "value": "kiS3ne"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*night",
+      "form": "kiS7~ne",
+      "value": "kiS7~ne"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "hot",
+      "form": "dawu",
+      "value": "dawu"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "cold",
+      "form": "kEli",
+      "value": "kEli"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*full",
+      "form": "ebeSi",
+      "value": "ebeSi"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*new",
+      "form": "wEr",
+      "value": "wEr"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "good",
+      "form": "hagi",
+      "value": "hagi"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "round",
+      "form": "hue",
+      "value": "hue"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "dry",
+      "form": "dise",
+      "value": "dise"
+    },
+    {
+      "language_id": "NARA",
+      "language": "NARA",
+      "branch": "Nara",
+      "iso": "nrb",
+      "concept": "*name",
+      "form": "ada",
+      "value": "ada"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*I",
+      "form": "ay",
+      "value": "ay"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*you",
+      "form": "ir",
+      "value": "ir"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*we",
+      "form": "u",
+      "value": "u"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*one",
+      "form": "we",
+      "value": "we"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*two",
+      "form": "uwo",
+      "value": "uwo"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*person",
+      "form": "adem",
+      "value": "adem"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*fish",
+      "form": "agisi",
+      "value": "agisi"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*fish",
+      "form": "angisi",
+      "value": "angisi"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*dog",
+      "form": "mug",
+      "value": "mug"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*skin",
+      "form": "nawa",
+      "value": "nawa"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*blood",
+      "form": "dis",
+      "value": "dis"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*bone",
+      "form": "gisir",
+      "value": "gisir"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*horn",
+      "form": "niSi",
+      "value": "niSi"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*ear",
+      "form": "uki",
+      "value": "uki"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*eye",
+      "form": "ma5",
+      "value": "ma5"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*nose",
+      "form": "soriN",
+      "value": "soriN"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*tooth",
+      "form": "nid",
+      "value": "nid"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*tongue",
+      "form": "nar",
+      "value": "nar"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*knee",
+      "form": "kurti",
+      "value": "kurti"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*knee",
+      "form": "oyunkurti",
+      "value": "oyunkurti"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*hand",
+      "form": "edi",
+      "value": "edi"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*breasts",
+      "form": "dugusi",
+      "value": "dugusi"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*see",
+      "form": "nel",
+      "value": "nel"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*hear",
+      "form": "uker",
+      "value": "uker"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*die",
+      "form": "dil",
+      "value": "dil"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*come",
+      "form": "kil",
+      "value": "kil"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*sun",
+      "form": "maSa",
+      "value": "maSa"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*star",
+      "form": "wi5i",
+      "value": "wi5i"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*water",
+      "form": "aman",
+      "value": "aman"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*stone",
+      "form": "kid",
+      "value": "kid"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*fire",
+      "form": "ig",
+      "value": "ig"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*mountain",
+      "form": "mule",
+      "value": "mule"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*night",
+      "form": "awa",
+      "value": "awa"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*new",
+      "form": "miri",
+      "value": "miri"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*name",
+      "form": "esm",
+      "value": "esm"
+    },
+    {
+      "language_id": "NOBIIN",
+      "language": "NOBIIN",
+      "branch": "Nubian",
+      "iso": "fia",
+      "concept": "*name",
+      "form": "esim",
+      "value": "esim"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*I",
+      "form": "ai",
+      "value": "ai"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*you",
+      "form": "Er",
+      "value": "Er"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*we",
+      "form": "ar",
+      "value": "ar"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*one",
+      "form": "wEr",
+      "value": "wEr"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*two",
+      "form": "o*w",
+      "value": "o*w"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*two",
+      "form": "o*wi",
+      "value": "o*wi"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*person",
+      "form": "adEm",
+      "value": "adEm"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*fish",
+      "form": "karE",
+      "value": "karE"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*dog",
+      "form": "wEl",
+      "value": "wEl"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*louse",
+      "form": "is",
+      "value": "is"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*tree",
+      "form": "Sitar",
+      "value": "Sitar"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*leaf",
+      "form": "ulug",
+      "value": "ulug"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*skin",
+      "form": "ajin",
+      "value": "ajin"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*blood",
+      "form": "gE*u",
+      "value": "gE*u"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*bone",
+      "form": "kit",
+      "value": "kit"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*horn",
+      "form": "niS",
+      "value": "niS"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*ear",
+      "form": "uluk",
+      "value": "uluk"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*eye",
+      "form": "miS",
+      "value": "miS"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*nose",
+      "form": "sorin",
+      "value": "sorin"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*tooth",
+      "form": "nEl",
+      "value": "nEl"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*tongue",
+      "form": "nEt",
+      "value": "nEt"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*knee",
+      "form": "kurt",
+      "value": "kurt"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*hand",
+      "form": "i",
+      "value": "i"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*breasts",
+      "form": "Ert",
+      "value": "Ert"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*liver",
+      "form": "kibdad",
+      "value": "kibdad"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*drink",
+      "form": "ni",
+      "value": "ni"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*see",
+      "form": "nal",
+      "value": "nal"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*hear",
+      "form": "gijir",
+      "value": "gijir"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*die",
+      "form": "di",
+      "value": "di"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*come",
+      "form": "ta",
+      "value": "ta"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*sun",
+      "form": "mas3l",
+      "value": "mas3l"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*star",
+      "form": "wis",
+      "value": "wis"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*water",
+      "form": "Es",
+      "value": "Es"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*stone",
+      "form": "kulu",
+      "value": "kulu"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*fire",
+      "form": "ig",
+      "value": "ig"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*path",
+      "form": "sikE",
+      "value": "sikE"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*mountain",
+      "form": "jEbEl",
+      "value": "jEbEl"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*night",
+      "form": "ugu",
+      "value": "ugu"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*new",
+      "form": "Er",
+      "value": "Er"
+    },
+    {
+      "language_id": "NUBIAN_OF_DONGOLA",
+      "language": "NUBIAN_OF_DONGOLA",
+      "branch": "Nubian",
+      "iso": "dgl",
+      "concept": "*name",
+      "form": "Er",
+      "value": "Er"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*I",
+      "form": "ai",
+      "value": "ai"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*you",
+      "form": "eir",
+      "value": "eir"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*you",
+      "form": "id",
+      "value": "id"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*we",
+      "form": "er",
+      "value": "er"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*we",
+      "form": "u",
+      "value": "u"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*one",
+      "form": "uer",
+      "value": "uer"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*one",
+      "form": "uel",
+      "value": "uel"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*one",
+      "form": "wel",
+      "value": "wel"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*two",
+      "form": "uo",
+      "value": "uo"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*two",
+      "form": "uu",
+      "value": "uu"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*two",
+      "form": "uwo",
+      "value": "uwo"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*person",
+      "form": "it",
+      "value": "it"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*fish",
+      "form": "uato",
+      "value": "uato"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*dog",
+      "form": "mug",
+      "value": "mug"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*tree",
+      "form": "koir",
+      "value": "koir"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*leaf",
+      "form": "ulg",
+      "value": "ulg"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*leaf",
+      "form": "ulug",
+      "value": "ulug"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*blood",
+      "form": "dis",
+      "value": "dis"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*bone",
+      "form": "gisri",
+      "value": "gisri"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*bone",
+      "form": "Nisri",
+      "value": "Nisri"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*bone",
+      "form": "kier",
+      "value": "kier"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*ear",
+      "form": "ulg",
+      "value": "ulg"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*ear",
+      "form": "ulug",
+      "value": "ulug"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*eye",
+      "form": "man",
+      "value": "man"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*eye",
+      "form": "maf",
+      "value": "maf"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*tongue",
+      "form": "tame",
+      "value": "tame"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*hand",
+      "form": "i",
+      "value": "i"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*breasts",
+      "form": "og",
+      "value": "og"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*drink",
+      "form": "sirip",
+      "value": "sirip"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*see",
+      "form": "Nal",
+      "value": "Nal"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*see",
+      "form": "Nil",
+      "value": "Nil"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*hear",
+      "form": "ulg",
+      "value": "ulg"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*die",
+      "form": "di",
+      "value": "di"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*come",
+      "form": "tar",
+      "value": "tar"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*come",
+      "form": "kir",
+      "value": "kir"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*come",
+      "form": "do",
+      "value": "do"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*come",
+      "form": "bor",
+      "value": "bor"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*sun",
+      "form": "maSal",
+      "value": "maSal"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*star",
+      "form": "uifj",
+      "value": "uifj"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*water",
+      "form": "esi",
+      "value": "esi"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*water",
+      "form": "asi aman",
+      "value": "asi aman"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*water",
+      "form": "etu",
+      "value": "etu"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*fire",
+      "form": "ig",
+      "value": "ig"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*path",
+      "form": "gir",
+      "value": "gir"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*path",
+      "form": "ket",
+      "value": "ket"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*mountain",
+      "form": "kul",
+      "value": "kul"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*mountain",
+      "form": "uer",
+      "value": "uer"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*night",
+      "form": "oar",
+      "value": "oar"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*night",
+      "form": "oade",
+      "value": "oade"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*full",
+      "form": "med",
+      "value": "med"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*new",
+      "form": "mir",
+      "value": "mir"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*new",
+      "form": "miri",
+      "value": "miri"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*new",
+      "form": "eru",
+      "value": "eru"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*name",
+      "form": "taNis",
+      "value": "taNis"
+    },
+    {
+      "language_id": "OLD_NUBIAN",
+      "language": "OLD_NUBIAN",
+      "branch": "Nubian",
+      "iso": "onw",
+      "concept": "*name",
+      "form": "tans",
+      "value": "tans"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*I",
+      "form": "jE",
+      "value": "jE"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*you",
+      "form": "aj",
+      "value": "aj"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*we",
+      "form": "aj",
+      "value": "aj"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*one",
+      "form": "bEr",
+      "value": "bEr"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*two",
+      "form": "ora",
+      "value": "ora"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*person",
+      "form": "id",
+      "value": "id"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*fish",
+      "form": "korul",
+      "value": "korul"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*dog",
+      "form": "bol",
+      "value": "bol"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*louse",
+      "form": "itu",
+      "value": "itu"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*tree",
+      "form": "or",
+      "value": "or"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*leaf",
+      "form": "aru",
+      "value": "aru"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*skin",
+      "form": "dor",
+      "value": "dor"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*blood",
+      "form": "ur",
+      "value": "ur"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*bone",
+      "form": "kuEd",
+      "value": "kuEd"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*horn",
+      "form": "dotu",
+      "value": "dotu"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*ear",
+      "form": "ulCe",
+      "value": "ulCe"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*eye",
+      "form": "kaltu",
+      "value": "kaltu"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*nose",
+      "form": "i5uN",
+      "value": "i5uN"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*tooth",
+      "form": "jidu",
+      "value": "jidu"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*tongue",
+      "form": "jadu",
+      "value": "jadu"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*knee",
+      "form": "kutu",
+      "value": "kutu"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*hand",
+      "form": "oSi",
+      "value": "oSi"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*breasts",
+      "form": "odu",
+      "value": "odu"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*liver",
+      "form": "igij",
+      "value": "igij"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*drink",
+      "form": "die",
+      "value": "die"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*see",
+      "form": "NEli",
+      "value": "NEli"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*hear",
+      "form": "kije",
+      "value": "kije"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*die",
+      "form": "tial",
+      "value": "tial"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*come",
+      "form": "tajE",
+      "value": "tajE"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*sun",
+      "form": "iNNaLtu",
+      "value": "iNNaLtu"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*star",
+      "form": "unu",
+      "value": "unu"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*water",
+      "form": "oti",
+      "value": "oti"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*stone",
+      "form": "kwakar",
+      "value": "kwakar"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*fire",
+      "form": "ika",
+      "value": "ika"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*path",
+      "form": "or",
+      "value": "or"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*mountain",
+      "form": "kudu",
+      "value": "kudu"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*night",
+      "form": "kwalil",
+      "value": "kwalil"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*full",
+      "form": "i5at",
+      "value": "i5at"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*new",
+      "form": "Er",
+      "value": "Er"
+    },
+    {
+      "language_id": "UNCUNWEE",
+      "language": "UNCUNWEE",
+      "branch": "Nubian",
+      "iso": "ghl",
+      "concept": "*name",
+      "form": "or",
+      "value": "or"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*I",
+      "form": "i",
+      "value": "i"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*you",
+      "form": "a",
+      "value": "a"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*we",
+      "form": "o7",
+      "value": "o7"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*one",
+      "form": "berara",
+      "value": "berara"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*two",
+      "form": "ere",
+      "value": "ere"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*fish",
+      "form": "kol",
+      "value": "kol"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*dog",
+      "form": "bol",
+      "value": "bol"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*louse",
+      "form": "itetu",
+      "value": "itetu"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*tree",
+      "form": "for",
+      "value": "for"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*leaf",
+      "form": "fornaido",
+      "value": "fornaido"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*skin",
+      "form": "dor",
+      "value": "dor"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*blood",
+      "form": "or",
+      "value": "or"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*bone",
+      "form": "kwitu",
+      "value": "kwitu"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*horn",
+      "form": "dutu",
+      "value": "dutu"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*ear",
+      "form": "ulgu",
+      "value": "ulgu"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*eye",
+      "form": "katal",
+      "value": "katal"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*nose",
+      "form": "i5uNo",
+      "value": "i5uNo"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*tooth",
+      "form": "Tili",
+      "value": "Tili"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*tongue",
+      "form": "dor",
+      "value": "dor"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*knee",
+      "form": "kutu",
+      "value": "kutu"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*hand",
+      "form": "iSi",
+      "value": "iSi"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*breasts",
+      "form": "uldu",
+      "value": "uldu"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*liver",
+      "form": "fia7",
+      "value": "fia7"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*drink",
+      "form": "di",
+      "value": "di"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*see",
+      "form": "gili",
+      "value": "gili"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*hear",
+      "form": "keri",
+      "value": "keri"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*die",
+      "form": "ti5ua",
+      "value": "ti5ua"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*come",
+      "form": "teri",
+      "value": "teri"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*sun",
+      "form": "io",
+      "value": "io"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*star",
+      "form": "onda",
+      "value": "onda"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*water",
+      "form": "iti",
+      "value": "iti"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*stone",
+      "form": "kogondu",
+      "value": "kogondu"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*fire",
+      "form": "ugu",
+      "value": "ugu"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*path",
+      "form": "ongol",
+      "value": "ongol"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*mountain",
+      "form": "kuldu",
+      "value": "kuldu"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*night",
+      "form": "kwal",
+      "value": "kwal"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*new",
+      "form": "ir",
+      "value": "ir"
+    },
+    {
+      "language_id": "WALI_SUDAN",
+      "language": "WALI_SUDAN",
+      "branch": "Nubian",
+      "iso": "wll",
+      "concept": "*name",
+      "form": "ir",
+      "value": "ir"
+    }
+  ]
+}

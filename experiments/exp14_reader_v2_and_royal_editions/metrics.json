@@ -1,0 +1,79 @@
+{
+  "experiment": "exp14_reader_v2_and_royal_editions",
+  "split_wide_strict_blind_v2": {
+    "explore_train": {
+      "n_non_lacuna_tokens": 3974,
+      "tier_fractions_non_lacuna": {
+        "Tier A": 0.4774,
+        "Tier B": 0.0,
+        "Tier C": 0.3495,
+        "Tier D": 0.1731
+      },
+      "tier_counts": {
+        "Tier C": 1389,
+        "Tier D": 935,
+        "Tier A": 1897
+      }
+    },
+    "blind_test_funerary": {
+      "n_non_lacuna_tokens": 1323,
+      "tier_fractions_non_lacuna": {
+        "Tier A": 0.4497,
+        "Tier B": 0.0,
+        "Tier C": 0.3258,
+        "Tier D": 0.2245
+      },
+      "tier_counts": {
+        "Tier D": 477,
+        "Tier C": 431,
+        "Tier A": 595
+      }
+    },
+    "blind_test_royal": {
+      "n_non_lacuna_tokens": 1771,
+      "tier_fractions_non_lacuna": {
+        "Tier A": 0.3659,
+        "Tier B": 0.0,
+        "Tier C": 0.3269,
+        "Tier D": 0.3072
+      },
+      "tier_counts": {
+        "Tier A": 648,
+        "Tier C": 579,
+        "Tier D": 637
+      }
+    }
+  },
+  "royal_stelae_strict_blind_v2": {
+    "REM 1003": {
+      "n_non_lacuna_tokens": 340,
+      "strict_blind_tier_fractions": {
+        "Tier A": 0.4206,
+        "Tier B": 0.0,
+        "Tier C": 0.3765,
+        "Tier D": 0.2029
+      },
+      "parsed_or_confirmed_share": 0.7971
+    },
+    "REM 1044": {
+      "n_non_lacuna_tokens": 722,
+      "strict_blind_tier_fractions": {
+        "Tier A": 0.3947,
+        "Tier B": 0.0,
+        "Tier C": 0.2493,
+        "Tier D": 0.356
+      },
+      "parsed_or_confirmed_share": 0.644
+    },
+    "REM 0094": {
+      "n_non_lacuna_tokens": 226,
+      "strict_blind_tier_fractions": {
+        "Tier A": 0.2478,
+        "Tier B": 0.0,
+        "Tier C": 0.4248,
+        "Tier D": 0.3274
+      },
+      "parsed_or_confirmed_share": 0.6726
+    }
+  }
+}

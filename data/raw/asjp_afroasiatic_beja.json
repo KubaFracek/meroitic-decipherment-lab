@@ -1,0 +1,8577 @@
+{
+  "source": "lexibank/asjp (CC BY 4.0)",
+  "languages": {
+    "AFAR": {
+      "name": "AFAR",
+      "family": "Afro-Asiatic",
+      "iso": "aar"
+    },
+    "AFAR_2": {
+      "name": "AFAR_2",
+      "family": "Afro-Asiatic",
+      "iso": "aar"
+    },
+    "AFAR_3": {
+      "name": "AFAR_3",
+      "family": "Afro-Asiatic",
+      "iso": "aar"
+    },
+    "BEDJA_BEDAWI": {
+      "name": "BEDJA_BEDAWI",
+      "family": "Afro-Asiatic",
+      "iso": "bej"
+    },
+    "BEJA": {
+      "name": "BEJA",
+      "family": "Afro-Asiatic",
+      "iso": "bej"
+    },
+    "BEJA_2": {
+      "name": "BEJA_2",
+      "family": "Afro-Asiatic",
+      "iso": "bej"
+    },
+    "BILIN": {
+      "name": "BILIN",
+      "family": "Afro-Asiatic",
+      "iso": "byn"
+    },
+    "BILIN_2": {
+      "name": "BILIN_2",
+      "family": "Afro-Asiatic",
+      "iso": "byn"
+    },
+    "COPTIC": {
+      "name": "COPTIC",
+      "family": "Afro-Asiatic",
+      "iso": "cop"
+    },
+    "EASTERN_EGYPTIAN_BEDAWI_ARABIC": {
+      "name": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "family": "Afro-Asiatic",
+      "iso": "avl"
+    },
+    "ETHIOPIC": {
+      "name": "ETHIOPIC",
+      "family": "Afro-Asiatic",
+      "iso": "gez"
+    },
+    "GEEZ": {
+      "name": "GEEZ",
+      "family": "Afro-Asiatic",
+      "iso": "gez"
+    },
+    "GEEZ_2": {
+      "name": "GEEZ_2",
+      "family": "Afro-Asiatic",
+      "iso": "gez"
+    },
+    "GEEZ_3": {
+      "name": "GEEZ_3",
+      "family": "Afro-Asiatic",
+      "iso": "gez"
+    },
+    "LATE_EGYPTIAN": {
+      "name": "LATE_EGYPTIAN",
+      "family": "",
+      "iso": ""
+    },
+    "MIDDLE_EGYPTIAN": {
+      "name": "MIDDLE_EGYPTIAN",
+      "family": "",
+      "iso": ""
+    },
+    "SAHO": {
+      "name": "SAHO",
+      "family": "Afro-Asiatic",
+      "iso": "ssy"
+    },
+    "SAHO_2": {
+      "name": "SAHO_2",
+      "family": "Afro-Asiatic",
+      "iso": "ssy"
+    },
+    "SOMALI": {
+      "name": "SOMALI",
+      "family": "Afro-Asiatic",
+      "iso": "som"
+    },
+    "SOMALI_2": {
+      "name": "SOMALI_2",
+      "family": "Afro-Asiatic",
+      "iso": "som"
+    }
+  },
+  "forms": [
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*I",
+      "form": "anu"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*I",
+      "form": "3nu"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*you",
+      "form": "atu"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*you",
+      "form": "3tu"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*we",
+      "form": "nanu"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*we",
+      "form": "n3nu"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*one",
+      "form": "inki"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*one",
+      "form": "iNk~i"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*two",
+      "form": "lamay"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*two",
+      "form": "l3m3y"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*person",
+      "form": "saXadatu"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*person",
+      "form": "s3X3d3tu"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*fish",
+      "form": "kulunt~a"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*fish",
+      "form": "kulunt~3"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*dog",
+      "form": "kuta"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*dog",
+      "form": "kut3"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*louse",
+      "form": "inkaXE"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*louse",
+      "form": "iNk~3XE"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*tree",
+      "form": "hada"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*tree",
+      "form": "h3d3"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*leaf",
+      "form": "ayufta"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*leaf",
+      "form": "3yuft3"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*skin",
+      "form": "arab"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*skin",
+      "form": "3r3b"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*blood",
+      "form": "Xabal"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*blood",
+      "form": "X3b3l"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*bone",
+      "form": "lafa"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*bone",
+      "form": "l3f3"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*horn",
+      "form": "gasa"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*horn",
+      "form": "g3s3"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*ear",
+      "form": "ati"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*ear",
+      "form": "3ti"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*eye",
+      "form": "int~i"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*nose",
+      "form": "san"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*nose",
+      "form": "s3n"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*tooth",
+      "form": "modina"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*tooth",
+      "form": "modin3"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*tongue",
+      "form": "araba"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*tongue",
+      "form": "3r3b3"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*knee",
+      "form": "gulub"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*hand",
+      "form": "gaba"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*hand",
+      "form": "g3b3"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*breasts",
+      "form": "angu"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*breasts",
+      "form": "3Ng~u"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*liver",
+      "form": "tiro"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*drink",
+      "form": "aXub"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*drink",
+      "form": "3Xub"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*see",
+      "form": "abul"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*see",
+      "form": "3bul"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*hear",
+      "form": "obiy"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*die",
+      "form": "rab"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*die",
+      "form": "r3b"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*come",
+      "form": "EmEt"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*sun",
+      "form": "aro"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*sun",
+      "form": "3ro"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*star",
+      "form": "Xutuk"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*water",
+      "form": "lE"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*stone",
+      "form": "da"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*stone",
+      "form": "d3"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*fire",
+      "form": "gira"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*fire",
+      "form": "gir3"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*path",
+      "form": "gita"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*path",
+      "form": "git3"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*mountain",
+      "form": "XalE"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*mountain",
+      "form": "X3lE"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*night",
+      "form": "bar"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*night",
+      "form": "b3r"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*new",
+      "form": "Xusba"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*new",
+      "form": "Xusb3"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*name",
+      "form": "migaXa"
+    },
+    {
+      "language_id": "AFAR",
+      "language": "AFAR",
+      "iso": "aar",
+      "concept": "*name",
+      "form": "mig3X3"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*I",
+      "form": "anu"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*you",
+      "form": "atu"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*we",
+      "form": "nanu"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*one",
+      "form": "ineki"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*two",
+      "form": "namaya"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*person",
+      "form": "sihadatu"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*fish",
+      "form": "kulun"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*dog",
+      "form": "kuta"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*louse",
+      "form": "inkaX"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*tree",
+      "form": "XaTa"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*leaf",
+      "form": "ayuf"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*skin",
+      "form": "g3lbo"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*blood",
+      "form": "ab3la"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*bone",
+      "form": "l3fa"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*horn",
+      "form": "gase"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*ear",
+      "form": "ati"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*eye",
+      "form": "int~i"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*nose",
+      "form": "s3na"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*tooth",
+      "form": "modina"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*tongue",
+      "form": "araba"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*hand",
+      "form": "g3ba"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*breasts",
+      "form": "angu"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*liver",
+      "form": "tiro"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*drink",
+      "form": "oXobe"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*see",
+      "form": "ubule"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*hear",
+      "form": "obe"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*die",
+      "form": "r3be"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*come",
+      "form": "emete"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*sun",
+      "form": "aro"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*star",
+      "form": "Xutukta"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*water",
+      "form": "le"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*stone",
+      "form": "Ta"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*fire",
+      "form": "gira"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*path",
+      "form": "gita"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*mountain",
+      "form": "Xale"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*night",
+      "form": "b3ra"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*new",
+      "form": "Xusiba"
+    },
+    {
+      "language_id": "AFAR_2",
+      "language": "AFAR_2",
+      "iso": "aar",
+      "concept": "*name",
+      "form": "migaX"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*I",
+      "form": "anu"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*you",
+      "form": "ko"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*we",
+      "form": "nanu"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "this",
+      "form": "a"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "this",
+      "form": "ta"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "that",
+      "form": "ama"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "that",
+      "form": "tama"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "who",
+      "form": "iya"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "who",
+      "form": "miya"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "what",
+      "form": "maXa"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "not",
+      "form": "ma"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "not",
+      "form": "we"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "all",
+      "form": "kulli"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "all",
+      "form": "kullim"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "all",
+      "form": "kullimi"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "many",
+      "form": "mangih"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*one",
+      "form": "inkittu"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*two",
+      "form": "namay"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "big",
+      "form": "kaXa"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "long",
+      "form": "Xeri"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "small",
+      "form": "XunXa"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "woman",
+      "form": "kuXulle"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "woman",
+      "form": "say kamat"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "woman",
+      "form": "say kamata"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "woman",
+      "form": "say makti"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "man",
+      "form": "num"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*person",
+      "form": "sehada"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*fish",
+      "form": "kulum"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "bird",
+      "form": "hadaytu"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "bird",
+      "form": "kimbiro"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*dog",
+      "form": "kuta"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*louse",
+      "form": "inkaX"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*tree",
+      "form": "Xada"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "seed",
+      "form": "dariyu"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*leaf",
+      "form": "ayufta"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "root",
+      "form": "ramad"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "root",
+      "form": "ramada"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "root",
+      "form": "rigid"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "root",
+      "form": "rigidi"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "bark",
+      "form": "Xalla"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "bark",
+      "form": "Xingir"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "bark",
+      "form": "Xingiri"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "bark",
+      "form": "Xingiro"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*skin",
+      "form": "arab"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*skin",
+      "form": "araba"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*skin",
+      "form": "Xangariyta"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "flesh",
+      "form": "Xado"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*blood",
+      "form": "Xabal"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*blood",
+      "form": "Xabala"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*bone",
+      "form": "lafa"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "grease",
+      "form": "saham"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "grease",
+      "form": "sahama"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "egg",
+      "form": "nali"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*horn",
+      "form": "gaysa"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "tail",
+      "form": "wilaXa"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "feather",
+      "form": "baal"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "hair",
+      "form": "Xagor"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "head",
+      "form": "moya"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*ear",
+      "form": "ayti"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*eye",
+      "form": "inti"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*nose",
+      "form": "san"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "mouth",
+      "form": "af"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "mouth",
+      "form": "afa"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*tooth",
+      "form": "kalassino"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*tongue",
+      "form": "af"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*tongue",
+      "form": "afa"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*tongue",
+      "form": "kalam"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*tongue",
+      "form": "kalama"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "claw",
+      "form": "liXo"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "foot",
+      "form": "dadab"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*knee",
+      "form": "gulub"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*knee",
+      "form": "gulubu"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*hand",
+      "form": "gaba"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "belly",
+      "form": "garba"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "neck",
+      "form": "fila"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*breasts",
+      "form": "aNu"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "heart",
+      "form": "kalbi"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "heart",
+      "form": "lubbi"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "heart",
+      "form": "sorkoXobbada"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*liver",
+      "form": "kalba"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*liver",
+      "form": "kibdar"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*liver",
+      "form": "kibdara"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*liver",
+      "form": "tiro"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*drink",
+      "form": "oXobe"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "eat",
+      "form": "dage"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "eat",
+      "form": "okme"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "bite",
+      "form": "are"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*see",
+      "form": "uble"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*hear",
+      "form": "obe"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "know",
+      "form": "eXege"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "sleep",
+      "form": "hambaddaedXe"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*die",
+      "form": "rabe"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "kill",
+      "form": "Xide"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "kill",
+      "form": "iggife"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "swim",
+      "form": "girise"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "fly",
+      "form": "hade"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "walk",
+      "form": "geXe"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*come",
+      "form": "dikkaedXe"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*come",
+      "form": "emete"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "lie",
+      "form": "inaXite"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "lie",
+      "form": "XaXah gade"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "sit",
+      "form": "dafeye"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "stand",
+      "form": "sol"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "give",
+      "form": "eXe"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "say",
+      "form": "edXe"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "say",
+      "form": "warise"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*sun",
+      "form": "ayro"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "moon",
+      "form": "alsa"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*star",
+      "form": "Xutuka"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*water",
+      "form": "le"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "rain",
+      "form": "rob"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "rain",
+      "form": "robu"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*stone",
+      "form": "da"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "sand",
+      "form": "nis"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "sand",
+      "form": "nisi"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "sand",
+      "form": "saXiyta"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "earth",
+      "form": "ardi"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "earth",
+      "form": "burta"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "cloud",
+      "form": "Xamburre"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "smoke",
+      "form": "Xer"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*fire",
+      "form": "gira"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*fire",
+      "form": "midaXid"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*fire",
+      "form": "midaXidi"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "ash",
+      "form": "gombod"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "burn",
+      "form": "Xarare"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*path",
+      "form": "gaXeyna"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*mountain",
+      "form": "Xale"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "red",
+      "form": "Xisi"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "green",
+      "form": "inXiXi"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "yellow",
+      "form": "hurdinim"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "white",
+      "form": "Xado"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "black",
+      "form": "data"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*night",
+      "form": "bar"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*night",
+      "form": "bara"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "hot",
+      "form": "laXna"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "hot",
+      "form": "niXna"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "cold",
+      "form": "waX le"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "cold",
+      "form": "waXite"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*full",
+      "form": "kibime"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*full",
+      "form": "migit"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*new",
+      "form": "Xusba"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "good",
+      "form": "meXe"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "round",
+      "form": "maroyta"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "dry",
+      "form": "kafe"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*name",
+      "form": "migaX"
+    },
+    {
+      "language_id": "AFAR_3",
+      "language": "AFAR_3",
+      "iso": "aar",
+      "concept": "*name",
+      "form": "migaXa"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*I",
+      "form": "ane"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*I",
+      "form": "heb"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*you",
+      "form": "uk"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*you",
+      "form": "ukna"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*we",
+      "form": "on"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*we",
+      "form": "hon"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*we",
+      "form": "henen"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*we",
+      "form": "un"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "who",
+      "form": "aw"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "all",
+      "form": "ka"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "all",
+      "form": "natka"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "all",
+      "form": "kassu"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "all",
+      "form": "karsu"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*one",
+      "form": "gal"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*one",
+      "form": "gat"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*two",
+      "form": "male"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*two",
+      "form": "malo"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "long",
+      "form": "gw~imad"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "small",
+      "form": "dabali"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "small",
+      "form": "dibili"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "small",
+      "form": "dis"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "woman",
+      "form": "amna"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*fish",
+      "form": "aSi"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*fish",
+      "form": "aSob"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*fish",
+      "form": "aSoyay"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*fish",
+      "form": "aSoyey"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*dog",
+      "form": "yas"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*louse",
+      "form": "ibab"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*louse",
+      "form": "tat"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "seed",
+      "form": "far"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "seed",
+      "form": "tera"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "root",
+      "form": "day"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "root",
+      "form": "dey"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "root",
+      "form": "gadam"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "root",
+      "form": "gadama"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "root",
+      "form": "niwa"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "bark",
+      "form": "Sakar"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*skin",
+      "form": "gale"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*skin",
+      "form": "sar"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*blood",
+      "form": "boy"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*bone",
+      "form": "mitat"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "grease",
+      "form": "simum"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "grease",
+      "form": "wadak"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "egg",
+      "form": "kw~hi"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "egg",
+      "form": "sukw~m"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "egg",
+      "form": "sukma"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*horn",
+      "form": "d7a"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "tail",
+      "form": "niwa"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "feather",
+      "form": "lat"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "feather",
+      "form": "timba"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "hair",
+      "form": "hamoyiay"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "head",
+      "form": "girma"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "head",
+      "form": "gilma"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*ear",
+      "form": "angw~il"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*eye",
+      "form": "gw~7ad"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*eye",
+      "form": "lili"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*nose",
+      "form": "ginuf"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*nose",
+      "form": "genuf"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*nose",
+      "form": "genif"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "mouth",
+      "form": "yaf"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "mouth",
+      "form": "yafa"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*tooth",
+      "form": "kw~ire"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*tongue",
+      "form": "hadid"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*tongue",
+      "form": "hadida"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*tongue",
+      "form": "midab"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*tongue",
+      "form": "midalab"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "foot",
+      "form": "lagad"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "neck",
+      "form": "7ala"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "neck",
+      "form": "mok"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "neck",
+      "form": "moka"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "heart",
+      "form": "gug"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "heart",
+      "form": "guga"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*liver",
+      "form": "se"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*liver",
+      "form": "si"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*drink",
+      "form": "gibit"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*drink",
+      "form": "gw~iham"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*drink",
+      "form": "gw~ham"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*drink",
+      "form": "nagaram"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*drink",
+      "form": "simham"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*drink",
+      "form": "sirmam"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*drink",
+      "form": "Sifi"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*drink",
+      "form": "yasum"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "eat",
+      "form": "tam"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "bite",
+      "form": "finik"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*see",
+      "form": "erh"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*see",
+      "form": "irh"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*see",
+      "form": "reh"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*see",
+      "form": "rih"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*hear",
+      "form": "masu"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*hear",
+      "form": "masiw"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "know",
+      "form": "kan"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "sleep",
+      "form": "diw"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*die",
+      "form": "yay"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "kill",
+      "form": "dir"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "walk",
+      "form": "hirer"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "walk",
+      "form": "tabbek"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "walk",
+      "form": "tilil"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*come",
+      "form": "7i"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "give",
+      "form": "gana"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "give",
+      "form": "hiw"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "give",
+      "form": "nun"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "moon",
+      "form": "eterig"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "moon",
+      "form": "terig"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "moon",
+      "form": "tirig"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "moon",
+      "form": "terga"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*star",
+      "form": "hayuk"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*star",
+      "form": "hayikw~"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "rain",
+      "form": "bire"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "rain",
+      "form": "sif"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "rain",
+      "form": "tab"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "rain",
+      "form": "taba"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "rain",
+      "form": "wiya"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*stone",
+      "form": "7awe"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*stone",
+      "form": "7aweb"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "cloud",
+      "form": "bal"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "cloud",
+      "form": "bala"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "cloud",
+      "form": "sab"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "cloud",
+      "form": "sahab"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "smoke",
+      "form": "eda"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "smoke",
+      "form": "ega"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*fire",
+      "form": "n7e"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "ash",
+      "form": "hamiS"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "ash",
+      "form": "n7et haS"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "ash",
+      "form": "n7ethas"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "burn",
+      "form": "balol"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "burn",
+      "form": "liw"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*path",
+      "form": "salal"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*path",
+      "form": "salla"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*path",
+      "form": "salala"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*mountain",
+      "form": "reba"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*mountain",
+      "form": "riba"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "green",
+      "form": "sota"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*night",
+      "form": "hawad"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*full",
+      "form": "atab"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "good",
+      "form": "dai"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "good",
+      "form": "Sibi"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "good",
+      "form": "Sibo"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "good",
+      "form": "Sibob"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "dry",
+      "form": "eSa"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "dry",
+      "form": "balam"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "dry",
+      "form": "balama"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*name",
+      "form": "sim"
+    },
+    {
+      "language_id": "BEDJA_BEDAWI",
+      "language": "BEDJA_BEDAWI",
+      "iso": "bej",
+      "concept": "*name",
+      "form": "sima"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*I",
+      "form": "anu"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*you",
+      "form": "bErok"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*we",
+      "form": "hanEn"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*one",
+      "form": "Ng~a"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*two",
+      "form": "malob"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*person",
+      "form": "tEk"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*fish",
+      "form": "aSab"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*dog",
+      "form": "oyas"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*louse",
+      "form": "tat"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*tree",
+      "form": "ind~ib"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*leaf",
+      "form": "lat"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*skin",
+      "form": "adeb"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*blood",
+      "form": "boy"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*bone",
+      "form": "mitat"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*horn",
+      "form": "dab"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*horn",
+      "form": "daXab"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*ear",
+      "form": "angw~il"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*eye",
+      "form": "lElit"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*nose",
+      "form": "gunuf"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*tooth",
+      "form": "kw~irEt\""
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*tongue",
+      "form": "midalab"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*hand",
+      "form": "ayEb"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*breasts",
+      "form": "t\"utEb"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*liver",
+      "form": "tonkola7"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*drink",
+      "form": "gw~oyE7"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*see",
+      "form": "riyh~ah"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*hear",
+      "form": "masu"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*die",
+      "form": "iya7"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*come",
+      "form": "E7a"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*sun",
+      "form": "yint~"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*star",
+      "form": "hayuk"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*water",
+      "form": "yam"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*stone",
+      "form": "aweb"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*fire",
+      "form": "ne7et"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*path",
+      "form": "sikab"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*mountain",
+      "form": "rEbab"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*night",
+      "form": "hawad"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*new",
+      "form": "gEyib"
+    },
+    {
+      "language_id": "BEJA",
+      "language": "BEJA",
+      "iso": "bej",
+      "concept": "*name",
+      "form": "sim"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*I",
+      "form": "ani"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*you",
+      "form": "baruk"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*you",
+      "form": "batuk"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*we",
+      "form": "hanin"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*one",
+      "form": "gar"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*one",
+      "form": "gal"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*two",
+      "form": "malo"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*person",
+      "form": "ha"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*fish",
+      "form": "asa"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*fish",
+      "form": "ase"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*dog",
+      "form": "yas"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*louse",
+      "form": "tat"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*tree",
+      "form": "Sed\"ar"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*leaf",
+      "form": "baya"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*skin",
+      "form": "ada"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*blood",
+      "form": "boy"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*bone",
+      "form": "mi"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*horn",
+      "form": "da7"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*ear",
+      "form": "angwil"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*eye",
+      "form": "lili"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*nose",
+      "form": "genut"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*tooth",
+      "form": "kos"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*tongue",
+      "form": "midala"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*tongue",
+      "form": "mida"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*knee",
+      "form": "gun"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*knee",
+      "form": "mb~a"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*hand",
+      "form": "ay"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*breasts",
+      "form": "nug"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*breasts",
+      "form": "nugwe"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*liver",
+      "form": "se"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*drink",
+      "form": "gu7"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*see",
+      "form": "erh"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*hear",
+      "form": "masuw"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*die",
+      "form": "yati"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*come",
+      "form": "yit"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*come",
+      "form": "i"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*sun",
+      "form": "yin"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*sun",
+      "form": "in"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*star",
+      "form": "hayuk"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*water",
+      "form": "yam"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*stone",
+      "form": "awe"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*fire",
+      "form": "n7a"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*path",
+      "form": "lagi"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*mountain",
+      "form": "reba"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*night",
+      "form": "hawad"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*full",
+      "form": "atab"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*new",
+      "form": "ga"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*name",
+      "form": "sim"
+    },
+    {
+      "language_id": "BEJA_2",
+      "language": "BEJA_2",
+      "iso": "bej",
+      "concept": "*name",
+      "form": "sum"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*I",
+      "form": "En"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*I",
+      "form": "an"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*you",
+      "form": "3nta"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*we",
+      "form": "y3n"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*one",
+      "form": "laxw~"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*one",
+      "form": "lari"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*two",
+      "form": "lENa"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*person",
+      "form": "3xir"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*fish",
+      "form": "asa"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*fish",
+      "form": "Xasa"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*dog",
+      "form": "g3d3N"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*louse",
+      "form": "b3ta"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*tree",
+      "form": "kana"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*leaf",
+      "form": "ESa"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*skin",
+      "form": "axa"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*skin",
+      "form": "XarEm"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*blood",
+      "form": "b3r"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*bone",
+      "form": "naS"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*horn",
+      "form": "gix"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*ear",
+      "form": "3nk\"w~a"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*eye",
+      "form": "X3l"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*nose",
+      "form": "k\"w~3mba"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*tooth",
+      "form": "3rkw~"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*tongue",
+      "form": "lank\"i"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*knee",
+      "form": "g3rb"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*hand",
+      "form": "nan"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*breasts",
+      "form": "3ngw~i"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*liver",
+      "form": "sank\"i"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*drink",
+      "form": "j37"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*see",
+      "form": "k\"w~al"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*hear",
+      "form": "was"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*die",
+      "form": "k3r"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*come",
+      "form": "3ntEr"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*sun",
+      "form": "kw~ara"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*star",
+      "form": "S3ng3rw~a"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*water",
+      "form": "Xak\"w~"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*water",
+      "form": "ak\"w~"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*stone",
+      "form": "k3rNa"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*fire",
+      "form": "lExa"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*path",
+      "form": "gug"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*mountain",
+      "form": "gira"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*night",
+      "form": "k\"ir"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*full",
+      "form": "3ntax"
+    },
+    {
+      "language_id": "BILIN",
+      "language": "BILIN",
+      "iso": "byn",
+      "concept": "*name",
+      "form": "S3Nw~"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*I",
+      "form": "an"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*you",
+      "form": "3nt~i"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*we",
+      "form": "yin"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*one",
+      "form": "laxw~"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*two",
+      "form": "leNa"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*person",
+      "form": "g3rw~a"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*fish",
+      "form": "Xasa"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*dog",
+      "form": "g3d3N"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*louse",
+      "form": "b3ta"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*tree",
+      "form": "kana"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*leaf",
+      "form": "aSE"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*skin",
+      "form": "axa"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*blood",
+      "form": "b3r"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*bone",
+      "form": "naS"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*horn",
+      "form": "gix"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*ear",
+      "form": "3nk\"uwa"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*eye",
+      "form": "X3l"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*nose",
+      "form": "k\"umb~a"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*tooth",
+      "form": "3nkw~i"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*tongue",
+      "form": "lank\"i"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*hand",
+      "form": "nan"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*breasts",
+      "form": "g3t\"3b"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*liver",
+      "form": "gw~Edukw~"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*drink",
+      "form": "j37ux"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*see",
+      "form": "qw~alox"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*hear",
+      "form": "wasoxw~"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*die",
+      "form": "k3rux"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*come",
+      "form": "3nt~ux"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*sun",
+      "form": "kw~ara"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*star",
+      "form": "Sing3rw~a"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*water",
+      "form": "awk\"w~o"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*stone",
+      "form": "k3r3Na"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*fire",
+      "form": "laxa"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*path",
+      "form": "dErib"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*mountain",
+      "form": "gira"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*night",
+      "form": "k\"eyir"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*new",
+      "form": "Xadis"
+    },
+    {
+      "language_id": "BILIN_2",
+      "language": "BILIN_2",
+      "iso": "byn",
+      "concept": "*name",
+      "form": "suN"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*I",
+      "form": "ang"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*I",
+      "form": "anok"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*one",
+      "form": "owa"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*one",
+      "form": "ova"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*two",
+      "form": "snav"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*person",
+      "form": "rnX~e"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*fish",
+      "form": "bore"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*fish",
+      "form": "leifi"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*dog",
+      "form": "uXor"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*louse",
+      "form": "kakte"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*louse",
+      "form": "Xlom"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*tree",
+      "form": "bo"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*tree",
+      "form": "kh~rouni"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*leaf",
+      "form": "bet"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*leaf",
+      "form": "Sire"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*skin",
+      "form": "anom"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*skin",
+      "form": "Sab"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*blood",
+      "form": "snof"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*bone",
+      "form": "kas"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*bone",
+      "form": "qas"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*horn",
+      "form": "hob"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*horn",
+      "form": "tap"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*ear",
+      "form": "maSj"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*ear",
+      "form": "meSte"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*eye",
+      "form": "eier"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*eye",
+      "form": "eiat"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*nose",
+      "form": "Sa"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*nose",
+      "form": "jeb"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*tooth",
+      "form": "najX~e"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*tooth",
+      "form": "obX~e"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*tongue",
+      "form": "las"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*knee",
+      "form": "pat"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*knee",
+      "form": "rmeie"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*hand",
+      "form": "Store"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*hand",
+      "form": "tertori"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*breasts",
+      "form": "mnot"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*breasts",
+      "form": "mesth~et"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*liver",
+      "form": "uph~aji"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*drink",
+      "form": "so"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*drink",
+      "form": "Cin"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*see",
+      "form": "CoSt"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*see",
+      "form": "eiorX~"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*hear",
+      "form": "sotm"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*die",
+      "form": "maut"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*die",
+      "form": "mu"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*come",
+      "form": "ejn"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*come",
+      "form": "ern"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*sun",
+      "form": "re"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*sun",
+      "form": "Xei"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*star",
+      "form": "siu"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*water",
+      "form": "mou"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*stone",
+      "form": "ene"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*stone",
+      "form": "abrem"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*fire",
+      "form": "krom"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*fire",
+      "form": "sate"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*path",
+      "form": "Xie"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*path",
+      "form": "Xo"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*mountain",
+      "form": "tou"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*mountain",
+      "form": "tueie"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*night",
+      "form": "uSe"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*night",
+      "form": "CorX~"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*new",
+      "form": "mui"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*new",
+      "form": "Sai"
+    },
+    {
+      "language_id": "COPTIC",
+      "language": "COPTIC",
+      "iso": "cop",
+      "concept": "*name",
+      "form": "ran"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*I",
+      "form": "ana"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*you",
+      "form": "intah"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*you",
+      "form": "intih"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*you",
+      "form": "intiy"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*we",
+      "form": "ihna"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*one",
+      "form": "wahid"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*one",
+      "form": "wihdih"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*two",
+      "form": "tnen"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*two",
+      "form": "tinten"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*dog",
+      "form": "kalb"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*tree",
+      "form": "SiTarah"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*skin",
+      "form": "Tild"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*blood",
+      "form": "dammuh"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*bone",
+      "form": "admah"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*ear",
+      "form": "dan"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*eye",
+      "form": "Xayn"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*nose",
+      "form": "nuxrat"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*tooth",
+      "form": "sinn"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*knee",
+      "form": "rukbah"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*hand",
+      "form": "id"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*breasts",
+      "form": "ded"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*breasts",
+      "form": "dyud"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*drink",
+      "form": "Sarb"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*hear",
+      "form": "smxih"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*die",
+      "form": "tawaffi"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*come",
+      "form": "gi"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*sun",
+      "form": "SamS"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*water",
+      "form": "miy"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*water",
+      "form": "Xalma"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*stone",
+      "form": "haTar"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*mountain",
+      "form": "Tibal"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*night",
+      "form": "illel"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*full",
+      "form": "milyan"
+    },
+    {
+      "language_id": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "language": "EASTERN_EGYPTIAN_BEDAWI_ARABIC",
+      "iso": "avl",
+      "concept": "*name",
+      "form": "iliy"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*I",
+      "form": "ana"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*you",
+      "form": "anta"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*we",
+      "form": "neXna"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*one",
+      "form": "aXadu"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*two",
+      "form": "kel7e"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*person",
+      "form": "egwalaemmaXeyaw"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*fish",
+      "form": "XaSa"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*dog",
+      "form": "kalb"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*louse",
+      "form": "qwemal"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*tree",
+      "form": "Xed"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*leaf",
+      "form": "qwasl"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*skin",
+      "form": "ma7es"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*skin",
+      "form": "anada"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*blood",
+      "form": "dam"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*bone",
+      "form": "Xadm"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*horn",
+      "form": "garn"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*ear",
+      "form": "ezn"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*eye",
+      "form": "Xayn"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*nose",
+      "form": "anf"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*tooth",
+      "form": "senn"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*tongue",
+      "form": "lesan"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*knee",
+      "form": "berk"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*hand",
+      "form": "ed"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*breasts",
+      "form": "anged7a"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*liver",
+      "form": "kabd"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*drink",
+      "form": "sataya"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*drink",
+      "form": "Saraba"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*see",
+      "form": "re7eya"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*hear",
+      "form": "samXa"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*die",
+      "form": "mota"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*come",
+      "form": "mas7a"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*sun",
+      "form": "daXay"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*star",
+      "form": "kaukab"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*water",
+      "form": "may"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*stone",
+      "form": "ebn"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*fire",
+      "form": "esat"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*path",
+      "form": "fenot"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*mountain",
+      "form": "dabr"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*night",
+      "form": "lelit"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*full",
+      "form": "melu7"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*new",
+      "form": "Xaddis"
+    },
+    {
+      "language_id": "ETHIOPIC",
+      "language": "ETHIOPIC",
+      "iso": "gez",
+      "concept": "*name",
+      "form": "sem"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*I",
+      "form": "an3"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*you",
+      "form": "k3"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*you",
+      "form": "ant3"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*we",
+      "form": "n3n3"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*one",
+      "form": "aXadu"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*one",
+      "form": "aXati"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*two",
+      "form": "k3l7e"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*two",
+      "form": "tu"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*person",
+      "form": "akal"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*fish",
+      "form": "XaSa"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*dog",
+      "form": "k3lb"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*louse",
+      "form": "qw~3mal"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*tree",
+      "form": "X3L\""
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*tree",
+      "form": "om"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*leaf",
+      "form": "qw~3c\"l"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*skin",
+      "form": "mas"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*skin",
+      "form": "adim"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*blood",
+      "form": "d3m"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*blood",
+      "form": "zom"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*bone",
+      "form": "XaL\"m"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*horn",
+      "form": "q3rn"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*ear",
+      "form": "3zn"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*eye",
+      "form": "Xan"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*nose",
+      "form": "anf"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*tooth",
+      "form": "s3n"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*tongue",
+      "form": "l3san"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*tongue",
+      "form": "m3lX~as"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*knee",
+      "form": "b3rk"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*hand",
+      "form": "3d"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*breasts",
+      "form": "t\"3b"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*liver",
+      "form": "k3bd"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*drink",
+      "form": "s3t3y3"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*see",
+      "form": "r37ay3"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*hear",
+      "form": "s3mX~a"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*die",
+      "form": "mot3"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*come",
+      "form": "m3s7~a"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*sun",
+      "form": "L\"3hay"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*star",
+      "form": "kok3b"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*water",
+      "form": "may"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*stone",
+      "form": "3bn"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*fire",
+      "form": "3sat"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*path",
+      "form": "m3ng3d"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*path",
+      "form": "f3not"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*mountain",
+      "form": "d3b3r"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*night",
+      "form": "lelit"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*full",
+      "form": "m3lu7"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*new",
+      "form": "Xadis"
+    },
+    {
+      "language_id": "GEEZ",
+      "language": "GEEZ",
+      "iso": "gez",
+      "concept": "*name",
+      "form": "s3m"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*I",
+      "form": "3nE"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*you",
+      "form": "ant~E"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*we",
+      "form": "n3XanE"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*one",
+      "form": "ah3d"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*two",
+      "form": "k3l37etu"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*person",
+      "form": "sE73b"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*fish",
+      "form": "Xase"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*dog",
+      "form": "kElb"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*louse",
+      "form": "k\"3mal"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*tree",
+      "form": "X3s\"E"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*leaf",
+      "form": "k\"w~os\"3l"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*skin",
+      "form": "ma73s"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*blood",
+      "form": "dEm"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*bone",
+      "form": "Xas\"3m"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*horn",
+      "form": "k\"Ern"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*ear",
+      "form": "3z3n"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*eye",
+      "form": "X3n"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*nose",
+      "form": "anf"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*tooth",
+      "form": "s3n"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*tongue",
+      "form": "l3san"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*knee",
+      "form": "b3rk"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*hand",
+      "form": "3d"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*breasts",
+      "form": "t\"3b"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*liver",
+      "form": "kEbd"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*drink",
+      "form": "sEt3yE"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*see",
+      "form": "r373yE"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*hear",
+      "form": "sEmX~a"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*die",
+      "form": "motE"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*come",
+      "form": "mEs\"37a"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*sun",
+      "form": "s\"EXay"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*star",
+      "form": "kokEb"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*water",
+      "form": "may"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*stone",
+      "form": "3b3n"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*fire",
+      "form": "3st"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*path",
+      "form": "f3not"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*mountain",
+      "form": "dEb3r"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*night",
+      "form": "lelit"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*new",
+      "form": "Xadis"
+    },
+    {
+      "language_id": "GEEZ_2",
+      "language": "GEEZ_2",
+      "iso": "gez",
+      "concept": "*name",
+      "form": "s3m"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*I",
+      "form": "ana"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*you",
+      "form": "anta"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*we",
+      "form": "n3Xna"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*one",
+      "form": "aXadu"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*two",
+      "form": "k3l7e"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*person",
+      "form": "b373si"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*fish",
+      "form": "Xasa"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*dog",
+      "form": "kal3b"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*louse",
+      "form": "kw~3mal"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*tree",
+      "form": "X3d"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*leaf",
+      "form": "kw~ac3l"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*skin",
+      "form": "maX3s"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*blood",
+      "form": "dam"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*bone",
+      "form": "Xac3m"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*horn",
+      "form": "karn"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*ear",
+      "form": "3z3n"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*eye",
+      "form": "Xayn"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*nose",
+      "form": "anf"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*tooth",
+      "form": "s3n"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*tongue",
+      "form": "l3san"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*knee",
+      "form": "b3rk"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*hand",
+      "form": "3d"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*breasts",
+      "form": "ang3d7a"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*liver",
+      "form": "kab3d"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*drink",
+      "form": "sty"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*see",
+      "form": "r7y"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*hear",
+      "form": "smX"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*die",
+      "form": "mwt"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*come",
+      "form": "mc7"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*sun",
+      "form": "daXay"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*star",
+      "form": "kokab"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*water",
+      "form": "may"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*stone",
+      "form": "3b3n"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*fire",
+      "form": "3sat"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*path",
+      "form": "f3not"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*mountain",
+      "form": "dab3r"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*night",
+      "form": "lelit"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*full",
+      "form": "m3lu7"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*new",
+      "form": "Xadis"
+    },
+    {
+      "language_id": "GEEZ_3",
+      "language": "GEEZ_3",
+      "iso": "gez",
+      "concept": "*name",
+      "form": "s3m"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*I",
+      "form": "th~i"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*I",
+      "form": "y"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*you",
+      "form": "th~ekh~"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*you",
+      "form": "th~e"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*we",
+      "form": "th~en"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*we",
+      "form": "n"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*one",
+      "form": "weXe"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*two",
+      "form": "snewe"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*person",
+      "form": "rame"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*fish",
+      "form": "rim"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*dog",
+      "form": "Ch~esem"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*tree",
+      "form": "Sun"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*leaf",
+      "form": "kw~iXe"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*leaf",
+      "form": "qX~iXe"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*skin",
+      "form": "anam"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*blood",
+      "form": "snaf"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*bone",
+      "form": "kw~is"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*bone",
+      "form": "qX~is"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*ear",
+      "form": "mesCeX"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*eye",
+      "form": "yire"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*nose",
+      "form": "fenet"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*tooth",
+      "form": "abX"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*tongue",
+      "form": "lis"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*hand",
+      "form": "tare"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*liver",
+      "form": "meuse"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*drink",
+      "form": "sa"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*see",
+      "form": "ph~are"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*see",
+      "form": "neu"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*hear",
+      "form": "satm"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*die",
+      "form": "mau"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*die",
+      "form": "mauth~e"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*come",
+      "form": "ewe"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*come",
+      "form": "eth~e"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*sun",
+      "form": "riX"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*star",
+      "form": "siwe"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*water",
+      "form": "mau"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*stone",
+      "form": "ane"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*fire",
+      "form": "site"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*path",
+      "form": "waye"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*mountain",
+      "form": "tau"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*night",
+      "form": "garX"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*full",
+      "form": "maX"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*new",
+      "form": "mmaye"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*new",
+      "form": "maye"
+    },
+    {
+      "language_id": "LATE_EGYPTIAN",
+      "language": "LATE_EGYPTIAN",
+      "iso": "",
+      "concept": "*name",
+      "form": "rin"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*I",
+      "form": "wy"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*I",
+      "form": "ynk"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*you",
+      "form": "Cw"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*you",
+      "form": "ntk"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*we",
+      "form": "n"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*we",
+      "form": "ynn"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*one",
+      "form": "wX"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*person",
+      "form": "s"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*person",
+      "form": "wXb"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*fish",
+      "form": "rm"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*fish",
+      "form": "gr"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*dog",
+      "form": "Csm"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*dog",
+      "form": "yw"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*louse",
+      "form": "ktt"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*tree",
+      "form": "nht"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*leaf",
+      "form": "g7bt"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*skin",
+      "form": "ynm"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*skin",
+      "form": "ym"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*blood",
+      "form": "snf"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*bone",
+      "form": "qs"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*bone",
+      "form": "Xj"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*horn",
+      "form": "Xb"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*ear",
+      "form": "ydn"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*ear",
+      "form": "msjr"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*eye",
+      "form": "yrt"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*nose",
+      "form": "fnd"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*nose",
+      "form": "fnj"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*tooth",
+      "form": "njXt"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*tooth",
+      "form": "ybX"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*tongue",
+      "form": "ns"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*tongue",
+      "form": "snw"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*knee",
+      "form": "pd"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*knee",
+      "form": "p7j"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*hand",
+      "form": "jrt"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*hand",
+      "form": "j7t"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*breasts",
+      "form": "mnd"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*breasts",
+      "form": "mnj"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*liver",
+      "form": "myst"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*liver",
+      "form": "myzt"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*drink",
+      "form": "nwX"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*drink",
+      "form": "zwr"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*see",
+      "form": "m77"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*see",
+      "form": "dgy"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*hear",
+      "form": "sjm"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*hear",
+      "form": "Xj"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*die",
+      "form": "mt"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*die",
+      "form": "xpy"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*come",
+      "form": "yy"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*come",
+      "form": "w7y"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*sun",
+      "form": "rX"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*star",
+      "form": "sb7"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*star",
+      "form": "gnXt"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*water",
+      "form": "mw"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*water",
+      "form": "stf"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*stone",
+      "form": "ynr"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*stone",
+      "form": "Xr"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*fire",
+      "form": "xt"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*fire",
+      "form": "ns"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*path",
+      "form": "wj7t"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*path",
+      "form": "myt"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*mountain",
+      "form": "jw"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*mountain",
+      "form": "mn"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*night",
+      "form": "grX"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*night",
+      "form": "wx"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*full",
+      "form": "mX"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*new",
+      "form": "m7wy"
+    },
+    {
+      "language_id": "MIDDLE_EGYPTIAN",
+      "language": "MIDDLE_EGYPTIAN",
+      "iso": "",
+      "concept": "*name",
+      "form": "rn"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*I",
+      "form": "anu"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*I",
+      "form": "3nu"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*you",
+      "form": "atu"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*you",
+      "form": "3tu"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*we",
+      "form": "nanu"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*we",
+      "form": "n3nu"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*one",
+      "form": "inki"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*one",
+      "form": "iNk~i"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*two",
+      "form": "lama"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*two",
+      "form": "l3m3"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*person",
+      "form": "insi"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*fish",
+      "form": "Xaza"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*fish",
+      "form": "X3z3"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*dog",
+      "form": "karE"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*dog",
+      "form": "k3rE"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*louse",
+      "form": "inqaX"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*louse",
+      "form": "inq3X"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*tree",
+      "form": "haLa"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*tree",
+      "form": "h3L3"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*leaf",
+      "form": "daLa"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*leaf",
+      "form": "d3L3"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*skin",
+      "form": "alo"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*skin",
+      "form": "3lo"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*blood",
+      "form": "bilo"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*bone",
+      "form": "lafa"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*bone",
+      "form": "l3f3"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*horn",
+      "form": "gaSa"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*horn",
+      "form": "g3S3"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*ear",
+      "form": "ati"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*ear",
+      "form": "3ti"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*eye",
+      "form": "inti"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*nose",
+      "form": "san"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*nose",
+      "form": "s3n"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*tooth",
+      "form": "iko"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*tongue",
+      "form": "anrab"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*tongue",
+      "form": "3nr3b"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*knee",
+      "form": "gulub"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*hand",
+      "form": "gaba"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*hand",
+      "form": "g3b3"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*breasts",
+      "form": "angu"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*breasts",
+      "form": "3Ng~u"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*liver",
+      "form": "tirau"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*liver",
+      "form": "tir3u"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*drink",
+      "form": "Xab"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*drink",
+      "form": "X3b"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*see",
+      "form": "bal"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*see",
+      "form": "b3l"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*hear",
+      "form": "ab"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*hear",
+      "form": "3b"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*die",
+      "form": "rab"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*die",
+      "form": "r3b"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*come",
+      "form": "maw"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*come",
+      "form": "m3w"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*sun",
+      "form": "aro"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*sun",
+      "form": "3ro"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*star",
+      "form": "Xotuk"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*water",
+      "form": "lay"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*water",
+      "form": "l3y"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*stone",
+      "form": "day"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*stone",
+      "form": "d3y"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*fire",
+      "form": "gira"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*fire",
+      "form": "gir3"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*path",
+      "form": "araX"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*path",
+      "form": "3r3X"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*mountain",
+      "form": "koma"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*mountain",
+      "form": "kom3"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*night",
+      "form": "bar"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*night",
+      "form": "b3r"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*new",
+      "form": "uXusub"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*name",
+      "form": "migaX"
+    },
+    {
+      "language_id": "SAHO",
+      "language": "SAHO",
+      "iso": "ssy",
+      "concept": "*name",
+      "form": "mig3X"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*I",
+      "form": "anu"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*you",
+      "form": "atu"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*we",
+      "form": "nanu"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*one",
+      "form": "inik"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*two",
+      "form": "lama"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*person",
+      "form": "labh~ato"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*fish",
+      "form": "asa"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*dog",
+      "form": "kare"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*louse",
+      "form": "inqato"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*tree",
+      "form": "XaTa"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*leaf",
+      "form": "TaTato"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*skin",
+      "form": "qarbat"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*blood",
+      "form": "bilu"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*bone",
+      "form": "lafa"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*horn",
+      "form": "gasa"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*ear",
+      "form": "oka"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*eye",
+      "form": "int~i"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*nose",
+      "form": "san"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*tooth",
+      "form": "iko"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*tongue",
+      "form": "anrab"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*hand",
+      "form": "gaba"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*breasts",
+      "form": "angu"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*liver",
+      "form": "tiraw"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*drink",
+      "form": "yo7ube"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*see",
+      "form": "uble"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*hear",
+      "form": "obe"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*die",
+      "form": "rabe"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*come",
+      "form": "emete"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*sun",
+      "form": "aro"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*star",
+      "form": "Xutukta"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*water",
+      "form": "lay"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*stone",
+      "form": "Tato"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*fire",
+      "form": "gira"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*path",
+      "form": "araX"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*mountain",
+      "form": "koma"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*night",
+      "form": "bar"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*new",
+      "form": "usub"
+    },
+    {
+      "language_id": "SAHO_2",
+      "language": "SAHO_2",
+      "iso": "ssy",
+      "concept": "*name",
+      "form": "miga7"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*I",
+      "form": "aniga"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*you",
+      "form": "adigu"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*you",
+      "form": "idinku"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*we",
+      "form": "innagu"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*we",
+      "form": "annagu"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "this",
+      "form": "kan"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "this",
+      "form": "tan"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "that",
+      "form": "kas"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "that",
+      "form": "tas"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "what",
+      "form": "iya"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "what",
+      "form": "maXa"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "all",
+      "form": "oo Tan"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "many",
+      "form": "badan"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*one",
+      "form": "mid"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*one",
+      "form": "kow"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*two",
+      "form": "laba"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "big",
+      "form": "wen"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "small",
+      "form": "yar"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "woman",
+      "form": "nag"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "woman",
+      "form": "qof dumar ah"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "man",
+      "form": "nin"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*person",
+      "form": "qof"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*fish",
+      "form": "kalun"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "bird",
+      "form": "Simbir"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*dog",
+      "form": "ey"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*louse",
+      "form": "injir"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*tree",
+      "form": "ged"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "seed",
+      "form": "inin"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "seed",
+      "form": "Sini"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*leaf",
+      "form": "Xalen"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "root",
+      "form": "Xidid"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "flesh",
+      "form": "hilib"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "flesh",
+      "form": "XaT"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*blood",
+      "form": "Tig"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*bone",
+      "form": "laf"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "egg",
+      "form": "bed"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*horn",
+      "form": "ges"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "tail",
+      "form": "dabo"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "feather",
+      "form": "bal"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "hair",
+      "form": "tin"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "hair",
+      "form": "Xiro"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "head",
+      "form": "madaX"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*ear",
+      "form": "Teg"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*eye",
+      "form": "il"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*nose",
+      "form": "san"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "mouth",
+      "form": "af"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*tooth",
+      "form": "ilig"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*tongue",
+      "form": "Xarab"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "claw",
+      "form": "idi"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "foot",
+      "form": "Xag"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*knee",
+      "form": "jilib"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*hand",
+      "form": "gaXan"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "belly",
+      "form": "Xalol"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "neck",
+      "form": "luqun"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*breasts",
+      "form": "lab"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*breasts",
+      "form": "nas"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "heart",
+      "form": "wadne"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*liver",
+      "form": "ber"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*drink",
+      "form": "ab"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*drink",
+      "form": "Tan"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "eat",
+      "form": "Xun"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "bite",
+      "form": "qanin"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*see",
+      "form": "arag"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*hear",
+      "form": "maqal"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "know",
+      "form": "ogow"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "know",
+      "form": "garo"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "sleep",
+      "form": "seXo"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "sleep",
+      "form": "hurud"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*die",
+      "form": "Timo"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*die",
+      "form": "baqti"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "kill",
+      "form": "dil"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "kill",
+      "form": "la"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "swim",
+      "form": "dabalo"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "fly",
+      "form": "dul"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "walk",
+      "form": "luge"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*come",
+      "form": "iman"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "lie",
+      "form": "jifso"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "sit",
+      "form": "faTiso"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "stand",
+      "form": "tosi"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "stand",
+      "form": "tag"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "give",
+      "form": "si"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "give",
+      "form": "Tib"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "say",
+      "form": "The"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*sun",
+      "form": "qaraX"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "moon",
+      "form": "dayaX"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*star",
+      "form": "Xidig"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*water",
+      "form": "biyo"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "rain",
+      "form": "rob"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*stone",
+      "form": "TagaX"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "sand",
+      "form": "burXid"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "earth",
+      "form": "Xid"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "cloud",
+      "form": "darur"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "smoke",
+      "form": "qiq"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*fire",
+      "form": "dab"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "ash",
+      "form": "dambas"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "burn",
+      "form": "gubo"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*path",
+      "form": "wado"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*path",
+      "form": "wadiqo"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*mountain",
+      "form": "bur"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "red",
+      "form": "Xas"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "green",
+      "form": "axdar"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "green",
+      "form": "dog"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "yellow",
+      "form": "Xawlan"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "white",
+      "form": "Xad"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "black",
+      "form": "madow"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*night",
+      "form": "haben"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "cold",
+      "form": "TaXamod"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*full",
+      "form": "buXsan"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*full",
+      "form": "daf"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*new",
+      "form": "Xusub"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "good",
+      "form": "wanagsan"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "round",
+      "form": "waregsan"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "round",
+      "form": "mersan"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "dry",
+      "form": "qalalan"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "dry",
+      "form": "engegen"
+    },
+    {
+      "language_id": "SOMALI",
+      "language": "SOMALI",
+      "iso": "som",
+      "concept": "*name",
+      "form": "magaXa"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*I",
+      "form": "ani"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*you",
+      "form": "adiga"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*we",
+      "form": "inaga"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*one",
+      "form": "mid"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*two",
+      "form": "laba"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*person",
+      "form": "nin"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*fish",
+      "form": "kalun"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*dog",
+      "form": "ay"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*louse",
+      "form": "inj~ir"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*tree",
+      "form": "ged"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*leaf",
+      "form": "Xalen"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*skin",
+      "form": "jiT"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*blood",
+      "form": "Tig"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*bone",
+      "form": "laf"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*horn",
+      "form": "ges"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*ear",
+      "form": "Teg"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*eye",
+      "form": "il"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*nose",
+      "form": "san"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*tooth",
+      "form": "ilig"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*tongue",
+      "form": "Xarab"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*hand",
+      "form": "gaXan"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*breasts",
+      "form": "naso"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*liver",
+      "form": "ber"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*drink",
+      "form": "Xab"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*see",
+      "form": "arag"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*hear",
+      "form": "maqal"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*die",
+      "form": "Timo"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*come",
+      "form": "kaley"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*sun",
+      "form": "XaTX~ed"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*star",
+      "form": "Xidig"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*water",
+      "form": "biyo"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*stone",
+      "form": "dagaX"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*fire",
+      "form": "dab"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*path",
+      "form": "wado"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*mountain",
+      "form": "bur"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*night",
+      "form": "haben"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*new",
+      "form": "Xusub"
+    },
+    {
+      "language_id": "SOMALI_2",
+      "language": "SOMALI_2",
+      "iso": "som",
+      "concept": "*name",
+      "form": "magaX"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "experiment": "exp00_corpus_audit_and_splits",
+  "seed": 20261215,
+  "otten_synthetic_audit": {
+    "audited": true,
+    "source_file": "scratch/Joshua-Otten-Meroitic-Corpus/Data/mero-corpus.txt",
+    "total_lines": 18090,
+    "unique_lines": 17995,
+    "total_tokens": 756028,
+    "top_4gram_prefix_repeats": [
+      [
+        "wESi SEre yi qe",
+        4231
+      ],
+      [
+        "lEwi aribet wetemtr yetmdelEwi",
+        2058
+      ],
+      [
+        "wES wetNyiNqeli SEri wetrri",
+        777
+      ],
+      [
+        "wES wetNyiNqeli Seriqetrri qe",
+        777
+      ],
+      [
+        "wES wetNyiNqeli SEriwetrri qE",
+        777
+      ]
+    ],
+    "lines_with_wosi_sore_formula": 7569,
+    "rejected_for_modeling": true,
+    "reason": "Synthetic name-swapping augmentation (~27x inflation, ~98% synthetic copies) violates Iron Rule 1."
+  },
+  "corpus_audit": {
+    "raw_kovetsky_rows": 652,
+    "skipped_closed_copyright_rows": 256,
+    "deduplicated_rows": 0,
+    "final_unique_inscriptions": 397,
+    "cross_edition_concordance": {
+      "REM 1003": {
+        "tokens_primary": 340,
+        "tokens_audit_edition": 490,
+        "multiset_jaccard": 0.2519,
+        "type_jaccard": 0.2877
+      },
+      "REM 0094": {
+        "tokens_primary": 226,
+        "tokens_audit_edition": 234,
+        "multiset_jaccard": 0.6254,
+        "type_jaccard": 0.6389
+      }
+    }
+  },
+  "corpus_summary": {
+    "n_inscriptions": 397,
+    "n_clean_tokens": 7068,
+    "n_unique_types": 2959,
+    "n_hapax_legomena": 2247,
+    "hapax_ratio": 0.7594,
+    "n_lacuna_barriers": 520,
+    "genres": {
+      "document_ostracon": 47,
+      "graffito": 25,
+      "royal_temple": 73,
+      "unknown": 7,
+      "funerary": 240,
+      "royal_stela": 5
+    }
+  },
+  "lexicon_summary": {
+    "n_lexical_entries": 82,
+    "n_morphemes": 25,
+    "layer_counts": {
+      "confirmed_meroitic_core": 45,
+      "egyptian_demotic_loanword": 17,
+      "egyptian_loanword_proper": 12,
+      "proper_name_or_place": 8
+    }
+  },
+  "splits_summary": {
+    "explore_train": {
+      "n_inscriptions": 312,
+      "n_clean_tokens": 3974,
+      "n_lacuna_barriers": 247,
+      "genres": {
+        "document_ostracon": 47,
+        "graffito": 25,
+        "royal_temple": 60,
+        "unknown": 7,
+        "funerary": 173
+      },
+      "top_sites": {
+        "Karanog": 131,
+        "Meroe": 46,
+        "Faras": 41,
+        "Naga": 31,
+        "Philae": 26,
+        "Buhen": 7,
+        "Dakka": 4,
+        "Musawwarat es-Sufra": 3
+      }
+    },
+    "blind_test_funerary": {
+      "n_inscriptions": 67,
+      "n_clean_tokens": 1323,
+      "n_lacuna_barriers": 180,
+      "genres": {
+        "funerary": 67
+      },
+      "top_sites": {
+        "Faras": 45,
+        "Shablul": 19,
+        "Dangêl": 1,
+        "Amâra": 1,
+        "Dakka": 1
+      }
+    },
+    "blind_test_royal": {
+      "n_inscriptions": 18,
+      "n_clean_tokens": 1771,
+      "n_lacuna_barriers": 93,
+      "genres": {
+        "royal_temple": 13,
+        "royal_stela": 5
+      },
+      "top_sites": {
+        "Meroe": 6,
+        "Philae": 4,
+        "Naga": 1,
+        "Napata": 1,
+        "Medik": 1,
+        "Dakka": 1,
+        "Kalabsha": 1,
+        "Karanog": 1
+      }
+    }
+  },
+  "splits_sha256": "f6052563bb718401387881ebd13531e6652ff4873770ece167f6573e54ee557c",
+  "royal_stelae_targets": {
+    "REM 1003": {
+      "site": "Hamadab",
+      "n_clean_tokens": 340,
+      "n_lacuna_barriers": 10,
+      "n_segments": 10,
+      "opening_canonical": "amnirense qoreli kdweli yitnidebxel qoreyi akinidd pqrneyi pestoneyi pqr qorisel qor xrpxelw",
+      "opening_unicode": "𐦠𐦨𐦩𐦢𐦫𐦡𐦩𐦱 ⁝ 𐦳𐦣𐦫𐦡𐦬𐦢 ⁝ 𐦲𐦷𐦥𐦡𐦬𐦢 ⁝ 𐦤𐦢𐦴𐦩𐦢𐦷𐦡𐦦𐦭𐦡𐦬 ⁝ 𐦳𐦣𐦫𐦡𐦤𐦢 ⁝ 𐦠𐦲𐦢𐦩𐦢𐦷𐦷 ⁝ 𐦧𐦳𐦫𐦪𐦤𐦢 ⁝ 𐦧𐦡𐦯𐦶𐦪𐦤𐦢"
+    },
+    "REM 1044": {
+      "site": "Gebel Barkal",
+      "n_clean_tokens": 722,
+      "n_lacuna_barriers": 47,
+      "n_segments": 47,
+      "opening_canonical": "qore tneyidamani aleqese iblp mni si mde lw terite amnpte tese lw",
+      "opening_unicode": "𐦳𐦣𐦫𐦡 ⁝ 𐦴𐦪𐦤𐦢𐦷𐦠𐦨𐦠𐦩𐦢 ⁝ 𐦠𐦬𐦡𐦳𐦡𐦱 ⁝ 𐦢𐦦𐦬𐦧 ⁝ 𐦨𐦩𐦢 ⁝ 𐦯𐦢 ⁝ 𐦨𐦷𐦡 ⁝ 𐦬𐦥"
+    },
+    "REM 0094": {
+      "site": "Kalabsha",
+      "n_clean_tokens": 226,
+      "n_lacuna_barriers": 3,
+      "n_segments": 4,
+      "opening_canonical": "xrmdoye qore aritenel mdese mnitke mkleb yereqe qyithl yesebohe qrleb trose aritene",
+      "opening_unicode": "𐦭𐦫𐦨𐦷𐦣𐦤𐦡 ⁝ 𐦳𐦣𐦫𐦡 ⁝ 𐦠𐦫𐦢𐦵𐦪𐦬 ⁝ 𐦨𐦷𐦡𐦱 ⁝ 𐦨𐦩𐦢𐦴𐦲𐦡 ⁝ 𐦨𐦲𐦬𐦡𐦦 ⁝ 𐦤𐦡𐦫𐦡𐦳𐦡 ⁝ 𐦳𐦤𐦢𐦴𐦮𐦬"
+    }
+  }
+}

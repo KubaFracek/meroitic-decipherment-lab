@@ -1,0 +1,701 @@
+{
+  "experiment": "exp03_egyptian_loanword_calibration",
+  "seed": 20261215,
+  "loo_calibration": {
+    "n_confirmed_loanwords": 20,
+    "loo_roc_auc": 0.9727,
+    "loo_mrr": 0.87,
+    "loo_top1_recall": 0.8,
+    "loo_top3_recall": 0.9,
+    "mean_true_similarity": 0.7627,
+    "mean_null_similarity": 0.2542,
+    "perm_p_value": 0.000999,
+    "top_correspondences": [
+      {
+        "meroitic": "s",
+        "egyptian": "s",
+        "count": 8,
+        "pmi": 2.677
+      },
+      {
+        "meroitic": "p",
+        "egyptian": "p",
+        "count": 8,
+        "pmi": 2.677
+      },
+      {
+        "meroitic": "t",
+        "egyptian": "t",
+        "count": 8,
+        "pmi": 2.516
+      },
+      {
+        "meroitic": "m",
+        "egyptian": "m",
+        "count": 5,
+        "pmi": 3.281
+      },
+      {
+        "meroitic": "r",
+        "egyptian": "r",
+        "count": 5,
+        "pmi": 2.799
+      },
+      {
+        "meroitic": "n",
+        "egyptian": "n",
+        "count": 5,
+        "pmi": 2.833
+      },
+      {
+        "meroitic": "w",
+        "egyptian": "w",
+        "count": 2,
+        "pmi": 4.333
+      },
+      {
+        "meroitic": "h",
+        "egyptian": "h",
+        "count": 2,
+        "pmi": 4.333
+      },
+      {
+        "meroitic": "t",
+        "egyptian": "n",
+        "count": 1,
+        "pmi": -0.026
+      },
+      {
+        "meroitic": "l",
+        "egyptian": "r",
+        "count": 1,
+        "pmi": 2.107
+      },
+      {
+        "meroitic": "k",
+        "egyptian": "k",
+        "count": 1,
+        "pmi": 4.222
+      },
+      {
+        "meroitic": "r",
+        "egyptian": "n",
+        "count": 1,
+        "pmi": 0.522
+      },
+      {
+        "meroitic": "q",
+        "egyptian": "k",
+        "count": 1,
+        "pmi": 4.222
+      },
+      {
+        "meroitic": "l",
+        "egyptian": "l",
+        "count": 1,
+        "pmi": 4.222
+      },
+      {
+        "meroitic": "d",
+        "egyptian": "d",
+        "count": 1,
+        "pmi": 4.959
+      },
+      {
+        "meroitic": "b",
+        "egyptian": "b",
+        "count": 1,
+        "pmi": 4.959
+      }
+    ],
+    "per_loanword_loo": [
+      {
+        "meroitic": "pesto",
+        "egyptian": "pasansu",
+        "gloss": "viceroy (Dem. p3-s3-nsw)",
+        "category": "title",
+        "loo_similarity": 0.5972,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "pelmos",
+        "egyptian": "pamermes",
+        "gloss": "general/strategos (Dem. p3-mr-ms)",
+        "category": "title",
+        "loo_similarity": 0.7588,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "perite",
+        "egyptian": "parat",
+        "gloss": "agent/envoy (Dem. p3-rt)",
+        "category": "title",
+        "loo_similarity": 0.9202,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "apote",
+        "egyptian": "waputi",
+        "gloss": "envoy/ambassador (Eg. wpwty)",
+        "category": "title",
+        "loo_similarity": 0.7059,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "ant",
+        "egyptian": "hanter",
+        "gloss": "priest/prophet (Eg. hm-ntr)",
+        "category": "title",
+        "loo_similarity": 0.5,
+        "loo_rank_out_of_20": 2
+      },
+      {
+        "meroitic": "kroro",
+        "egyptian": "kror",
+        "gloss": "high official (Dem. krr)",
+        "category": "title",
+        "loo_similarity": 0.94,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "ssor",
+        "egyptian": "sesnasu",
+        "gloss": "royal scribe (Eg. ss-nsw)",
+        "category": "title",
+        "loo_similarity": 0.3355,
+        "loo_rank_out_of_20": 5
+      },
+      {
+        "meroitic": "teter",
+        "egyptian": "tatar",
+        "gloss": "official/teter (Dem. ttr)",
+        "category": "title",
+        "loo_similarity": 0.9709,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "at",
+        "egyptian": "ta",
+        "gloss": "bread (Eg. t3)",
+        "category": "noun",
+        "loo_similarity": 0.7,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "tewiseti",
+        "egyptian": "tuwisti",
+        "gloss": "adoration/proskynema (Dem. twst)",
+        "category": "noun",
+        "loo_similarity": 0.9349,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "wos",
+        "egyptian": "wusa",
+        "gloss": "Isis (Eg. 3s.t / Copt. Ese)",
+        "category": "deity",
+        "loo_similarity": 0.9188,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "asori",
+        "egyptian": "wasir",
+        "gloss": "Osiris (Eg. Wsjr)",
+        "category": "deity",
+        "loo_similarity": 0.6026,
+        "loo_rank_out_of_20": 2
+      },
+      {
+        "meroitic": "amni",
+        "egyptian": "aman",
+        "gloss": "Amun (Eg. Jmn)",
+        "category": "deity",
+        "loo_similarity": 0.8563,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "mnp",
+        "egyptian": "amanap",
+        "gloss": "Amanap/Amun of Luxor (Jmn-n-Jpt)",
+        "category": "deity",
+        "loo_similarity": 0.85,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "ms",
+        "egyptian": "mas",
+        "gloss": "sun god/birth (Eg. ms / Msh)",
+        "category": "deity",
+        "loo_similarity": 0.9,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "pilqe",
+        "egyptian": "pilak",
+        "gloss": "Philae (Eg. P3-jw-rq)",
+        "category": "place",
+        "loo_similarity": 0.7309,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "npte",
+        "egyptian": "napata",
+        "gloss": "Napata (Eg. Npt)",
+        "category": "place",
+        "loo_similarity": 0.8879,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "pdeme",
+        "egyptian": "pademi",
+        "gloss": "Primis/Qasr Ibrim (Dem. P3-dmj)",
+        "category": "place",
+        "loo_similarity": 0.9434,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "hbhne",
+        "egyptian": "habhen",
+        "gloss": "priestly title (Dem. hb-hn)",
+        "category": "title",
+        "loo_similarity": 0.8589,
+        "loo_rank_out_of_20": 1
+      },
+      {
+        "meroitic": "soreyi",
+        "egyptian": "wasiri",
+        "gloss": "Osiris voc./epithet (Wsjr)",
+        "category": "deity",
+        "loo_similarity": 0.3416,
+        "loo_rank_out_of_20": 5
+      }
+    ],
+    "full_bonus": {
+      "s->s": 0.2141,
+      "p->p": 0.2141,
+      "t->t": 0.2013,
+      "m->m": 0.2625,
+      "r->r": 0.2239,
+      "n->n": 0.2267,
+      "w->w": 0.3467,
+      "h->h": 0.3467
+    }
+  },
+  "blind_screening": {
+    "n_unconfirmed_recurring_screened": 71,
+    "extreme_value_null_dict_size": 500,
+    "control_pool_size": 3991,
+    "n_passing_bh_fdr_005": 14,
+    "passing_candidates": [
+      {
+        "meroitic": "tmot",
+        "raw_piece": "tmot",
+        "kind": "verb",
+        "n_texts": 6,
+        "tla_kellia_id": "tla:d7302",
+        "egyptian_form": "tmṱ",
+        "egyptian_phonetic": "tmt",
+        "calibrated_similarity": 0.925,
+        "null_max500_mean": 0.6857,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "temey2",
+        "raw_piece": "temey (2)",
+        "kind": "noun",
+        "n_texts": 12,
+        "tla_kellia_id": "tla:d9223",
+        "egyptian_form": "tmy",
+        "egyptian_phonetic": "tmy",
+        "calibrated_similarity": 0.88,
+        "null_max500_mean": 0.6927,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "mror",
+        "raw_piece": "mror",
+        "kind": "noun",
+        "n_texts": 4,
+        "tla_kellia_id": "ccl:C2002",
+        "egyptian_form": "ⲙⲣⲣⲉ",
+        "egyptian_phonetic": "mre",
+        "calibrated_similarity": 0.8726,
+        "null_max500_mean": 0.7505,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "axro",
+        "raw_piece": "aḫro",
+        "kind": "noun",
+        "n_texts": 4,
+        "tla_kellia_id": "ccl:C279",
+        "egyptian_form": "ⲁϧⲱⲓⲣⲓ",
+        "egyptian_phonetic": "axoiri",
+        "calibrated_similarity": 0.8633,
+        "null_max500_mean": 0.6366,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "tmne",
+        "raw_piece": "Tmne",
+        "kind": "place name",
+        "n_texts": 5,
+        "tla_kellia_id": "tla:dm6608",
+        "egyptian_form": "Tꜣ-mn",
+        "egyptian_phonetic": "tamn",
+        "calibrated_similarity": 0.85,
+        "null_max500_mean": 0.6387,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "dmkte",
+        "raw_piece": "dmkte",
+        "kind": "verb",
+        "n_texts": 2,
+        "tla_kellia_id": "ccl:C1403",
+        "egyptian_form": "ϫⲉⲙⲕⲁϯ",
+        "egyptian_phonetic": "jemkati",
+        "calibrated_similarity": 0.8208,
+        "null_max500_mean": 0.6669,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "mrxe",
+        "raw_piece": "mrxe",
+        "kind": "noun",
+        "n_texts": 4,
+        "tla_kellia_id": "ccl:C1884",
+        "egyptian_form": "ⲙⲟⲩⲗϧ",
+        "egyptian_phonetic": "moulx",
+        "calibrated_similarity": 0.82,
+        "null_max500_mean": 0.7172,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "mlomrse",
+        "raw_piece": "mlomrse",
+        "kind": "title",
+        "n_texts": 16,
+        "tla_kellia_id": "tla:d2517",
+        "egyptian_form": "mr-mšꜥ",
+        "egyptian_phonetic": "mrmsa",
+        "calibrated_similarity": 0.7639,
+        "null_max500_mean": 0.5491,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "mlekye",
+        "raw_piece": "mlekye",
+        "kind": "title",
+        "n_texts": 2,
+        "tla_kellia_id": "tla:dm614",
+        "egyptian_form": "mr-kꜣ.t",
+        "egyptian_phonetic": "mrkat",
+        "calibrated_similarity": 0.7364,
+        "null_max500_mean": 0.6732,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "dkretri",
+        "raw_piece": "dkretri",
+        "kind": "title",
+        "n_texts": 6,
+        "tla_kellia_id": "tla:dm6094",
+        "egyptian_form": "qrṱr",
+        "egyptian_phonetic": "krtr",
+        "calibrated_similarity": 0.7314,
+        "null_max500_mean": 0.6536,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "atoliteb",
+        "raw_piece": "atoliteb",
+        "kind": "noun",
+        "n_texts": 2,
+        "tla_kellia_id": "ccl:C8109",
+        "egyptian_form": "ⲁⲑⲗⲏⲧⲏⲥ",
+        "egyptian_phonetic": "atletes",
+        "calibrated_similarity": 0.7076,
+        "null_max500_mean": 0.6663,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "smlo",
+        "raw_piece": "smlo",
+        "kind": "title",
+        "n_texts": 2,
+        "tla_kellia_id": "tla:d4975",
+        "egyptian_form": "sꜣ-mr=f",
+        "egyptian_phonetic": "samrf",
+        "calibrated_similarity": 0.6892,
+        "null_max500_mean": 0.6521,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "nxbr",
+        "raw_piece": "nxbr",
+        "kind": "noun",
+        "n_texts": 4,
+        "tla_kellia_id": "tla:dm5290",
+        "egyptian_form": "ꜥnḫ-pr-ꜥꜣ",
+        "egyptian_phonetic": "anhpra",
+        "calibrated_similarity": 0.6704,
+        "null_max500_mean": 0.5858,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "mdemdese",
+        "raw_piece": "mdemdese",
+        "kind": "noun",
+        "n_texts": 3,
+        "tla_kellia_id": "ccl:C2080",
+        "egyptian_form": "ⲙⲟⲉⲓⲧ ⲙⲙⲟⲟϣⲉ",
+        "egyptian_phonetic": "moeitmose",
+        "calibrated_similarity": 0.6266,
+        "null_max500_mean": 0.5542,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      }
+    ],
+    "top_15_overall": [
+      {
+        "meroitic": "tmot",
+        "raw_piece": "tmot",
+        "kind": "verb",
+        "n_texts": 6,
+        "tla_kellia_id": "tla:d7302",
+        "egyptian_form": "tmṱ",
+        "egyptian_phonetic": "tmt",
+        "calibrated_similarity": 0.925,
+        "null_max500_mean": 0.6857,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "temey2",
+        "raw_piece": "temey (2)",
+        "kind": "noun",
+        "n_texts": 12,
+        "tla_kellia_id": "tla:d9223",
+        "egyptian_form": "tmy",
+        "egyptian_phonetic": "tmy",
+        "calibrated_similarity": 0.88,
+        "null_max500_mean": 0.6927,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "mror",
+        "raw_piece": "mror",
+        "kind": "noun",
+        "n_texts": 4,
+        "tla_kellia_id": "ccl:C2002",
+        "egyptian_form": "ⲙⲣⲣⲉ",
+        "egyptian_phonetic": "mre",
+        "calibrated_similarity": 0.8726,
+        "null_max500_mean": 0.7505,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "axro",
+        "raw_piece": "aḫro",
+        "kind": "noun",
+        "n_texts": 4,
+        "tla_kellia_id": "ccl:C279",
+        "egyptian_form": "ⲁϧⲱⲓⲣⲓ",
+        "egyptian_phonetic": "axoiri",
+        "calibrated_similarity": 0.8633,
+        "null_max500_mean": 0.6366,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "tmne",
+        "raw_piece": "Tmne",
+        "kind": "place name",
+        "n_texts": 5,
+        "tla_kellia_id": "tla:dm6608",
+        "egyptian_form": "Tꜣ-mn",
+        "egyptian_phonetic": "tamn",
+        "calibrated_similarity": 0.85,
+        "null_max500_mean": 0.6387,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "dmkte",
+        "raw_piece": "dmkte",
+        "kind": "verb",
+        "n_texts": 2,
+        "tla_kellia_id": "ccl:C1403",
+        "egyptian_form": "ϫⲉⲙⲕⲁϯ",
+        "egyptian_phonetic": "jemkati",
+        "calibrated_similarity": 0.8208,
+        "null_max500_mean": 0.6669,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "mrxe",
+        "raw_piece": "mrxe",
+        "kind": "noun",
+        "n_texts": 4,
+        "tla_kellia_id": "ccl:C1884",
+        "egyptian_form": "ⲙⲟⲩⲗϧ",
+        "egyptian_phonetic": "moulx",
+        "calibrated_similarity": 0.82,
+        "null_max500_mean": 0.7172,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "mlomrse",
+        "raw_piece": "mlomrse",
+        "kind": "title",
+        "n_texts": 16,
+        "tla_kellia_id": "tla:d2517",
+        "egyptian_form": "mr-mšꜥ",
+        "egyptian_phonetic": "mrmsa",
+        "calibrated_similarity": 0.7639,
+        "null_max500_mean": 0.5491,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "mlekye",
+        "raw_piece": "mlekye",
+        "kind": "title",
+        "n_texts": 2,
+        "tla_kellia_id": "tla:dm614",
+        "egyptian_form": "mr-kꜣ.t",
+        "egyptian_phonetic": "mrkat",
+        "calibrated_similarity": 0.7364,
+        "null_max500_mean": 0.6732,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "dkretri",
+        "raw_piece": "dkretri",
+        "kind": "title",
+        "n_texts": 6,
+        "tla_kellia_id": "tla:dm6094",
+        "egyptian_form": "qrṱr",
+        "egyptian_phonetic": "krtr",
+        "calibrated_similarity": 0.7314,
+        "null_max500_mean": 0.6536,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "atoliteb",
+        "raw_piece": "atoliteb",
+        "kind": "noun",
+        "n_texts": 2,
+        "tla_kellia_id": "ccl:C8109",
+        "egyptian_form": "ⲁⲑⲗⲏⲧⲏⲥ",
+        "egyptian_phonetic": "atletes",
+        "calibrated_similarity": 0.7076,
+        "null_max500_mean": 0.6663,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "smlo",
+        "raw_piece": "smlo",
+        "kind": "title",
+        "n_texts": 2,
+        "tla_kellia_id": "tla:d4975",
+        "egyptian_form": "sꜣ-mr=f",
+        "egyptian_phonetic": "samrf",
+        "calibrated_similarity": 0.6892,
+        "null_max500_mean": 0.6521,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "nxbr",
+        "raw_piece": "nxbr",
+        "kind": "noun",
+        "n_texts": 4,
+        "tla_kellia_id": "tla:dm5290",
+        "egyptian_form": "ꜥnḫ-pr-ꜥꜣ",
+        "egyptian_phonetic": "anhpra",
+        "calibrated_similarity": 0.6704,
+        "null_max500_mean": 0.5858,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "mdemdese",
+        "raw_piece": "mdemdese",
+        "kind": "noun",
+        "n_texts": 3,
+        "tla_kellia_id": "ccl:C2080",
+        "egyptian_form": "ⲙⲟⲉⲓⲧ ⲙⲙⲟⲟϣⲉ",
+        "egyptian_phonetic": "moeitmose",
+        "calibrated_similarity": 0.6266,
+        "null_max500_mean": 0.5542,
+        "perm_p_value": 0.000999,
+        "bh_q_value": 0.005066,
+        "passes_bh_fdr_005": true
+      },
+      {
+        "meroitic": "terekete",
+        "raw_piece": "terekete",
+        "kind": "place name",
+        "n_texts": 2,
+        "tla_kellia_id": "tla:dm7311",
+        "egyptian_form": "Tꜣ-ꜥrkṱ",
+        "egyptian_phonetic": "tarkt",
+        "calibrated_similarity": 0.8784,
+        "null_max500_mean": 0.8674,
+        "perm_p_value": 0.616384,
+        "bh_q_value": 1.0,
+        "passes_bh_fdr_005": false
+      }
+    ],
+    "note": "Strict extreme-value calibration: each pre-selected TLA Demotic / KELLIA Coptic match is tested against 1,000 max-of-500 searches in unrelated Basque+Finnish control lexicons + BH-FDR (q < 0.05)."
+  }
+}

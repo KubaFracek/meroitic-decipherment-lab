@@ -1,0 +1,1475 @@
+{
+  "experiment": "exp05_royal_stelae_frontier",
+  "seed": 20261215,
+  "target_stelae": [
+    "REM 1003",
+    "REM 1044",
+    "REM 0094"
+  ],
+  "stela_coverage_breakdown": {
+    "REM 1003": {
+      "n_clean_tokens": 340,
+      "confirmed_lexicon_token_share": 0.2794,
+      "morphologically_parsed_unknown_share": 0.6324,
+      "unresolved_bare_unknown_share": 0.0882
+    },
+    "REM 1044": {
+      "n_clean_tokens": 722,
+      "confirmed_lexicon_token_share": 0.2729,
+      "morphologically_parsed_unknown_share": 0.428,
+      "unresolved_bare_unknown_share": 0.2992
+    },
+    "REM 0094": {
+      "n_clean_tokens": 226,
+      "confirmed_lexicon_token_share": 0.1991,
+      "morphologically_parsed_unknown_share": 0.6903,
+      "unresolved_bare_unknown_share": 0.1106
+    }
+  },
+  "top30_profile_distribution": {
+    "verbal_predicate_candidate": 4,
+    "bare_nominal_or_verbal_root_unresolved": 12,
+    "royal_epithet_or_anthroponym_slot": 3,
+    "title_or_epithet_nominal": 1,
+    "toponym_or_locative_candidate": 6,
+    "short_particle_or_root_unresolved": 2,
+    "nominal_object_or_modifier": 2
+  },
+  "top30_unknown_royal_stems": [
+    {
+      "rank": 1,
+      "stem_canonical": "seb",
+      "stem_scholarly": "seb",
+      "unicode_cursive": "𐦱𐦦",
+      "total_freq_in_3_stelae": 25,
+      "stelae_distribution": {
+        "REM 1003": 16,
+        "REM 1044": 9
+      },
+      "n_stelae": 2,
+      "attested_surface_forms": [
+        "seb (21)",
+        "sebwi (2)",
+        "seblxe (1)",
+        "seblx (1)"
+      ],
+      "observed_suffixes": {
+        "<bare>": 21,
+        "l": 2,
+        "x": 2,
+        "w": 2,
+        "i": 2
+      },
+      "mean_segment_position": 0.511,
+      "top_left_neighbors": [
+        "enoqe",
+        "seb",
+        "irxxi"
+      ],
+      "top_right_neighbors": [
+        "qoleb",
+        "krteli",
+        "meke"
+      ],
+      "grammatical_profile": "verbal_predicate_candidate",
+      "profile_evidence": [
+        "verbal/copular suffix share=0.00"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 2,
+      "stem_canonical": "xrp",
+      "stem_scholarly": "ḫrp",
+      "unicode_cursive": "𐦭𐦫𐦧",
+      "total_freq_in_3_stelae": 11,
+      "stelae_distribution": {
+        "REM 1003": 10,
+        "REM 1044": 1
+      },
+      "n_stelae": 2,
+      "attested_surface_forms": [
+        "xrpxel (3)",
+        "xrpxlke (3)",
+        "xrpx (2)",
+        "xrpxelw (1)",
+        "xrpxl (1)"
+      ],
+      "observed_suffixes": {
+        "x": 11,
+        "l": 7,
+        "e": 4,
+        "ke": 3,
+        "lw": 1
+      },
+      "mean_segment_position": 0.398,
+      "top_left_neighbors": [
+        "qor",
+        "tmot",
+        "wlbrte"
+      ],
+      "top_right_neighbors": [
+        "qes",
+        "swido",
+        "axrosel"
+      ],
+      "grammatical_profile": "bare_nominal_or_verbal_root_unresolved",
+      "profile_evidence": [
+        "bare share=0.00, mean segment pos=0.40"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 3,
+      "stem_canonical": "wse",
+      "stem_scholarly": "wse",
+      "unicode_cursive": "𐦥𐦱",
+      "total_freq_in_3_stelae": 9,
+      "stelae_distribution": {
+        "REM 1003": 2,
+        "REM 1044": 1,
+        "REM 0094": 6
+      },
+      "n_stelae": 3,
+      "attested_surface_forms": [
+        "wse (7)",
+        "wsel (2)"
+      ],
+      "observed_suffixes": {
+        "<bare>": 7,
+        "l": 2
+      },
+      "mean_segment_position": 0.606,
+      "top_left_neighbors": [
+        "mtr",
+        "xrpxe",
+        "adb"
+      ],
+      "top_right_neighbors": [
+        "tkt",
+        "qore",
+        "li"
+      ],
+      "grammatical_profile": "royal_epithet_or_anthroponym_slot",
+      "profile_evidence": [
+        "collocates with royal title frame"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 4,
+      "stem_canonical": "eqe",
+      "stem_scholarly": "eqe",
+      "unicode_cursive": "𐦡𐦳𐦡",
+      "total_freq_in_3_stelae": 7,
+      "stelae_distribution": {
+        "REM 1003": 2,
+        "REM 1044": 5
+      },
+      "n_stelae": 2,
+      "attested_surface_forms": [
+        "eqelohe (3)",
+        "eqetxne (2)",
+        "eqetxe (1)",
+        "eqetid (1)"
+      ],
+      "observed_suffixes": {
+        "t": 4,
+        "e": 4,
+        "x": 3,
+        "lo": 3,
+        "h": 3
+      },
+      "mean_segment_position": 0.393,
+      "top_left_neighbors": [
+        "nli",
+        "sxe",
+        "pmsen"
+      ],
+      "top_right_neighbors": [
+        "lh",
+        "ant",
+        "pqrili"
+      ],
+      "grammatical_profile": "royal_epithet_or_anthroponym_slot",
+      "profile_evidence": [
+        "collocates with royal title frame"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 5,
+      "stem_canonical": "nete",
+      "stem_scholarly": "nete",
+      "unicode_cursive": "𐦪𐦵",
+      "total_freq_in_3_stelae": 5,
+      "stelae_distribution": {
+        "REM 1003": 1,
+        "REM 1044": 4
+      },
+      "n_stelae": 2,
+      "attested_surface_forms": [
+        "nete (3)",
+        "neteseli (1)",
+        "netese (1)"
+      ],
+      "observed_suffixes": {
+        "<bare>": 3,
+        "se": 2,
+        "li": 1
+      },
+      "mean_segment_position": 0.696,
+      "top_left_neighbors": [
+        "amnp",
+        "se"
+      ],
+      "top_right_neighbors": [
+        "amnp",
+        "mlo",
+        "amnpte"
+      ],
+      "grammatical_profile": "title_or_epithet_nominal",
+      "profile_evidence": [
+        "adjacent to royal title/deity + nominal determiner/genitive"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 6,
+      "stem_canonical": "tep",
+      "stem_scholarly": "tep",
+      "unicode_cursive": "𐦵𐦧",
+      "total_freq_in_3_stelae": 5,
+      "stelae_distribution": {
+        "REM 1044": 2,
+        "REM 0094": 3
+      },
+      "n_stelae": 2,
+      "attested_surface_forms": [
+        "tepke (3)",
+        "tepede (1)",
+        "tepi (1)"
+      ],
+      "observed_suffixes": {
+        "ke": 3,
+        "e": 2,
+        "d": 1,
+        "i": 1
+      },
+      "mean_segment_position": 0.409,
+      "top_left_neighbors": [
+        "1",
+        "10",
+        "aqtoye"
+      ],
+      "top_right_neighbors": [
+        "xtebemeyose",
+        "ttne",
+        "yed"
+      ],
+      "grammatical_profile": "toponym_or_locative_candidate",
+      "profile_evidence": [
+        "locative/ablative (-te/-ke) share=0.43"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 7,
+      "stem_canonical": "qebe",
+      "stem_scholarly": "qebe",
+      "unicode_cursive": "𐦳𐦡𐦦𐦡",
+      "total_freq_in_3_stelae": 4,
+      "stelae_distribution": {
+        "REM 1003": 4
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "qebesewi (3)",
+        "qebeselili (1)"
+      ],
+      "observed_suffixes": {
+        "se": 4,
+        "w": 3,
+        "i": 3,
+        "li": 2
+      },
+      "mean_segment_position": 0.513,
+      "top_left_neighbors": [
+        "emoqe",
+        "yemoqe",
+        "yesebe"
+      ],
+      "top_right_neighbors": [
+        "yerki",
+        "erk",
+        "sbl"
+      ],
+      "grammatical_profile": "verbal_predicate_candidate",
+      "profile_evidence": [
+        "verbal/copular suffix share=0.00"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 8,
+      "stem_canonical": "wte",
+      "stem_scholarly": "wte",
+      "unicode_cursive": "𐦥𐦵",
+      "total_freq_in_3_stelae": 4,
+      "stelae_distribution": {
+        "REM 1003": 2,
+        "REM 1044": 1,
+        "REM 0094": 1
+      },
+      "n_stelae": 3,
+      "attested_surface_forms": [
+        "wtedete (2)",
+        "wte (1)",
+        "wteb (1)"
+      ],
+      "observed_suffixes": {
+        "d": 2,
+        "e": 2,
+        "te": 2,
+        "<bare>": 1,
+        "b": 1
+      },
+      "mean_segment_position": 0.763,
+      "top_left_neighbors": [
+        "qoleb",
+        "plke",
+        "mse"
+      ],
+      "top_right_neighbors": [
+        "mk",
+        "amnpte",
+        "mro"
+      ],
+      "grammatical_profile": "bare_nominal_or_verbal_root_unresolved",
+      "profile_evidence": [
+        "bare share=0.12, mean segment pos=0.76"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 9,
+      "stem_canonical": "ter",
+      "stem_scholarly": "ter",
+      "unicode_cursive": "𐦵𐦫",
+      "total_freq_in_3_stelae": 4,
+      "stelae_distribution": {
+        "REM 1044": 2,
+        "REM 0094": 2
+      },
+      "n_stelae": 2,
+      "attested_surface_forms": [
+        "terite (1)",
+        "tero (1)",
+        "terise (1)",
+        "ter (1)"
+      ],
+      "observed_suffixes": {
+        "i": 2,
+        "te": 1,
+        "o": 1,
+        "se": 1,
+        "<bare>": 1
+      },
+      "mean_segment_position": 0.496,
+      "top_left_neighbors": [
+        "lw",
+        "500",
+        "xrpxeneyi"
+      ],
+      "top_right_neighbors": [
+        "amnpte",
+        "l",
+        "mnpte"
+      ],
+      "grammatical_profile": "bare_nominal_or_verbal_root_unresolved",
+      "profile_evidence": [
+        "bare share=0.17, mean segment pos=0.50"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 10,
+      "stem_canonical": "tene",
+      "stem_scholarly": "tene",
+      "unicode_cursive": "𐦵𐦪",
+      "total_freq_in_3_stelae": 3,
+      "stelae_distribution": {
+        "REM 1003": 3
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "tenekel (3)"
+      ],
+      "observed_suffixes": {
+        "ke": 3,
+        "l": 3
+      },
+      "mean_segment_position": 0.488,
+      "top_left_neighbors": [
+        "artxnoki",
+        "artxnokewi",
+        "mkenowi"
+      ],
+      "top_right_neighbors": [
+        "tewwibxt",
+        "tewwibxe",
+        "tbrke"
+      ],
+      "grammatical_profile": "toponym_or_locative_candidate",
+      "profile_evidence": [
+        "locative/ablative (-te/-ke) share=0.50"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 11,
+      "stem_canonical": "eqese",
+      "stem_scholarly": "eqese",
+      "unicode_cursive": "𐦡𐦳𐦡𐦱",
+      "total_freq_in_3_stelae": 3,
+      "stelae_distribution": {
+        "REM 1003": 2,
+        "REM 1044": 1
+      },
+      "n_stelae": 2,
+      "attested_surface_forms": [
+        "eqesewit (2)",
+        "eqeseror (1)"
+      ],
+      "observed_suffixes": {
+        "w": 2,
+        "i": 2,
+        "t": 2,
+        "r": 2,
+        "o": 1
+      },
+      "mean_segment_position": 0.535,
+      "top_left_neighbors": [
+        "sebwi",
+        "wekid"
+      ],
+      "top_right_neighbors": [
+        "ekte",
+        "asrlitone"
+      ],
+      "grammatical_profile": "bare_nominal_or_verbal_root_unresolved",
+      "profile_evidence": [
+        "bare share=0.00, mean segment pos=0.54"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 12,
+      "stem_canonical": "wwi",
+      "stem_scholarly": "wwi",
+      "unicode_cursive": "𐦥𐦥𐦢",
+      "total_freq_in_3_stelae": 3,
+      "stelae_distribution": {
+        "REM 1003": 3
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "wwikewi (3)"
+      ],
+      "observed_suffixes": {
+        "ke": 3,
+        "w": 3,
+        "i": 3
+      },
+      "mean_segment_position": 0.508,
+      "top_left_neighbors": [
+        "mkde",
+        "3348",
+        "tenekelxe"
+      ],
+      "top_right_neighbors": [
+        "erote",
+        "kdeylk"
+      ],
+      "grammatical_profile": "verbal_predicate_candidate",
+      "profile_evidence": [
+        "verbal/copular suffix share=0.00"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 13,
+      "stem_canonical": "tese",
+      "stem_scholarly": "tese",
+      "unicode_cursive": "𐦵𐦱",
+      "total_freq_in_3_stelae": 3,
+      "stelae_distribution": {
+        "REM 1003": 1,
+        "REM 1044": 2
+      },
+      "n_stelae": 2,
+      "attested_surface_forms": [
+        "tese (2)",
+        "teselke (1)"
+      ],
+      "observed_suffixes": {
+        "<bare>": 2,
+        "l": 1,
+        "ke": 1
+      },
+      "mean_segment_position": 0.5,
+      "top_left_neighbors": [
+        "mno",
+        "amnpte",
+        "ere"
+      ],
+      "top_right_neighbors": [
+        "mno",
+        "lw",
+        "amnp"
+      ],
+      "grammatical_profile": "bare_nominal_or_verbal_root_unresolved",
+      "profile_evidence": [
+        "bare share=0.50, mean segment pos=0.50"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 14,
+      "stem_canonical": "pid",
+      "stem_scholarly": "pid",
+      "unicode_cursive": "𐦧𐦢𐦷",
+      "total_freq_in_3_stelae": 3,
+      "stelae_distribution": {
+        "REM 1003": 3
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "pidelke (3)"
+      ],
+      "observed_suffixes": {
+        "e": 3,
+        "l": 3,
+        "ke": 3
+      },
+      "mean_segment_position": 0.825,
+      "top_left_neighbors": [
+        "wite",
+        "amnpte",
+        "amnp"
+      ],
+      "top_right_neighbors": [
+        "qo",
+        "seb",
+        "qoleb"
+      ],
+      "grammatical_profile": "toponym_or_locative_candidate",
+      "profile_evidence": [
+        "locative/ablative (-te/-ke) share=0.33"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 15,
+      "stem_canonical": "ese",
+      "stem_scholarly": "ese",
+      "unicode_cursive": "𐦡𐦱",
+      "total_freq_in_3_stelae": 3,
+      "stelae_distribution": {
+        "REM 1044": 3
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "esebe (1)",
+        "esetesi (1)",
+        "ese (1)"
+      ],
+      "observed_suffixes": {
+        "b": 1,
+        "e": 1,
+        "te": 1,
+        "si": 1,
+        "<bare>": 1
+      },
+      "mean_segment_position": 0.588,
+      "top_left_neighbors": [
+        "erk",
+        "mni",
+        "l"
+      ],
+      "top_right_neighbors": [
+        "nt",
+        "er",
+        "be"
+      ],
+      "grammatical_profile": "bare_nominal_or_verbal_root_unresolved",
+      "profile_evidence": [
+        "bare share=0.20, mean segment pos=0.59"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 16,
+      "stem_canonical": "lte",
+      "stem_scholarly": "lte",
+      "unicode_cursive": "𐦬𐦵",
+      "total_freq_in_3_stelae": 3,
+      "stelae_distribution": {
+        "REM 1044": 3
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "lte (3)"
+      ],
+      "observed_suffixes": {
+        "<bare>": 3
+      },
+      "mean_segment_position": 0.479,
+      "top_left_neighbors": [
+        "mk",
+        "ndeye"
+      ],
+      "top_right_neighbors": [
+        "ntkte",
+        "wi",
+        "ynkteketo"
+      ],
+      "grammatical_profile": "short_particle_or_root_unresolved",
+      "profile_evidence": [
+        "high-frequency bare short stem"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 17,
+      "stem_canonical": "dse",
+      "stem_scholarly": "dse",
+      "unicode_cursive": "𐦷𐦱",
+      "total_freq_in_3_stelae": 3,
+      "stelae_distribution": {
+        "REM 1044": 3
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "dse (3)"
+      ],
+      "observed_suffixes": {
+        "<bare>": 3
+      },
+      "mean_segment_position": 0.529,
+      "top_left_neighbors": [
+        "krte"
+      ],
+      "top_right_neighbors": [
+        "xrpxe",
+        "l"
+      ],
+      "grammatical_profile": "short_particle_or_root_unresolved",
+      "profile_evidence": [
+        "high-frequency bare short stem"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 18,
+      "stem_canonical": "pes",
+      "stem_scholarly": "pes",
+      "unicode_cursive": "𐦧𐦡𐦯",
+      "total_freq_in_3_stelae": 2,
+      "stelae_distribution": {
+        "REM 1003": 2
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "pestoneyi (1)",
+        "pestili (1)"
+      ],
+      "observed_suffixes": {
+        "to": 1,
+        "ne": 1,
+        "yi": 1,
+        "t": 1,
+        "i": 1
+      },
+      "mean_segment_position": 0.255,
+      "top_left_neighbors": [
+        "pqrneyi",
+        "pqrili"
+      ],
+      "top_right_neighbors": [
+        "pqr",
+        "tbitnidebxe"
+      ],
+      "grammatical_profile": "royal_epithet_or_anthroponym_slot",
+      "profile_evidence": [
+        "collocates with royal title frame"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 19,
+      "stem_canonical": "qep",
+      "stem_scholarly": "qep",
+      "unicode_cursive": "𐦳𐦡𐦧",
+      "total_freq_in_3_stelae": 2,
+      "stelae_distribution": {
+        "REM 1003": 1,
+        "REM 1044": 1
+      },
+      "n_stelae": 2,
+      "attested_surface_forms": [
+        "qeper (2)"
+      ],
+      "observed_suffixes": {
+        "e": 2,
+        "r": 2
+      },
+      "mean_segment_position": 0.334,
+      "top_left_neighbors": [
+        "adxite",
+        "wit"
+      ],
+      "top_right_neighbors": [
+        "abr",
+        "ado"
+      ],
+      "grammatical_profile": "bare_nominal_or_verbal_root_unresolved",
+      "profile_evidence": [
+        "bare share=0.00, mean segment pos=0.33"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 20,
+      "stem_canonical": "aro",
+      "stem_scholarly": "aro",
+      "unicode_cursive": "𐦠𐦫𐦣",
+      "total_freq_in_3_stelae": 2,
+      "stelae_distribution": {
+        "REM 1003": 2
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "arobel (2)"
+      ],
+      "observed_suffixes": {
+        "b": 2,
+        "e": 2,
+        "l": 2
+      },
+      "mean_segment_position": 0.443,
+      "top_left_neighbors": [
+        "yedk",
+        "nkto"
+      ],
+      "top_right_neighbors": [
+        "skte",
+        "abrsel"
+      ],
+      "grammatical_profile": "bare_nominal_or_verbal_root_unresolved",
+      "profile_evidence": [
+        "bare share=0.00, mean segment pos=0.44"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 21,
+      "stem_canonical": "etk",
+      "stem_scholarly": "etk",
+      "unicode_cursive": "𐦡𐦴𐦲",
+      "total_freq_in_3_stelae": 2,
+      "stelae_distribution": {
+        "REM 1003": 2
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "etkbxi (1)",
+        "etkbxt (1)"
+      ],
+      "observed_suffixes": {
+        "b": 2,
+        "x": 2,
+        "i": 1,
+        "t": 1
+      },
+      "mean_segment_position": 0.896,
+      "top_left_neighbors": [
+        "awete",
+        "qorteb"
+      ],
+      "top_right_neighbors": [
+        "arkedni",
+        "xrpxe"
+      ],
+      "grammatical_profile": "bare_nominal_or_verbal_root_unresolved",
+      "profile_evidence": [
+        "bare share=0.00, mean segment pos=0.90"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 22,
+      "stem_canonical": "ale",
+      "stem_scholarly": "ale",
+      "unicode_cursive": "𐦠𐦬𐦡",
+      "total_freq_in_3_stelae": 2,
+      "stelae_distribution": {
+        "REM 1003": 1,
+        "REM 1044": 1
+      },
+      "n_stelae": 2,
+      "attested_surface_forms": [
+        "aleqese (2)"
+      ],
+      "observed_suffixes": {
+        "q": 2,
+        "e": 2,
+        "se": 2
+      },
+      "mean_segment_position": 0.094,
+      "top_left_neighbors": [
+        "mlewselke",
+        "tneyidamani"
+      ],
+      "top_right_neighbors": [
+        "wi",
+        "iblp"
+      ],
+      "grammatical_profile": "bare_nominal_or_verbal_root_unresolved",
+      "profile_evidence": [
+        "bare share=0.00, mean segment pos=0.09"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 23,
+      "stem_canonical": "medew",
+      "stem_scholarly": "medew",
+      "unicode_cursive": "𐦨𐦡𐦷𐦡𐦥",
+      "total_freq_in_3_stelae": 2,
+      "stelae_distribution": {
+        "REM 1003": 2
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "medewitel (1)",
+        "medewiteli (1)"
+      ],
+      "observed_suffixes": {
+        "i": 2,
+        "te": 2,
+        "l": 1,
+        "li": 1
+      },
+      "mean_segment_position": 0.625,
+      "top_left_neighbors": [
+        "eqepi",
+        "sbl"
+      ],
+      "top_right_neighbors": [
+        "ayoh",
+        "qor"
+      ],
+      "grammatical_profile": "toponym_or_locative_candidate",
+      "profile_evidence": [
+        "locative/ablative (-te/-ke) share=0.33"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 24,
+      "stem_canonical": "tewwi",
+      "stem_scholarly": "tewwi",
+      "unicode_cursive": "𐦵𐦥𐦥𐦢",
+      "total_freq_in_3_stelae": 2,
+      "stelae_distribution": {
+        "REM 1003": 2
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "tewwibxt (1)",
+        "tewwibxe (1)"
+      ],
+      "observed_suffixes": {
+        "b": 2,
+        "x": 2,
+        "t": 1,
+        "e": 1
+      },
+      "mean_segment_position": 0.317,
+      "top_left_neighbors": [
+        "tenekel"
+      ],
+      "top_right_neighbors": [
+        "seb"
+      ],
+      "grammatical_profile": "verbal_predicate_candidate",
+      "profile_evidence": [
+        "verbal/copular suffix share=0.00"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 25,
+      "stem_canonical": "adble",
+      "stem_scholarly": "adble",
+      "unicode_cursive": "𐦠𐦷𐦦𐦬𐦡",
+      "total_freq_in_3_stelae": 2,
+      "stelae_distribution": {
+        "REM 1003": 2
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "adblelxe (2)"
+      ],
+      "observed_suffixes": {
+        "l": 2,
+        "x": 2,
+        "e": 2
+      },
+      "mean_segment_position": 0.335,
+      "top_left_neighbors": [
+        "meke"
+      ],
+      "top_right_neighbors": [
+        "enoqe"
+      ],
+      "grammatical_profile": "bare_nominal_or_verbal_root_unresolved",
+      "profile_evidence": [
+        "bare share=0.00, mean segment pos=0.34"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 26,
+      "stem_canonical": "sqte",
+      "stem_scholarly": "sqte",
+      "unicode_cursive": "𐦯𐦳𐦵",
+      "total_freq_in_3_stelae": 2,
+      "stelae_distribution": {
+        "REM 1003": 2
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "sqteseneli (2)"
+      ],
+      "observed_suffixes": {
+        "se": 2,
+        "ne": 2,
+        "li": 2
+      },
+      "mean_segment_position": 0.36,
+      "top_left_neighbors": [
+        "mdeybeli",
+        "mteybeli"
+      ],
+      "top_right_neighbors": [
+        "adblelx"
+      ],
+      "grammatical_profile": "nominal_object_or_modifier",
+      "profile_evidence": [
+        "nominal (-l/-li/-leb/-se) share=0.67"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 27,
+      "stem_canonical": "eno",
+      "stem_scholarly": "eno",
+      "unicode_cursive": "𐦡𐦩𐦣",
+      "total_freq_in_3_stelae": 2,
+      "stelae_distribution": {
+        "REM 1003": 2
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "enowilo (1)",
+        "enowite (1)"
+      ],
+      "observed_suffixes": {
+        "w": 2,
+        "i": 2,
+        "lo": 1,
+        "te": 1
+      },
+      "mean_segment_position": 0.402,
+      "top_left_neighbors": [
+        "seblxe",
+        "seblx"
+      ],
+      "top_right_neighbors": [
+        "wlbrte"
+      ],
+      "grammatical_profile": "bare_nominal_or_verbal_root_unresolved",
+      "profile_evidence": [
+        "bare share=0.00, mean segment pos=0.40"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 28,
+      "stem_canonical": "wliki",
+      "stem_scholarly": "wliki",
+      "unicode_cursive": "𐦥𐦬𐦢𐦲𐦢",
+      "total_freq_in_3_stelae": 2,
+      "stelae_distribution": {
+        "REM 1003": 2
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "wlikidbte (2)"
+      ],
+      "observed_suffixes": {
+        "d": 2,
+        "b": 2,
+        "te": 2
+      },
+      "mean_segment_position": 0.643,
+      "top_left_neighbors": [
+        "tinneke",
+        "tinnki"
+      ],
+      "top_right_neighbors": [
+        "asente"
+      ],
+      "grammatical_profile": "toponym_or_locative_candidate",
+      "profile_evidence": [
+        "locative/ablative (-te/-ke) share=0.33"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 29,
+      "stem_canonical": "ase",
+      "stem_scholarly": "ase",
+      "unicode_cursive": "𐦠𐦱",
+      "total_freq_in_3_stelae": 2,
+      "stelae_distribution": {
+        "REM 1003": 2
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "asente (2)"
+      ],
+      "observed_suffixes": {
+        "n": 2,
+        "te": 2
+      },
+      "mean_segment_position": 0.649,
+      "top_left_neighbors": [
+        "wlikidbte"
+      ],
+      "top_right_neighbors": [
+        "qerliselw"
+      ],
+      "grammatical_profile": "toponym_or_locative_candidate",
+      "profile_evidence": [
+        "locative/ablative (-te/-ke) share=0.50"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    },
+    {
+      "rank": 30,
+      "stem_canonical": "qer",
+      "stem_scholarly": "qer",
+      "unicode_cursive": "𐦳𐦡𐦫",
+      "total_freq_in_3_stelae": 2,
+      "stelae_distribution": {
+        "REM 1003": 2
+      },
+      "n_stelae": 1,
+      "attested_surface_forms": [
+        "qerliselw (2)"
+      ],
+      "observed_suffixes": {
+        "li": 2,
+        "se": 2,
+        "lw": 2
+      },
+      "mean_segment_position": 0.655,
+      "top_left_neighbors": [
+        "asente"
+      ],
+      "top_right_neighbors": [
+        "asr"
+      ],
+      "grammatical_profile": "nominal_object_or_modifier",
+      "profile_evidence": [
+        "nominal (-l/-li/-leb/-se) share=0.67"
+      ],
+      "egyptian_bh_fdr_candidate": null,
+      "nes_blind_cognate_status": "NULL (0 unanchored NES blind cognates passed EXP04 global control gate)",
+      "semantic_gloss": "[?]"
+    }
+  ],
+  "scaling_laws": {
+    "full_corpus_surface": {
+      "heaps": {
+        "n_tokens": 7068,
+        "n_types": 2959,
+        "K": 2.2192,
+        "beta": 0.8141,
+        "r2": 0.9995,
+        "curve_points": [
+          [
+            176,
+            140.8
+          ],
+          [
+            882,
+            561.1
+          ],
+          [
+            1589,
+            911.2
+          ],
+          [
+            2296,
+            1228.1
+          ],
+          [
+            3003,
+            1518.7
+          ],
+          [
+            3710,
+            1799.4
+          ],
+          [
+            4417,
+            2057.2
+          ],
+          [
+            5124,
+            2308.9
+          ],
+          [
+            5830,
+            2557.8
+          ],
+          [
+            6537,
+            2791.3
+          ]
+        ]
+      },
+      "zipf": {
+        "n_types": 2959,
+        "alpha": 0.6418,
+        "r2": 0.8685,
+        "hapax_count": 2247,
+        "hapax_ratio": 0.7594,
+        "dis_legomena_count": 333,
+        "recurring_3plus_types": 379,
+        "recurring_3plus_type_ratio": 0.1281,
+        "recurring_3plus_token_share": 0.5879
+      }
+    },
+    "full_corpus_exp01_stems": {
+      "heaps": {
+        "n_tokens": 7068,
+        "n_types": 1256,
+        "K": 4.6239,
+        "beta": 0.6339,
+        "r2": 0.999,
+        "curve_points": [
+          [
+            176,
+            113.7
+          ],
+          [
+            882,
+            347.2
+          ],
+          [
+            1589,
+            505.2
+          ],
+          [
+            2296,
+            634.0
+          ],
+          [
+            3003,
+            747.4
+          ],
+          [
+            3710,
+            849.0
+          ],
+          [
+            4417,
+            940.9
+          ],
+          [
+            5124,
+            1028.6
+          ],
+          [
+            5830,
+            1114.7
+          ],
+          [
+            6537,
+            1197.2
+          ]
+        ]
+      },
+      "zipf": {
+        "n_types": 1256,
+        "alpha": 1.0603,
+        "r2": 0.9474,
+        "hapax_count": 759,
+        "hapax_ratio": 0.6043,
+        "dis_legomena_count": 146,
+        "recurring_3plus_types": 351,
+        "recurring_3plus_type_ratio": 0.2795,
+        "recurring_3plus_token_share": 0.8513
+      }
+    },
+    "funerary_surface": {
+      "heaps": {
+        "n_tokens": 4340,
+        "n_types": 1667,
+        "K": 1.9212,
+        "beta": 0.809,
+        "r2": 0.9998,
+        "curve_points": [
+          [
+            108,
+            81.7
+          ],
+          [
+            542,
+            316.9
+          ],
+          [
+            976,
+            508.4
+          ],
+          [
+            1410,
+            681.8
+          ],
+          [
+            1844,
+            848.6
+          ],
+          [
+            2278,
+            1003.2
+          ],
+          [
+            2712,
+            1150.7
+          ],
+          [
+            3146,
+            1294.0
+          ],
+          [
+            3580,
+            1432.5
+          ],
+          [
+            4014,
+            1567.7
+          ]
+        ]
+      },
+      "zipf": {
+        "n_types": 1667,
+        "alpha": 0.6571,
+        "r2": 0.8389,
+        "hapax_count": 1315,
+        "hapax_ratio": 0.7888,
+        "dis_legomena_count": 142,
+        "recurring_3plus_types": 210,
+        "recurring_3plus_type_ratio": 0.126,
+        "recurring_3plus_token_share": 0.6316
+      }
+    },
+    "royal_3stelae_surface": {
+      "heaps": {
+        "n_tokens": 1288,
+        "n_types": 738,
+        "K": 1.8236,
+        "beta": 0.8435,
+        "r2": 0.9983,
+        "curve_points": [
+          [
+            32,
+            30.3
+          ],
+          [
+            160,
+            134.9
+          ],
+          [
+            289,
+            225.6
+          ],
+          [
+            418,
+            305.9
+          ],
+          [
+            547,
+            380.2
+          ],
+          [
+            676,
+            449.1
+          ],
+          [
+            804,
+            514.1
+          ],
+          [
+            933,
+            576.8
+          ],
+          [
+            1062,
+            637.0
+          ],
+          [
+            1191,
+            695.5
+          ]
+        ]
+      },
+      "zipf": {
+        "n_types": 738,
+        "alpha": 0.5432,
+        "r2": 0.8952,
+        "hapax_count": 532,
+        "hapax_ratio": 0.7209,
+        "dis_legomena_count": 115,
+        "recurring_3plus_types": 91,
+        "recurring_3plus_type_ratio": 0.1233,
+        "recurring_3plus_token_share": 0.4084
+      }
+    },
+    "royal_3stelae_exp01_stems": {
+      "heaps": {
+        "n_tokens": 1288,
+        "n_types": 393,
+        "K": 3.4627,
+        "beta": 0.6684,
+        "r2": 0.9929,
+        "curve_points": [
+          [
+            32,
+            28.8
+          ],
+          [
+            160,
+            107.9
+          ],
+          [
+            289,
+            161.4
+          ],
+          [
+            418,
+            205.0
+          ],
+          [
+            547,
+            241.6
+          ],
+          [
+            676,
+            272.9
+          ],
+          [
+            804,
+            302.2
+          ],
+          [
+            933,
+            329.4
+          ],
+          [
+            1062,
+            352.6
+          ],
+          [
+            1191,
+            374.9
+          ]
+        ]
+      },
+      "zipf": {
+        "n_types": 393,
+        "alpha": 0.8742,
+        "r2": 0.9453,
+        "hapax_count": 207,
+        "hapax_ratio": 0.5267,
+        "dis_legomena_count": 66,
+        "recurring_3plus_types": 120,
+        "recurring_3plus_type_ratio": 0.3053,
+        "recurring_3plus_token_share": 0.7368
+      }
+    }
+  }
+}

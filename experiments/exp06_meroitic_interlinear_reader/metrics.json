@@ -1,0 +1,168 @@
+{
+  "experiment": "exp06_meroitic_interlinear_reader",
+  "benchmark_editions": [
+    {
+      "id": "REM 0217",
+      "label": "Benchmark Funerary Epitaph (Karanog, explore_train)",
+      "site": "Karanog",
+      "genre": "funerary",
+      "excerpt_tokens": 41,
+      "standard_tier_counts": {
+        "Tier A": 19,
+        "Tier C": 18,
+        "Tier D": 3,
+        "Tier B": 1
+      },
+      "strict_blind_tier_counts": {
+        "Tier A": 19,
+        "Tier C": 19,
+        "Tier D": 3
+      },
+      "full_text_strict_blind_fractions": {
+        "Tier A": 0.4634,
+        "Tier B": 0.0,
+        "Tier C": 0.4634,
+        "Tier D": 0.0732
+      }
+    },
+    {
+      "id": "Sh. 19",
+      "label": "Blind Funerary Epitaph (Unseen Cemetery, blind_test_funerary)",
+      "site": "Shablul",
+      "genre": "funerary",
+      "excerpt_tokens": 29,
+      "standard_tier_counts": {
+        "Tier A": 14,
+        "Tier C": 12,
+        "Tier D": 2,
+        "Tier B": 1
+      },
+      "strict_blind_tier_counts": {
+        "Tier A": 14,
+        "Tier C": 13,
+        "Tier D": 2
+      },
+      "full_text_strict_blind_fractions": {
+        "Tier A": 0.4828,
+        "Tier B": 0.0,
+        "Tier C": 0.4483,
+        "Tier D": 0.069
+      }
+    },
+    {
+      "id": "REM 1003",
+      "label": "Great Stela of Amanirenas & Akinidad (Hamadab, blind_test_royal — opening 50 tokens)",
+      "site": "Hamadab",
+      "genre": "royal_stela",
+      "excerpt_tokens": 50,
+      "standard_tier_counts": {
+        "Tier C": 18,
+        "Tier A": 25,
+        "Tier D": 6,
+        "Tier B": 1
+      },
+      "strict_blind_tier_counts": {
+        "Tier C": 18,
+        "Tier A": 25,
+        "Tier D": 7
+      },
+      "full_text_strict_blind_fractions": {
+        "Tier A": 0.3853,
+        "Tier B": 0.0,
+        "Tier C": 0.4265,
+        "Tier D": 0.1882
+      }
+    },
+    {
+      "id": "REM 1044",
+      "label": "Great Stela of King Taneyidamani (Gebel Barkal, blind_test_royal — opening 50 tokens)",
+      "site": "Gebel Barkal",
+      "genre": "royal_stela",
+      "excerpt_tokens": 50,
+      "standard_tier_counts": {
+        "Tier A": 16,
+        "Tier C": 15,
+        "Tier D": 19
+      },
+      "strict_blind_tier_counts": {
+        "Tier A": 16,
+        "Tier C": 15,
+        "Tier D": 19
+      },
+      "full_text_strict_blind_fractions": {
+        "Tier A": 0.3116,
+        "Tier B": 0.0,
+        "Tier C": 0.3019,
+        "Tier D": 0.3864
+      }
+    },
+    {
+      "id": "REM 0094",
+      "label": "Kalabsha Inscription of King Kharamadoye (Talmis, blind_test_royal — opening 45 tokens)",
+      "site": "Kalabsha",
+      "genre": "royal_stela",
+      "excerpt_tokens": 45,
+      "standard_tier_counts": {
+        "Tier D": 9,
+        "Tier A": 16,
+        "Tier C": 20
+      },
+      "strict_blind_tier_counts": {
+        "Tier D": 9,
+        "Tier A": 16,
+        "Tier C": 20
+      },
+      "full_text_strict_blind_fractions": {
+        "Tier A": 0.2124,
+        "Tier B": 0.0,
+        "Tier C": 0.4912,
+        "Tier D": 0.2965
+      }
+    }
+  ],
+  "split_wide_strict_blind_coverage": {
+    "explore_train": {
+      "n_non_lacuna_tokens": 3974,
+      "tier_fractions_non_lacuna": {
+        "Tier A": 0.4394,
+        "Tier B": 0.0,
+        "Tier C": 0.3787,
+        "Tier D": 0.1819
+      },
+      "tier_counts": {
+        "Tier C": 1505,
+        "Tier D": 970,
+        "Tier A": 1746
+      }
+    },
+    "blind_test_funerary": {
+      "n_non_lacuna_tokens": 1323,
+      "tier_fractions_non_lacuna": {
+        "Tier A": 0.4082,
+        "Tier B": 0.0,
+        "Tier C": 0.356,
+        "Tier D": 0.2358
+      },
+      "tier_counts": {
+        "Tier D": 492,
+        "Tier C": 471,
+        "Tier A": 540
+      }
+    },
+    "blind_test_royal": {
+      "n_non_lacuna_tokens": 1771,
+      "tier_fractions_non_lacuna": {
+        "Tier A": 0.3145,
+        "Tier B": 0.0,
+        "Tier C": 0.3749,
+        "Tier D": 0.3106
+      },
+      "tier_counts": {
+        "Tier A": 557,
+        "Tier C": 664,
+        "Tier D": 643
+      }
+    }
+  },
+  "editions_dir": "experiments\\exp06_meroitic_interlinear_reader\\readable_editions"
+}

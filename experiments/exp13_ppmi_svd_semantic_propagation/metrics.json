@@ -1,0 +1,243 @@
+{
+  "experiment": "exp13_ppmi_svd_semantic_propagation",
+  "seed": 20261215,
+  "vocab_size_freq3plus": 391,
+  "n_labeled_confirmed_lemmas": 52,
+  "loo_macro_roc_auc": 0.6564,
+  "loo_top1_accuracy": 0.3654,
+  "null_top1_accuracy": 0.1605,
+  "loo_accuracy_perm_p": 0.000999,
+  "per_semantic_field_loo": {
+    "deity": {
+      "n_lemmas": 6,
+      "loo_roc_auc": 0.4457,
+      "null_mean_auc": 0.4977,
+      "perm_p": 0.656344,
+      "bh_q": 0.656344,
+      "passes_bh_fdr_005": false
+    },
+    "kinship": {
+      "n_lemmas": 7,
+      "loo_roc_auc": 0.8508,
+      "null_mean_auc": 0.4891,
+      "perm_p": 0.001998,
+      "bh_q": 0.005994,
+      "passes_bh_fdr_005": true
+    },
+    "noun_adj": {
+      "n_lemmas": 17,
+      "loo_roc_auc": 0.4824,
+      "null_mean_auc": 0.5042,
+      "perm_p": 0.603397,
+      "bh_q": 0.656344,
+      "passes_bh_fdr_005": false
+    },
+    "place": {
+      "n_lemmas": 7,
+      "loo_roc_auc": 0.4762,
+      "null_mean_auc": 0.4964,
+      "perm_p": 0.565435,
+      "bh_q": 0.656344,
+      "passes_bh_fdr_005": false
+    },
+    "title": {
+      "n_lemmas": 10,
+      "loo_roc_auc": 0.9048,
+      "null_mean_auc": 0.5013,
+      "perm_p": 0.000999,
+      "bh_q": 0.005994,
+      "passes_bh_fdr_005": true
+    },
+    "verb": {
+      "n_lemmas": 5,
+      "loo_roc_auc": 0.7787,
+      "null_mean_auc": 0.4963,
+      "perm_p": 0.020979,
+      "bh_q": 0.041958,
+      "passes_bh_fdr_005": true
+    }
+  },
+  "p90_cosine_threshold": 0.5835,
+  "propagated_royal_stems": [
+    {
+      "stem": "seb",
+      "royal_freq": 25,
+      "predicted_semantic_field": "noun_adj",
+      "cosine_score": 0.3525,
+      "runner_up_field": "verb",
+      "margin": 0.0967,
+      "above_p90_threshold": false,
+      "nearest_confirmed_lemmas": [
+        "teneke (noun_adj, 0.67)",
+        "adb (noun_adj, 0.41)",
+        "abr (noun_adj, 0.40)",
+        "l (verb, 0.36)"
+      ]
+    },
+    {
+      "stem": "wse",
+      "royal_freq": 9,
+      "predicted_semantic_field": "noun_adj",
+      "cosine_score": 0.1692,
+      "runner_up_field": "title",
+      "margin": 0.009,
+      "above_p90_threshold": false,
+      "nearest_confirmed_lemmas": [
+        "adb (noun_adj, 0.47)",
+        "sem (kinship, 0.39)",
+        "ms (deity, 0.36)",
+        "pwrite (noun_adj, 0.34)"
+      ]
+    },
+    {
+      "stem": "eqe",
+      "royal_freq": 7,
+      "predicted_semantic_field": "place",
+      "cosine_score": 0.3147,
+      "runner_up_field": "noun_adj",
+      "margin": 0.0537,
+      "above_p90_threshold": false,
+      "nearest_confirmed_lemmas": [
+        "adb (noun_adj, 0.43)",
+        "abr (noun_adj, 0.36)",
+        "amni (deity, 0.35)",
+        "qes (place, 0.34)"
+      ]
+    },
+    {
+      "stem": "nete",
+      "royal_freq": 5,
+      "predicted_semantic_field": "place",
+      "cosine_score": 0.1108,
+      "runner_up_field": "kinship",
+      "margin": 0.0237,
+      "above_p90_threshold": false,
+      "nearest_confirmed_lemmas": [
+        "sem (kinship, 0.46)",
+        "amnpte (deity, 0.33)",
+        "are (verb, 0.25)",
+        "mlo (noun_adj, 0.22)"
+      ]
+    },
+    {
+      "stem": "tep",
+      "royal_freq": 5,
+      "predicted_semantic_field": "verb",
+      "cosine_score": 0.3527,
+      "runner_up_field": "noun_adj",
+      "margin": 0.0669,
+      "above_p90_threshold": false,
+      "nearest_confirmed_lemmas": [
+        "mk (noun_adj, 0.56)",
+        "sxi (noun_adj, 0.51)",
+        "pwrite (noun_adj, 0.38)",
+        "tkk (verb, 0.38)"
+      ]
+    },
+    {
+      "stem": "qebe",
+      "royal_freq": 4,
+      "predicted_semantic_field": "title",
+      "cosine_score": 0.4486,
+      "runner_up_field": "kinship",
+      "margin": 0.0914,
+      "above_p90_threshold": false,
+      "nearest_confirmed_lemmas": [
+        "tkk (verb, 0.58)",
+        "apote (title, 0.50)",
+        "peseto (title, 0.49)",
+        "mte (kinship, 0.45)"
+      ]
+    },
+    {
+      "stem": "wte",
+      "royal_freq": 4,
+      "predicted_semantic_field": "noun_adj",
+      "cosine_score": 0.456,
+      "runner_up_field": "verb",
+      "margin": 0.1899,
+      "above_p90_threshold": false,
+      "nearest_confirmed_lemmas": [
+        "asr (noun_adj, 0.68)",
+        "xlbi (noun_adj, 0.46)",
+        "apedemk (deity, 0.39)",
+        "tolkte (place, 0.38)"
+      ]
+    },
+    {
+      "stem": "ter",
+      "royal_freq": 4,
+      "predicted_semantic_field": "noun_adj",
+      "cosine_score": 0.329,
+      "runner_up_field": "place",
+      "margin": 0.0127,
+      "above_p90_threshold": false,
+      "nearest_confirmed_lemmas": [
+        "sye (place, 0.65)",
+        "are (verb, 0.49)",
+        "ar (noun_adj, 0.36)",
+        "sorey (deity, 0.34)"
+      ]
+    },
+    {
+      "stem": "tene",
+      "royal_freq": 3,
+      "predicted_semantic_field": "kinship",
+      "cosine_score": 0.4098,
+      "runner_up_field": "place",
+      "margin": 0.0189,
+      "above_p90_threshold": false,
+      "nearest_confirmed_lemmas": [
+        "akine (place, 0.61)",
+        "peseto (title, 0.56)",
+        "yetmde (kinship, 0.48)",
+        "mte (kinship, 0.38)"
+      ]
+    },
+    {
+      "stem": "tese",
+      "royal_freq": 3,
+      "predicted_semantic_field": "place",
+      "cosine_score": 0.0727,
+      "runner_up_field": "kinship",
+      "margin": 0.0004,
+      "above_p90_threshold": false,
+      "nearest_confirmed_lemmas": [
+        "npte (place, 0.34)",
+        "ar (noun_adj, 0.31)",
+        "sem (kinship, 0.28)",
+        "mk (noun_adj, 0.27)"
+      ]
+    },
+    {
+      "stem": "lte",
+      "royal_freq": 3,
+      "predicted_semantic_field": "verb",
+      "cosine_score": 0.6388,
+      "runner_up_field": "noun_adj",
+      "margin": 0.2386,
+      "above_p90_threshold": true,
+      "nearest_confirmed_lemmas": [
+        "tkk (verb, 0.77)",
+        "mk (noun_adj, 0.60)",
+        "xlbi (noun_adj, 0.48)",
+        "are (verb, 0.48)"
+      ]
+    },
+    {
+      "stem": "dse",
+      "royal_freq": 3,
+      "predicted_semantic_field": "noun_adj",
+      "cosine_score": 0.2946,
+      "runner_up_field": "kinship",
+      "margin": 0.0102,
+      "above_p90_threshold": false,
+      "nearest_confirmed_lemmas": [
+        "sem (kinship, 0.60)",
+        "pwrite (noun_adj, 0.48)",
+        "ms (deity, 0.44)",
+        "adb (noun_adj, 0.41)"
+      ]
+    }
+  ]
+}

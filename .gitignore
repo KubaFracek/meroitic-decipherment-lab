@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+scratch/
+*.pdf
+*.PDF
+!Meroitic_Decipherment_Lab_Monograph_EXP00_EXP32.pdf
+.DS_Store
+Thumbs.db

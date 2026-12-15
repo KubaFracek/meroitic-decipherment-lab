@@ -1,0 +1,1005 @@
+{
+  "experiment": "exp09_pan_nes_multibranch_triangulation",
+  "seed": 20261215,
+  "total_nes_forms": 3124,
+  "n_nes_branches": 10,
+  "pan_nes_consensus": {
+    "family": "Pan-NES 11-Branch Consensus",
+    "n_concepts": 24,
+    "obs_mean": 0.3433,
+    "null_mean": 0.3183,
+    "delta": 0.025,
+    "z_score": 2.206,
+    "concept_roc_auc": 0.5911,
+    "mrr": 0.2497,
+    "top3_recall": 0.3333,
+    "perm_p": 0.022977,
+    "bh_q": 0.045954
+  },
+  "control_3lang_consensus": {
+    "family": "Control 3-Language Family (Basque+Finnish+Swahili)",
+    "n_concepts": 24,
+    "obs_mean": 0.3332,
+    "null_mean": 0.3235,
+    "delta": 0.0097,
+    "z_score": 0.585,
+    "concept_roc_auc": 0.5192,
+    "mrr": 0.1875,
+    "top3_recall": 0.125,
+    "perm_p": 0.280719,
+    "bh_q": 0.280719
+  },
+  "per_branch_breakdown": {
+    "asjp_nara": {
+      "n_forms": 102,
+      "n_concepts": 19,
+      "obs_mean": 0.2885,
+      "null_mean": 0.2863,
+      "delta": 0.0023,
+      "z_score": 0.072,
+      "perm_p": 0.468531,
+      "bh_q": 0.497502,
+      "passes_bh_fdr_005": false
+    },
+    "asjp_nyimang": {
+      "n_forms": 228,
+      "n_concepts": 19,
+      "obs_mean": 0.3291,
+      "null_mean": 0.3303,
+      "delta": -0.0011,
+      "z_score": -0.041,
+      "perm_p": 0.497502,
+      "bh_q": 0.497502,
+      "passes_bh_fdr_005": false
+    },
+    "cnd_brk": {
+      "n_forms": 228,
+      "n_concepts": 22,
+      "obs_mean": 0.3174,
+      "null_mean": 0.3163,
+      "delta": 0.0011,
+      "z_score": 0.055,
+      "perm_p": 0.474525,
+      "bh_q": 0.497502,
+      "passes_bh_fdr_005": false
+    },
+    "cnd_dgl": {
+      "n_forms": 402,
+      "n_concepts": 24,
+      "obs_mean": 0.3778,
+      "null_mean": 0.3356,
+      "delta": 0.0422,
+      "z_score": 2.513,
+      "perm_p": 0.007992,
+      "bh_q": 0.07992,
+      "passes_bh_fdr_005": false
+    },
+    "cnd_fia": {
+      "n_forms": 433,
+      "n_concepts": 24,
+      "obs_mean": 0.3396,
+      "null_mean": 0.3097,
+      "delta": 0.0299,
+      "z_score": 1.957,
+      "perm_p": 0.023976,
+      "bh_q": 0.07992,
+      "passes_bh_fdr_005": false
+    },
+    "cnd_mei": {
+      "n_forms": 387,
+      "n_concepts": 23,
+      "obs_mean": 0.3589,
+      "null_mean": 0.3285,
+      "delta": 0.0304,
+      "z_score": 1.635,
+      "perm_p": 0.060939,
+      "bh_q": 0.121878,
+      "passes_bh_fdr_005": false
+    },
+    "cnd_onw": {
+      "n_forms": 482,
+      "n_concepts": 24,
+      "obs_mean": 0.3231,
+      "null_mean": 0.3217,
+      "delta": 0.0013,
+      "z_score": 0.095,
+      "perm_p": 0.444555,
+      "bh_q": 0.497502,
+      "passes_bh_fdr_005": false
+    },
+    "cnd_pkn": {
+      "n_forms": 256,
+      "n_concepts": 22,
+      "obs_mean": 0.3451,
+      "null_mean": 0.3192,
+      "delta": 0.0259,
+      "z_score": 1.17,
+      "perm_p": 0.124875,
+      "bh_q": 0.208125,
+      "passes_bh_fdr_005": false
+    },
+    "cnd_pnu": {
+      "n_forms": 213,
+      "n_concepts": 22,
+      "obs_mean": 0.3567,
+      "null_mean": 0.3172,
+      "delta": 0.0395,
+      "z_score": 2.343,
+      "perm_p": 0.015984,
+      "bh_q": 0.07992,
+      "passes_bh_fdr_005": false
+    },
+    "cnd_xnz": {
+      "n_forms": 393,
+      "n_concepts": 23,
+      "obs_mean": 0.3483,
+      "null_mean": 0.3125,
+      "delta": 0.0358,
+      "z_score": 1.98,
+      "perm_p": 0.032967,
+      "bh_q": 0.082418,
+      "passes_bh_fdr_005": false
+    }
+  },
+  "concept_dossiers": [
+    {
+      "meroitic": "t",
+      "concept": "give",
+      "pan_nes_consensus_sim": 0.4287,
+      "control_3lang_sim": 0.6446,
+      "pan_nes_rank_out_of_24": 1,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 9,
+      "top_branch_witnesses": {
+        "cnd_pkn": {
+          "best_form": "ti",
+          "sim": 0.921,
+          "mean_sim": 0.411
+        },
+        "cnd_mei": {
+          "best_form": "téèm!",
+          "sim": 0.543,
+          "mean_sim": 0.404
+        },
+        "asjp_nyimang": {
+          "best_form": "teg",
+          "sim": 0.543,
+          "mean_sim": 0.481
+        },
+        "cnd_dgl": {
+          "best_form": "tír",
+          "sim": 0.522,
+          "mean_sim": 0.495
+        },
+        "cnd_brk": {
+          "best_form": "tèni",
+          "sim": 0.522,
+          "mean_sim": 0.515
+        }
+      }
+    },
+    {
+      "meroitic": "mhe",
+      "concept": "many/much",
+      "pan_nes_consensus_sim": 0.3274,
+      "control_3lang_sim": 0.1804,
+      "pan_nes_rank_out_of_24": 1,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 2,
+      "top_branch_witnesses": {
+        "cnd_dgl": {
+          "best_form": "jáŋgi",
+          "sim": 0.516,
+          "mean_sim": 0.516
+        },
+        "asjp_nara": {
+          "best_form": "musak",
+          "sim": 0.498,
+          "mean_sim": 0.434
+        },
+        "cnd_fia": {
+          "best_form": "midd",
+          "sim": 0.43,
+          "mean_sim": 0.292
+        },
+        "asjp_nyimang": {
+          "best_form": "anuai",
+          "sim": 0.42,
+          "mean_sim": 0.212
+        },
+        "cnd_onw": {
+          "best_form": "dig",
+          "sim": 0.389,
+          "mean_sim": 0.245
+        }
+      }
+    },
+    {
+      "meroitic": "qore",
+      "concept": "king/ruler",
+      "pan_nes_consensus_sim": 0.5201,
+      "control_3lang_sim": 0.3221,
+      "pan_nes_rank_out_of_24": 2,
+      "n_attesting_branches": 4,
+      "n_strong_branches_ge045": 4,
+      "top_branch_witnesses": {
+        "cnd_dgl": {
+          "best_form": "ór",
+          "sim": 0.553,
+          "mean_sim": 0.542
+        },
+        "cnd_xnz": {
+          "best_form": "or",
+          "sim": 0.553,
+          "mean_sim": 0.553
+        },
+        "cnd_onw": {
+          "best_form": "ourou",
+          "sim": 0.521,
+          "mean_sim": 0.466
+        },
+        "cnd_fia": {
+          "best_form": "uru",
+          "sim": 0.519,
+          "mean_sim": 0.519
+        }
+      }
+    },
+    {
+      "meroitic": "abr",
+      "concept": "man",
+      "pan_nes_consensus_sim": 0.4783,
+      "control_3lang_sim": 0.3013,
+      "pan_nes_rank_out_of_24": 2,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 9,
+      "top_branch_witnesses": {
+        "cnd_pkn": {
+          "best_form": "gor",
+          "sim": 0.811,
+          "mean_sim": 0.46
+        },
+        "cnd_mei": {
+          "best_form": "kòr",
+          "sim": 0.775,
+          "mean_sim": 0.48
+        },
+        "asjp_nyimang": {
+          "best_form": "kor",
+          "sim": 0.775,
+          "mean_sim": 0.492
+        },
+        "cnd_dgl": {
+          "best_form": "éged",
+          "sim": 0.77,
+          "mean_sim": 0.47
+        },
+        "cnd_pnu": {
+          "best_form": "eged",
+          "sim": 0.77,
+          "mean_sim": 0.589
+        }
+      }
+    },
+    {
+      "meroitic": "terike",
+      "concept": "beget/bear",
+      "pan_nes_consensus_sim": 0.4305,
+      "control_3lang_sim": 0.3578,
+      "pan_nes_rank_out_of_24": 2,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 9,
+      "top_branch_witnesses": {
+        "cnd_dgl": {
+          "best_form": "téeri",
+          "sim": 0.702,
+          "mean_sim": 0.441
+        },
+        "asjp_nara": {
+          "best_form": "terab",
+          "sim": 0.671,
+          "mean_sim": 0.671
+        },
+        "cnd_onw": {
+          "best_form": "arak",
+          "sim": 0.66,
+          "mean_sim": 0.33
+        },
+        "cnd_xnz": {
+          "best_form": "arki",
+          "sim": 0.638,
+          "mean_sim": 0.411
+        },
+        "cnd_pkn": {
+          "best_form": "t̪er",
+          "sim": 0.627,
+          "mean_sim": 0.475
+        }
+      }
+    },
+    {
+      "meroitic": "ato",
+      "concept": "water",
+      "pan_nes_consensus_sim": 0.359,
+      "control_3lang_sim": 0.3248,
+      "pan_nes_rank_out_of_24": 2,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 7,
+      "top_branch_witnesses": {
+        "cnd_pkn": {
+          "best_form": "ot̪i",
+          "sim": 0.851,
+          "mean_sim": 0.533
+        },
+        "cnd_onw": {
+          "best_form": "outti",
+          "sim": 0.822,
+          "mean_sim": 0.426
+        },
+        "cnd_fia": {
+          "best_form": "uti",
+          "sim": 0.788,
+          "mean_sim": 0.401
+        },
+        "cnd_mei": {
+          "best_form": "ə́əd",
+          "sim": 0.695,
+          "mean_sim": 0.461
+        },
+        "cnd_xnz": {
+          "best_form": "essi",
+          "sim": 0.677,
+          "mean_sim": 0.435
+        }
+      }
+    },
+    {
+      "meroitic": "kdi",
+      "concept": "woman",
+      "pan_nes_consensus_sim": 0.4696,
+      "control_3lang_sim": 0.3396,
+      "pan_nes_rank_out_of_24": 3,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 10,
+      "top_branch_witnesses": {
+        "cnd_dgl": {
+          "best_form": "kárri",
+          "sim": 0.918,
+          "mean_sim": 0.565
+        },
+        "cnd_pnu": {
+          "best_form": "karri",
+          "sim": 0.918,
+          "mean_sim": 0.566
+        },
+        "cnd_fia": {
+          "best_form": "kárē",
+          "sim": 0.899,
+          "mean_sim": 0.477
+        },
+        "asjp_nyimang": {
+          "best_form": "kiri",
+          "sim": 0.878,
+          "mean_sim": 0.482
+        },
+        "cnd_mei": {
+          "best_form": "kòr",
+          "sim": 0.776,
+          "mean_sim": 0.553
+        }
+      }
+    },
+    {
+      "meroitic": "to",
+      "concept": "earth/land",
+      "pan_nes_consensus_sim": 0.3752,
+      "control_3lang_sim": 0.2092,
+      "pan_nes_rank_out_of_24": 3,
+      "n_attesting_branches": 9,
+      "n_strong_branches_ge045": 6,
+      "top_branch_witnesses": {
+        "cnd_pkn": {
+          "best_form": "ɔndu",
+          "sim": 0.737,
+          "mean_sim": 0.737
+        },
+        "cnd_mei": {
+          "best_form": "éssí",
+          "sim": 0.62,
+          "mean_sim": 0.62
+        },
+        "cnd_xnz": {
+          "best_form": "ešei, išei",
+          "sim": 0.581,
+          "mean_sim": 0.379
+        },
+        "cnd_dgl": {
+          "best_form": "kútti",
+          "sim": 0.464,
+          "mean_sim": 0.327
+        },
+        "cnd_fia": {
+          "best_form": "aarti",
+          "sim": 0.464,
+          "mean_sim": 0.233
+        }
+      }
+    },
+    {
+      "meroitic": "k",
+      "concept": "bring/go",
+      "pan_nes_consensus_sim": 0.3012,
+      "control_3lang_sim": 0.3262,
+      "pan_nes_rank_out_of_24": 5,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 6,
+      "top_branch_witnesses": {
+        "cnd_fia": {
+          "best_form": "kii",
+          "sim": 0.921,
+          "mean_sim": 0.409
+        },
+        "cnd_onw": {
+          "best_form": "ŋok",
+          "sim": 0.622,
+          "mean_sim": 0.31
+        },
+        "cnd_dgl": {
+          "best_form": "nóg",
+          "sim": 0.545,
+          "mean_sim": 0.342
+        },
+        "cnd_xnz": {
+          "best_form": "nog",
+          "sim": 0.545,
+          "mean_sim": 0.391
+        },
+        "cnd_brk": {
+          "best_form": "kiēn",
+          "sim": 0.522,
+          "mean_sim": 0.351
+        }
+      }
+    },
+    {
+      "meroitic": "lh",
+      "concept": "big/great",
+      "pan_nes_consensus_sim": 0.3159,
+      "control_3lang_sim": 0.1965,
+      "pan_nes_rank_out_of_24": 8,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 6,
+      "top_branch_witnesses": {
+        "cnd_mei": {
+          "best_form": "tə̀ggé",
+          "sim": 0.72,
+          "mean_sim": 0.279
+        },
+        "cnd_fia": {
+          "best_form": "diiki",
+          "sim": 0.715,
+          "mean_sim": 0.438
+        },
+        "cnd_onw": {
+          "best_form": "dig",
+          "sim": 0.696,
+          "mean_sim": 0.398
+        },
+        "cnd_dgl": {
+          "best_form": "dígri",
+          "sim": 0.518,
+          "mean_sim": 0.285
+        },
+        "cnd_xnz": {
+          "best_form": "digrii",
+          "sim": 0.518,
+          "mean_sim": 0.301
+        }
+      }
+    },
+    {
+      "meroitic": "tedxe",
+      "concept": "bear/born",
+      "pan_nes_consensus_sim": 0.3695,
+      "control_3lang_sim": 0.383,
+      "pan_nes_rank_out_of_24": 9,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 7,
+      "top_branch_witnesses": {
+        "cnd_mei": {
+          "best_form": "tòodì",
+          "sim": 0.637,
+          "mean_sim": 0.431
+        },
+        "asjp_nyimang": {
+          "best_form": "tege",
+          "sim": 0.629,
+          "mean_sim": 0.518
+        },
+        "cnd_onw": {
+          "best_form": "arak",
+          "sim": 0.565,
+          "mean_sim": 0.33
+        },
+        "cnd_xnz": {
+          "best_form": "arki",
+          "sim": 0.552,
+          "mean_sim": 0.372
+        },
+        "cnd_dgl": {
+          "best_form": "aríkk",
+          "sim": 0.538,
+          "mean_sim": 0.373
+        }
+      }
+    },
+    {
+      "meroitic": "wide",
+      "concept": "brother",
+      "pan_nes_consensus_sim": 0.3456,
+      "control_3lang_sim": 0.3174,
+      "pan_nes_rank_out_of_24": 9,
+      "n_attesting_branches": 8,
+      "n_strong_branches_ge045": 6,
+      "top_branch_witnesses": {
+        "cnd_fia": {
+          "best_form": "weer",
+          "sim": 0.84,
+          "mean_sim": 0.393
+        },
+        "cnd_pnu": {
+          "best_form": "wer",
+          "sim": 0.84,
+          "mean_sim": 0.385
+        },
+        "cnd_dgl": {
+          "best_form": "áwri",
+          "sim": 0.721,
+          "mean_sim": 0.391
+        },
+        "cnd_mei": {
+          "best_form": "édédí",
+          "sim": 0.547,
+          "mean_sim": 0.321
+        },
+        "cnd_xnz": {
+          "best_form": "míir",
+          "sim": 0.497,
+          "mean_sim": 0.337
+        }
+      }
+    },
+    {
+      "meroitic": "mlo",
+      "concept": "good",
+      "pan_nes_consensus_sim": 0.3376,
+      "control_3lang_sim": 0.2535,
+      "pan_nes_rank_out_of_24": 9,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 6,
+      "top_branch_witnesses": {
+        "cnd_dgl": {
+          "best_form": "milli",
+          "sim": 0.878,
+          "mean_sim": 0.474
+        },
+        "cnd_xnz": {
+          "best_form": "milli",
+          "sim": 0.878,
+          "mean_sim": 0.432
+        },
+        "cnd_onw": {
+          "best_form": "milil",
+          "sim": 0.812,
+          "mean_sim": 0.483
+        },
+        "cnd_mei": {
+          "best_form": "pèelá",
+          "sim": 0.625,
+          "mean_sim": 0.315
+        },
+        "cnd_pnu": {
+          "best_form": "eel / meel",
+          "sim": 0.565,
+          "mean_sim": 0.448
+        }
+      }
+    },
+    {
+      "meroitic": "are",
+      "concept": "take/give",
+      "pan_nes_consensus_sim": 0.3798,
+      "control_3lang_sim": 0.3392,
+      "pan_nes_rank_out_of_24": 13,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 8,
+      "top_branch_witnesses": {
+        "cnd_dgl": {
+          "best_form": "áar",
+          "sim": 0.921,
+          "mean_sim": 0.529
+        },
+        "cnd_fia": {
+          "best_form": "arr",
+          "sim": 0.921,
+          "mean_sim": 0.355
+        },
+        "cnd_pnu": {
+          "best_form": "aar",
+          "sim": 0.921,
+          "mean_sim": 0.412
+        },
+        "cnd_xnz": {
+          "best_form": "áar",
+          "sim": 0.921,
+          "mean_sim": 0.397
+        },
+        "cnd_pkn": {
+          "best_form": "ɛd̪",
+          "sim": 0.741,
+          "mean_sim": 0.456
+        }
+      }
+    },
+    {
+      "meroitic": "tk",
+      "concept": "love/respect",
+      "pan_nes_consensus_sim": 0.3013,
+      "control_3lang_sim": 0.3808,
+      "pan_nes_rank_out_of_24": 13,
+      "n_attesting_branches": 7,
+      "n_strong_branches_ge045": 2,
+      "top_branch_witnesses": {
+        "asjp_nyimang": {
+          "best_form": "tele",
+          "sim": 0.496,
+          "mean_sim": 0.347
+        },
+        "asjp_nara": {
+          "best_form": "esay",
+          "sim": 0.472,
+          "mean_sim": 0.34
+        },
+        "cnd_dgl": {
+          "best_form": "dól",
+          "sim": 0.387,
+          "mean_sim": 0.387
+        },
+        "cnd_fia": {
+          "best_form": "dól",
+          "sim": 0.387,
+          "mean_sim": 0.242
+        },
+        "cnd_pnu": {
+          "best_form": "doll",
+          "sim": 0.387,
+          "mean_sim": 0.275
+        }
+      }
+    },
+    {
+      "meroitic": "ar",
+      "concept": "boy/child",
+      "pan_nes_consensus_sim": 0.3559,
+      "control_3lang_sim": 0.4594,
+      "pan_nes_rank_out_of_24": 15,
+      "n_attesting_branches": 8,
+      "n_strong_branches_ge045": 7,
+      "top_branch_witnesses": {
+        "cnd_fia": {
+          "best_form": "ir",
+          "sim": 0.868,
+          "mean_sim": 0.361
+        },
+        "cnd_pnu": {
+          "best_form": "ir",
+          "sim": 0.868,
+          "mean_sim": 0.374
+        },
+        "cnd_mei": {
+          "best_form": "édédí",
+          "sim": 0.683,
+          "mean_sim": 0.382
+        },
+        "cnd_dgl": {
+          "best_form": "míira",
+          "sim": 0.573,
+          "mean_sim": 0.332
+        },
+        "cnd_xnz": {
+          "best_form": "káru",
+          "sim": 0.536,
+          "mean_sim": 0.362
+        }
+      }
+    },
+    {
+      "meroitic": "dm",
+      "concept": "take/seize",
+      "pan_nes_consensus_sim": 0.3019,
+      "control_3lang_sim": 0.2671,
+      "pan_nes_rank_out_of_24": 15,
+      "n_attesting_branches": 8,
+      "n_strong_branches_ge045": 5,
+      "top_branch_witnesses": {
+        "cnd_fia": {
+          "best_form": "dum",
+          "sim": 0.864,
+          "mean_sim": 0.372
+        },
+        "cnd_pnu": {
+          "best_form": "dumm",
+          "sim": 0.864,
+          "mean_sim": 0.384
+        },
+        "cnd_mei": {
+          "best_form": "àndáhêm",
+          "sim": 0.627,
+          "mean_sim": 0.523
+        },
+        "cnd_onw": {
+          "best_form": "doumm, dimm, domm",
+          "sim": 0.498,
+          "mean_sim": 0.257
+        },
+        "cnd_xnz": {
+          "best_form": "inji, iny, ind",
+          "sim": 0.46,
+          "mean_sim": 0.275
+        }
+      }
+    },
+    {
+      "meroitic": "yer",
+      "concept": "milk/river",
+      "pan_nes_consensus_sim": 0.342,
+      "control_3lang_sim": 0.2617,
+      "pan_nes_rank_out_of_24": 16,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 7,
+      "top_branch_witnesses": {
+        "cnd_fia": {
+          "best_form": "jur",
+          "sim": 0.677,
+          "mean_sim": 0.326
+        },
+        "cnd_dgl": {
+          "best_form": "jurri",
+          "sim": 0.657,
+          "mean_sim": 0.354
+        },
+        "cnd_xnz": {
+          "best_form": "jurri",
+          "sim": 0.657,
+          "mean_sim": 0.324
+        },
+        "cnd_pkn": {
+          "best_form": "ir",
+          "sim": 0.624,
+          "mean_sim": 0.498
+        },
+        "cnd_brk": {
+          "best_form": "eʃʃi",
+          "sim": 0.541,
+          "mean_sim": 0.322
+        }
+      }
+    },
+    {
+      "meroitic": "ste",
+      "concept": "mother",
+      "pan_nes_consensus_sim": 0.2957,
+      "control_3lang_sim": 0.2867,
+      "pan_nes_rank_out_of_24": 17,
+      "n_attesting_branches": 8,
+      "n_strong_branches_ge045": 7,
+      "top_branch_witnesses": {
+        "cnd_brk": {
+          "best_form": "inisitōn",
+          "sim": 0.588,
+          "mean_sim": 0.26
+        },
+        "cnd_dgl": {
+          "best_form": "essi",
+          "sim": 0.541,
+          "mean_sim": 0.338
+        },
+        "cnd_fia": {
+          "best_form": "essi",
+          "sim": 0.541,
+          "mean_sim": 0.273
+        },
+        "cnd_mei": {
+          "best_form": "éeshí",
+          "sim": 0.541,
+          "mean_sim": 0.268
+        },
+        "cnd_xnz": {
+          "best_form": "issi",
+          "sim": 0.525,
+          "mean_sim": 0.366
+        }
+      }
+    },
+    {
+      "meroitic": "sxe",
+      "concept": "small/child",
+      "pan_nes_consensus_sim": 0.209,
+      "control_3lang_sim": 0.4566,
+      "pan_nes_rank_out_of_24": 18,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 2,
+      "top_branch_witnesses": {
+        "cnd_mei": {
+          "best_form": "pèskà",
+          "sim": 0.536,
+          "mean_sim": 0.29
+        },
+        "cnd_dgl": {
+          "best_form": "ássi",
+          "sim": 0.5,
+          "mean_sim": 0.196
+        },
+        "asjp_nara": {
+          "best_form": "sin",
+          "sim": 0.391,
+          "mean_sim": 0.391
+        },
+        "cnd_onw": {
+          "best_form": "ginker",
+          "sim": 0.347,
+          "mean_sim": 0.177
+        },
+        "cnd_brk": {
+          "best_form": "buzona",
+          "sim": 0.28,
+          "mean_sim": 0.28
+        }
+      }
+    },
+    {
+      "meroitic": "mk",
+      "concept": "god",
+      "pan_nes_consensus_sim": 0.206,
+      "control_3lang_sim": 0.4989,
+      "pan_nes_rank_out_of_24": 18,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 1,
+      "top_branch_witnesses": {
+        "asjp_nyimang": {
+          "best_form": "niji",
+          "sim": 0.48,
+          "mean_sim": 0.441
+        },
+        "cnd_pkn": {
+          "best_form": "ébìt̪ʊ̀",
+          "sim": 0.336,
+          "mean_sim": 0.258
+        },
+        "cnd_fia": {
+          "best_form": "ibirti",
+          "sim": 0.278,
+          "mean_sim": 0.205
+        },
+        "cnd_onw": {
+          "best_form": "auei",
+          "sim": 0.278,
+          "mean_sim": 0.159
+        },
+        "cnd_mei": {
+          "best_form": "áarùhùm, áaréssùm",
+          "sim": 0.25,
+          "mean_sim": 0.174
+        }
+      }
+    },
+    {
+      "meroitic": "yireqe",
+      "concept": "south",
+      "pan_nes_consensus_sim": 0.2872,
+      "control_3lang_sim": 0.2845,
+      "pan_nes_rank_out_of_24": 19,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 1,
+      "top_branch_witnesses": {
+        "asjp_nara": {
+          "best_form": "log",
+          "sim": 0.48,
+          "mean_sim": 0.3
+        },
+        "cnd_pnu": {
+          "best_form": "iwerti",
+          "sim": 0.427,
+          "mean_sim": 0.427
+        },
+        "cnd_pkn": {
+          "best_form": "ir",
+          "sim": 0.404,
+          "mean_sim": 0.404
+        },
+        "cnd_onw": {
+          "best_form": "oro",
+          "sim": 0.357,
+          "mean_sim": 0.262
+        },
+        "cnd_dgl": {
+          "best_form": "úru",
+          "sim": 0.356,
+          "mean_sim": 0.314
+        }
+      }
+    },
+    {
+      "meroitic": "nob",
+      "concept": "Nuba/gold",
+      "pan_nes_consensus_sim": 0.2159,
+      "control_3lang_sim": 0.2222,
+      "pan_nes_rank_out_of_24": 19,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 4,
+      "top_branch_witnesses": {
+        "cnd_dgl": {
+          "best_form": "nób",
+          "sim": 1.0,
+          "mean_sim": 0.362
+        },
+        "cnd_fia": {
+          "best_form": "nob",
+          "sim": 1.0,
+          "mean_sim": 0.345
+        },
+        "cnd_xnz": {
+          "best_form": "nob",
+          "sim": 1.0,
+          "mean_sim": 0.333
+        },
+        "cnd_onw": {
+          "best_form": "ŋop",
+          "sim": 0.855,
+          "mean_sim": 0.266
+        },
+        "asjp_nyimang": {
+          "best_form": "tegile",
+          "sim": 0.319,
+          "mean_sim": 0.216
+        }
+      }
+    },
+    {
+      "meroitic": "ked",
+      "concept": "kill/slay",
+      "pan_nes_consensus_sim": 0.2856,
+      "control_3lang_sim": 0.3832,
+      "pan_nes_rank_out_of_24": 23,
+      "n_attesting_branches": 10,
+      "n_strong_branches_ge045": 3,
+      "top_branch_witnesses": {
+        "cnd_dgl": {
+          "best_form": "gój",
+          "sim": 0.71,
+          "mean_sim": 0.27
+        },
+        "cnd_pnu": {
+          "best_form": "ber",
+          "sim": 0.477,
+          "mean_sim": 0.331
+        },
+        "cnd_pkn": {
+          "best_form": "bod̪",
+          "sim": 0.462,
+          "mean_sim": 0.376
+        },
+        "cnd_onw": {
+          "best_form": "tojj",
+          "sim": 0.417,
+          "mean_sim": 0.321
+        },
+        "cnd_xnz": {
+          "best_form": "béerar",
+          "sim": 0.408,
+          "mean_sim": 0.261
+        }
+      }
+    }
+  ]
+}

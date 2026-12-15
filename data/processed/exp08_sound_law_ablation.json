@@ -1,0 +1,327 @@
+{
+  "experiment": "exp08_proto_nes_sound_law_transducer",
+  "seed": 20261215,
+  "orthographic_expansion_examples": {
+    "kdi": "kadi",
+    "abr": "abar",
+    "ato": "ato",
+    "ste": "sate",
+    "lh": "laha",
+    "mlo": "malo",
+    "mk": "maka",
+    "qore": "qore",
+    "ked": "ked",
+    "ar": "ara",
+    "wide": "wide",
+    "mhe": "mahe"
+  },
+  "core_lexicon_ablation": {
+    "raw": {
+      "proto_nile_nubian_cnd": {
+        "n_concepts": 24,
+        "obs_sim": 0.2353,
+        "null_sim": 0.2054,
+        "delta": 0.0299,
+        "z_score": 2.672,
+        "top3_retrieval": 0.3333,
+        "perm_p": 0.002997,
+        "bh_q": 0.020979,
+        "passes_bh_fdr_005": true
+      },
+      "pan_nubian_all8_cnd": {
+        "n_concepts": 24,
+        "obs_sim": 0.2323,
+        "null_sim": 0.2081,
+        "delta": 0.0242,
+        "z_score": 2.323,
+        "top3_retrieval": 0.2083,
+        "perm_p": 0.011988,
+        "bh_q": 0.041958,
+        "passes_bh_fdr_005": true
+      },
+      "old_nubian_cnd": {
+        "n_concepts": 24,
+        "obs_sim": 0.1905,
+        "null_sim": 0.1933,
+        "delta": -0.0027,
+        "z_score": -0.227,
+        "top3_retrieval": 0.125,
+        "perm_p": 0.599401,
+        "bh_q": 0.599401,
+        "passes_bh_fdr_005": false
+      },
+      "wider_nes_asjp": {
+        "n_concepts": 19,
+        "obs_sim": 0.2097,
+        "null_sim": 0.1944,
+        "delta": 0.0152,
+        "z_score": 0.833,
+        "top3_retrieval": 0.2632,
+        "perm_p": 0.197802,
+        "bh_q": 0.461538,
+        "passes_bh_fdr_005": false
+      },
+      "control_basque": {
+        "n_concepts": 24,
+        "obs_sim": 0.21,
+        "null_sim": 0.2001,
+        "delta": 0.0099,
+        "z_score": 0.372,
+        "top3_retrieval": 0.125,
+        "perm_p": 0.343656,
+        "bh_q": 0.481119,
+        "passes_bh_fdr_005": false
+      },
+      "control_finnish": {
+        "n_concepts": 24,
+        "obs_sim": 0.2154,
+        "null_sim": 0.2044,
+        "delta": 0.011,
+        "z_score": 0.43,
+        "top3_retrieval": 0.125,
+        "perm_p": 0.317682,
+        "bh_q": 0.481119,
+        "passes_bh_fdr_005": false
+      },
+      "control_swahili": {
+        "n_concepts": 24,
+        "obs_sim": 0.187,
+        "null_sim": 0.1839,
+        "delta": 0.0032,
+        "z_score": 0.127,
+        "top3_retrieval": 0.1667,
+        "perm_p": 0.434565,
+        "bh_q": 0.506993,
+        "passes_bh_fdr_005": false
+      }
+    },
+    "ortho_only": {
+      "proto_nile_nubian_cnd": {
+        "n_concepts": 24,
+        "obs_sim": 0.2978,
+        "null_sim": 0.2683,
+        "delta": 0.0295,
+        "z_score": 2.536,
+        "top3_retrieval": 0.2917,
+        "perm_p": 0.00999,
+        "bh_q": 0.06993,
+        "passes_bh_fdr_005": false
+      },
+      "pan_nubian_all8_cnd": {
+        "n_concepts": 24,
+        "obs_sim": 0.2943,
+        "null_sim": 0.2699,
+        "delta": 0.0243,
+        "z_score": 2.276,
+        "top3_retrieval": 0.25,
+        "perm_p": 0.020979,
+        "bh_q": 0.073427,
+        "passes_bh_fdr_005": false
+      },
+      "old_nubian_cnd": {
+        "n_concepts": 24,
+        "obs_sim": 0.2636,
+        "null_sim": 0.2683,
+        "delta": -0.0048,
+        "z_score": -0.386,
+        "top3_retrieval": 0.125,
+        "perm_p": 0.636364,
+        "bh_q": 0.636364,
+        "passes_bh_fdr_005": false
+      },
+      "wider_nes_asjp": {
+        "n_concepts": 19,
+        "obs_sim": 0.2735,
+        "null_sim": 0.2586,
+        "delta": 0.0149,
+        "z_score": 0.844,
+        "top3_retrieval": 0.2632,
+        "perm_p": 0.20979,
+        "bh_q": 0.41958,
+        "passes_bh_fdr_005": false
+      },
+      "control_basque": {
+        "n_concepts": 24,
+        "obs_sim": 0.2816,
+        "null_sim": 0.2673,
+        "delta": 0.0143,
+        "z_score": 0.507,
+        "top3_retrieval": 0.2083,
+        "perm_p": 0.305694,
+        "bh_q": 0.41958,
+        "passes_bh_fdr_005": false
+      },
+      "control_finnish": {
+        "n_concepts": 24,
+        "obs_sim": 0.294,
+        "null_sim": 0.2854,
+        "delta": 0.0086,
+        "z_score": 0.33,
+        "top3_retrieval": 0.125,
+        "perm_p": 0.35964,
+        "bh_q": 0.41958,
+        "passes_bh_fdr_005": false
+      },
+      "control_swahili": {
+        "n_concepts": 24,
+        "obs_sim": 0.2778,
+        "null_sim": 0.268,
+        "delta": 0.0098,
+        "z_score": 0.381,
+        "top3_retrieval": 0.125,
+        "perm_p": 0.334665,
+        "bh_q": 0.41958,
+        "passes_bh_fdr_005": false
+      }
+    },
+    "full_sound_laws": {
+      "proto_nile_nubian_cnd": {
+        "n_concepts": 24,
+        "obs_sim": 0.3569,
+        "null_sim": 0.3196,
+        "delta": 0.0373,
+        "z_score": 2.848,
+        "top3_retrieval": 0.2917,
+        "perm_p": 0.000999,
+        "bh_q": 0.006993,
+        "passes_bh_fdr_005": true
+      },
+      "pan_nubian_all8_cnd": {
+        "n_concepts": 24,
+        "obs_sim": 0.3501,
+        "null_sim": 0.3186,
+        "delta": 0.0315,
+        "z_score": 2.55,
+        "top3_retrieval": 0.375,
+        "perm_p": 0.010989,
+        "bh_q": 0.038462,
+        "passes_bh_fdr_005": true
+      },
+      "old_nubian_cnd": {
+        "n_concepts": 24,
+        "obs_sim": 0.3231,
+        "null_sim": 0.3217,
+        "delta": 0.0014,
+        "z_score": 0.099,
+        "top3_retrieval": 0.1667,
+        "perm_p": 0.454545,
+        "bh_q": 0.522478,
+        "passes_bh_fdr_005": false
+      },
+      "wider_nes_asjp": {
+        "n_concepts": 19,
+        "obs_sim": 0.322,
+        "null_sim": 0.318,
+        "delta": 0.0039,
+        "z_score": 0.18,
+        "top3_retrieval": 0.1579,
+        "perm_p": 0.422577,
+        "bh_q": 0.522478,
+        "passes_bh_fdr_005": false
+      },
+      "control_basque": {
+        "n_concepts": 24,
+        "obs_sim": 0.3373,
+        "null_sim": 0.3134,
+        "delta": 0.0239,
+        "z_score": 0.749,
+        "top3_retrieval": 0.2083,
+        "perm_p": 0.216783,
+        "bh_q": 0.505828,
+        "passes_bh_fdr_005": false
+      },
+      "control_finnish": {
+        "n_concepts": 24,
+        "obs_sim": 0.3453,
+        "null_sim": 0.3363,
+        "delta": 0.0089,
+        "z_score": 0.347,
+        "top3_retrieval": 0.1667,
+        "perm_p": 0.337662,
+        "bh_q": 0.522478,
+        "passes_bh_fdr_005": false
+      },
+      "control_swahili": {
+        "n_concepts": 24,
+        "obs_sim": 0.317,
+        "null_sim": 0.3188,
+        "delta": -0.0018,
+        "z_score": -0.064,
+        "top3_retrieval": 0.0833,
+        "perm_p": 0.522478,
+        "bh_q": 0.522478,
+        "passes_bh_fdr_005": false
+      }
+    }
+  },
+  "suffix_ablation": {
+    "raw": {
+      "old_nubian": {
+        "obs": 0.4069,
+        "null": 0.2068,
+        "delta": 0.2002,
+        "perm_p": 0.010989,
+        "bh_q": 0.043956,
+        "passes_bh_fdr_005": true
+      },
+      "basque": {
+        "obs": 0.2075,
+        "null": 0.2344,
+        "delta": -0.0269,
+        "perm_p": 0.686314,
+        "bh_q": 0.686314,
+        "passes_bh_fdr_005": false
+      },
+      "finnish": {
+        "obs": 0.2472,
+        "null": 0.1925,
+        "delta": 0.0546,
+        "perm_p": 0.178821,
+        "bh_q": 0.27972,
+        "passes_bh_fdr_005": false
+      },
+      "swahili": {
+        "obs": 0.2999,
+        "null": 0.2411,
+        "delta": 0.0588,
+        "perm_p": 0.20979,
+        "bh_q": 0.27972,
+        "passes_bh_fdr_005": false
+      }
+    },
+    "full_sound_laws": {
+      "old_nubian": {
+        "obs": 0.4251,
+        "null": 0.2986,
+        "delta": 0.1265,
+        "perm_p": 0.065934,
+        "bh_q": 0.131868,
+        "passes_bh_fdr_005": false
+      },
+      "basque": {
+        "obs": 0.3337,
+        "null": 0.3342,
+        "delta": -0.0005,
+        "perm_p": 0.462537,
+        "bh_q": 0.462537,
+        "passes_bh_fdr_005": false
+      },
+      "finnish": {
+        "obs": 0.4096,
+        "null": 0.3052,
+        "delta": 0.1043,
+        "perm_p": 0.060939,
+        "bh_q": 0.131868,
+        "passes_bh_fdr_005": false
+      },
+      "swahili": {
+        "obs": 0.3803,
+        "null": 0.3043,
+        "delta": 0.076,
+        "perm_p": 0.16983,
+        "bh_q": 0.22644,
+        "passes_bh_fdr_005": false
+      }
+    }
+  }
+}

@@ -1,0 +1,2315 @@
+{
+  "dmse": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pwrit": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tktidmniqo": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "aboseneye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "atomhe": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sseno": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sono": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "xlod": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "kmom": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "yemli": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "atolit": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "wost": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pelmosl": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mklhli": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mtlbe": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tedxeli": {
+    "primary_role": "PN_MOTHER",
+    "count": 11,
+    "roles": {
+      "PN_MOTHER": 11
+    },
+    "n_inscriptions": 10
+  },
+  "qrkili": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "terikeli": {
+    "primary_role": "PN_FATHER",
+    "count": 6,
+    "roles": {
+      "PN_FATHER": 6
+    },
+    "n_inscriptions": 5
+  },
+  "hboye": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tepeyetmite": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "aretroye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "amnitnide": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "snpteli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "qomye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "nonoyeqo": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pmeteqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "stemeyye": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "abryeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "nweliqo": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "attx": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "srbiye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "meteyeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "abxrtkelowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "hpoye": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pqrleb": {
+    "primary_role": "PN_KIN",
+    "count": 6,
+    "roles": {
+      "PN_KIN": 6
+    },
+    "n_inscriptions": 6
+  },
+  "pestoleb": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sblyeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 2,
+    "roles": {
+      "PN_DECEASED": 2
+    },
+    "n_inscriptions": 2
+  },
+  "yimklit": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "kditoyeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tmiye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "qoqoli": {
+    "primary_role": "PN_FATHER",
+    "count": 4,
+    "roles": {
+      "PN_FATHER": 4
+    },
+    "n_inscriptions": 4
+  },
+  "mlitmide": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "trebineti": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "stxemolowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "xmoteliqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pesetoddokr": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "twxiqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tmenesel": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "axheliye": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "abewyeteyqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mnkdili": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "ssorleb": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "slhsleb": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "aqolhli": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "ltmkse": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mloye": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "nmrmoye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "msmye": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "lolewitrqewi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "antmnpteb": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "ytmdelowi": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mmwikdeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "axeyeteliye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "axpoye": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tmide": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "yetmetlhl": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sotnkr": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pesetoleb": {
+    "primary_role": "PN_KIN",
+    "count": 8,
+    "roles": {
+      "PN_KIN": 8
+    },
+    "n_inscriptions": 8
+  },
+  "belolokeleb": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tytide": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "wiretelitoqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "plemoneye": {
+    "primary_role": "PN_MOTHER",
+    "count": 2,
+    "roles": {
+      "PN_MOTHER": 2
+    },
+    "n_inscriptions": 2
+  },
+  "mnoteli": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "yiremene": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "woroteliye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "arere": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "teylo": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "apoteye": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mnpteb": {
+    "primary_role": "PN_KIN",
+    "count": 2,
+    "roles": {
+      "PN_KIN": 2
+    },
+    "n_inscriptions": 2
+  },
+  "mloteylowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tebel": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mlithide": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tobye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "trebit": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "srbetnideqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "hrkebe": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "akilibleqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "bose": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "toletli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "treyidtliqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sbonetkel": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "qodotqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "atepedemo": {
+    "primary_role": "PN_KIN",
+    "count": 2,
+    "roles": {
+      "PN_KIN": 2
+    },
+    "n_inscriptions": 2
+  },
+  "sente": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "trqometeli": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "adoye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "msdni": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "ariylnemkseqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "boseyi": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mhewitr": {
+    "primary_role": "PN_FATHER",
+    "count": 2,
+    "roles": {
+      "PN_FATHER": 2
+    },
+    "n_inscriptions": 2
+  },
+  "pqorleb": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pkdiqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "kdimnele": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mnpt": {
+    "primary_role": "PN_KIN",
+    "count": 5,
+    "roles": {
+      "PN_KIN": 4,
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 4
+  },
+  "phrsetel": {
+    "primary_role": "PN_KIN",
+    "count": 2,
+    "roles": {
+      "PN_KIN": 2
+    },
+    "n_inscriptions": 2
+  },
+  "aqoneylowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "boseye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mxewitr": {
+    "primary_role": "PN_FATHER",
+    "count": 2,
+    "roles": {
+      "PN_FATHER": 2
+    },
+    "n_inscriptions": 2
+  },
+  "setidolowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "ktpeneye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "ttktey": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mlithideqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tesmeykdiye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tbiyeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "yililiketelowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "nhsnye": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "qomdeyeqewi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "awixloye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "kdye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mksormloli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tewideqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "amnili": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "yinetemheli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tewide": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sxibetr": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "meqometeli": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "ltlemome": {
+    "primary_role": "PN_FATHER",
+    "count": 2,
+    "roles": {
+      "PN_FATHER": 2
+    },
+    "n_inscriptions": 2
+  },
+  "msemelowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "meqone": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "arilnemkseqo": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "apotkdeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "brxetlowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 2,
+    "roles": {
+      "PN_DECEASED": 2
+    },
+    "n_inscriptions": 2
+  },
+  "trebidemseli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "npteotel": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "metekdilowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "bipnet": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "slxtey": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "seboneye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "nsotr": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tebeylowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tmesxide": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "qerem": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "yidotbelileqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sotnkel": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tbxemxr": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "litxror": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tkrqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "yilhmli": {
+    "primary_role": "PN_MOTHER",
+    "count": 2,
+    "roles": {
+      "PN_MOTHER": 2
+    },
+    "n_inscriptions": 2
+  },
+  "qoye": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tqosetelowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sweyibr": {
+    "primary_role": "PN_FATHER",
+    "count": 2,
+    "roles": {
+      "PN_FATHER": 2
+    },
+    "n_inscriptions": 2
+  },
+  "mrosikliqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "brtoye": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "srbikde": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "doke": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "toye": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "terihlbe": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pinetibeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "amye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pidewtr": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "psetoleb": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sibwitr": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "xrmli": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sqdye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mltekeli": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "ntwitr": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "atiyetel": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sdosetel": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mliqedeseqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "kelehekeniwl": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mlitekli": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "meqonet": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "temeykdiyeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "yilhemli": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pqorl": {
+    "primary_role": "PN_KIN",
+    "count": 3,
+    "roles": {
+      "PN_KIN": 3
+    },
+    "n_inscriptions": 3
+  },
+  "arer": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "ntsye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sleketey": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sxibehe": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "kdiqo": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pedeqye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "metitbrsqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "kretritri": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "newkr": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pesetol": {
+    "primary_role": "PN_KIN",
+    "count": 4,
+    "roles": {
+      "PN_KIN": 4
+    },
+    "n_inscriptions": 4
+  },
+  "nobtr": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mliwitemomeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "xrye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "skliye": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tirlqo": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tkemroli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "abeseyeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sitoye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "wyeteye": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "kdimnli": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "meqoti": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "ssorli": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "slhs": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "areqoebr": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "metkesitoqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "msenkelowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sotnkeli": {
+    "primary_role": "PN_FATHER",
+    "count": 2,
+    "roles": {
+      "PN_FATHER": 2
+    },
+    "n_inscriptions": 2
+  },
+  "apilye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "telepol": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "aply": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tnbelileqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "beropnetpote": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "yiwodtelito": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mlotonqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "smedeli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "netewitrqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mqidt": {
+    "primary_role": "PN_FATHER",
+    "count": 2,
+    "roles": {
+      "PN_FATHER": 2
+    },
+    "n_inscriptions": 2
+  },
+  "sbyeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mlitrqide": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "wimlol": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tmoyeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "netewitr": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tyenolo": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "netelletey": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tebikiqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "hpeseli": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tllomewi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tmoye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "atqoli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "xslo": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "blikemome": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mlolowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "wiritelitoqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "trosetme": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mnotel": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "aqmkseqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mseqorose": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "arekikli": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mksetme": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "lptenkelowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "atkelol": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tnikrqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sxneteli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "amnielixeqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "ntkili": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "yedxeli": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sleqel": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "nptdleqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "axeynetko": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "yetmetl": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "kror": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "nsyedxeto": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "aeqykr": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "yilmenk": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "nkeli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mkedeqoli": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pedemoketmeqewi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "metemniseli": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "kdeyet": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tendxrqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pestoli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mseye": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "beleki": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "kdisrteli": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "kdiye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mlobesr": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tqole": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "snsye": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tbixemye": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "sweibr": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "nptel": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "temeyli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "kdipoloyi": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "seberlowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "dokeli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "amewil": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "stkineyi": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "stepeneyiqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "menoteli": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "antboqxw": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "meqenli": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "blekewiteke": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "qelomr": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "pestol": {
+    "primary_role": "PN_KIN",
+    "count": 2,
+    "roles": {
+      "PN_KIN": 2
+    },
+    "n_inscriptions": 2
+  },
+  "mqoslwterorqo": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "xrmlomkseqo": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "mqidd": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "dboti": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "bmyeqoewi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "xmsrqowi": {
+    "primary_role": "PN_DECEASED",
+    "count": 1,
+    "roles": {
+      "PN_DECEASED": 1
+    },
+    "n_inscriptions": 1
+  },
+  "setol": {
+    "primary_role": "PN_KIN",
+    "count": 1,
+    "roles": {
+      "PN_KIN": 1
+    },
+    "n_inscriptions": 1
+  },
+  "tedoke": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "dewitr": {
+    "primary_role": "PN_FATHER",
+    "count": 1,
+    "roles": {
+      "PN_FATHER": 1
+    },
+    "n_inscriptions": 1
+  },
+  "blye": {
+    "primary_role": "PN_MOTHER",
+    "count": 1,
+    "roles": {
+      "PN_MOTHER": 1
+    },
+    "n_inscriptions": 1
+  }
+}

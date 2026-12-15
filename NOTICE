@@ -1,0 +1,46 @@
+# Third-Party Notices
+
+This repository contains original MIT-licensed code and analysis alongside openly licensed third-party epigraphic, comparative linguistic, and typographic resources. **Zero copyrighted PDFs or proprietary books are distributed in this repository.**
+
+## Epigraphic & Lexical Data
+
+1. **Open Meroitic Epigraphic Transcriptions & Gold Lexicon (`data/raw/meroitic/kovetsky_*`, `griffith_jea4_rem1003.jsonl`)**
+   - Source: Mike Kovetsky, *Meroitic with Opus 5.5* (`https://github.com/MikeKovetsky/meroitic`), derived from public-domain editions by F. Ll. Griffith (1911–1925) and scholarly consensus syntheses (Griffith 1911; Rilly 2004, 2010, 2016; Rilly & de Voogt 2012).
+   - License: **CC BY 4.0** (code MIT; `egyptian_candidates.tsv` **CC BY-SA 4.0**, derived from TLA Demotic v18 and KELLIA Comprehensive Coptic Lexicon v1.2). See `data/raw/meroitic/KOVETSKY_LICENSE_DATA.md`.
+
+2. **Royal Stela `REM 1044` Transliteration (`data/raw/meroitic/rem1044_taneyidamani_fhn.txt`) & Cross-Edition Audit Files (`rem1003_hamadab_fhn_audit.txt`, `rem0094_kalabsha_fhn_audit.txt`)**
+   - Source: Joshua Otten & Antonios Anastasopoulos (ALP 2025), `https://github.com/Joshua-Otten/Meroitic-Corpus` (plain-text transliterations of ancient royal monuments `REM 1044`, `REM 1003`, `REM 0094` after Hintze 1960 / *Fontes Historiae Nubiorum*). Used strictly for non-commercial academic verification; the synthetically augmented `mero-corpus.txt` is explicitly excluded.
+
+3. **Comparative Nubian Dictionary (`data/raw/cnd/`)**
+   - Source: `4nubianstudies/cnd-data` (`https://github.com/4nubianstudies/cnd-data`), containing 482 Old Nubian (`onw`), 218 Proto-Nubian (`pnu`), Nobiin (`fia`), Dongolawi (`dgl`), Kenzi (`xnz`), Midob (`mei`), and Birgid (`brk`) entries aligned to Concepticon.
+   - License: **Apache License 2.0** (see `data/raw/cnd/LICENSE`).
+
+4. **Northern East Sudanic Sister-Branch Wordlists (`data/raw/asjp_nes_forms.json`)**
+   - Source: Lexibank / ASJP CLDF (`https://github.com/lexibank/asjp`), filtered to Northern East Sudanic sister branches (Nara, Taman, Nyimang, Nubian; 897 forms across 18 languages).
+   - License: **CC BY 4.0**.
+
+5. **Unrelated Agglutinative & Prefixing Negative-Control Treebanks (`data/raw/eu_bdt-ud-train.conllu`, `data/raw/fi_tdt-ud-train.conllu`, `data/raw/sw_ud-control.conllu`)**
+   - Basque UD-BDT: Universal Dependencies (`https://github.com/UniversalDependencies/UD_Basque-BDT`), **CC BY-NC-SA 3.0**.
+   - Finnish UD-TDT: Universal Dependencies (`https://github.com/UniversalDependencies/UD_Finnish-TDT`), **CC BY-SA 4.0**.
+   - Swahili UD control: Universal Dependencies (`https://github.com/UniversalDependencies/UD_Swahili-Wiki`), **CC BY-SA 4.0**.
+
+6. **KELLIA Comprehensive Coptic Lexicon & Egyptian/Demotic Etymologies (`data/raw/kellia_coptic_lexicon.json`, `data/raw/kellia_egyptian_etymologies.tab`)**
+   - Source: KELLIA Project (`https://github.com/KELLIA/dictionary`, Berlin-Brandenburg Academy of Sciences / Comprehensive Coptic Lexicon v1.2, 11,248 Coptic entries + 2,312 Egyptian/Demotic etymologies).
+   - License: **CC BY-SA 4.0**.
+
+7. **Afro-Asiatic / Beja / Cushitic Comparanda (`data/raw/asjp_afroasiatic_beja.json`) & AES Middle/Late Egyptian (`data/raw/middle_egyptian_aes.txt`)**
+   - ASJP Afro-Asiatic/Beja: Lexibank / ASJP CLDF (`https://github.com/lexibank/asjp`), **CC BY 4.0**.
+   - AES Middle/Late Egyptian: Altägyptische Sprachstufen / TLA Berlin-Leipzig, **CC BY-SA 4.0**.
+
+8. **Napatan Royal Annals Parallel Corpus (`data/raw/budge1912_napatan_annals_pd.txt`)**
+   - Source: E. A. Wallis Budge (1912), *Annals of Nubian Kings* (Archive.org item `india.history.resource.111600`: Piye, Tanwetamani, Aspelta, Matisenen, Harsiyotef, Nastasen).
+   - License: **Public Domain** (published 1912).
+
+9. **Deduplicated Open Millet / Gebel Adda Supplement (`data/raw/meroitic/millet_extra_31_unique.json`)**
+   - Source: 31 unique, non-duplicated epigraphic transcriptions extracted from open academic repositories (`Joshua-Otten/Meroitic-Corpus/Data/MilletExamples.txt` after N. B. Millet's Gebel Adda corpus; deduplicated against Griffith/Kovetsky in `EXP27` with zero blind-split overlap).
+
+## Fonts
+
+- **`assets/NotoSansMeroitic-Regular.ttf`**
+  - Source: Google Fonts / Noto Fonts (`https://github.com/google/fonts/tree/main/ofl/notosansmeroitic`).
+  - License: **SIL Open Font License 1.1** (full text in `assets/NotoSansMeroitic-OFL.txt`).

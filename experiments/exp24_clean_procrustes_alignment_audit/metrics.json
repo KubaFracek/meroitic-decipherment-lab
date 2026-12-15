@@ -1,0 +1,220 @@
+{
+  "experiment": "exp24_clean_procrustes_alignment_audit",
+  "seed": 20261215,
+  "meroitic_clean_vocab": 630,
+  "egyptian_aes_vocab": 184,
+  "meroitic_to_egyptian_aes": {
+    "n_shared_anchors": 14,
+    "shared_pairs": [
+      [
+        "mk",
+        "nṯr"
+      ],
+      [
+        "amni",
+        "jmn"
+      ],
+      [
+        "wos",
+        "ꜣst"
+      ],
+      [
+        "asori",
+        "wsjr"
+      ],
+      [
+        "abr",
+        "z"
+      ],
+      [
+        "kdi",
+        "ḥmt"
+      ],
+      [
+        "ste",
+        "mwt"
+      ],
+      [
+        "ar",
+        "zꜣ"
+      ],
+      [
+        "kdise",
+        "snt"
+      ],
+      [
+        "wide",
+        "sn"
+      ],
+      [
+        "at",
+        "t"
+      ],
+      [
+        "to",
+        "tꜣ"
+      ],
+      [
+        "pwrite",
+        "ꜥnḫ"
+      ],
+      [
+        "npte",
+        "pr"
+      ]
+    ],
+    "loo_mean_cosine": 0.462,
+    "null_mean_cosine": 0.2041,
+    "loo_roc_auc": 0.7422,
+    "loo_top1_recall": 0.2143,
+    "loo_top3_recall": 0.5,
+    "loo_mrr": 0.4185,
+    "perm_p": 0.001998,
+    "bh_q": 0.005994,
+    "passes_bh_fdr_005": true
+  },
+  "meroitic_to_basque_control": {
+    "n_shared_anchors": 16,
+    "shared_pairs": [
+      [
+        "abr",
+        "gizon"
+      ],
+      [
+        "kdi",
+        "emakume"
+      ],
+      [
+        "ste",
+        "ama"
+      ],
+      [
+        "ar",
+        "haur"
+      ],
+      [
+        "ato",
+        "ur"
+      ],
+      [
+        "mlo",
+        "on"
+      ],
+      [
+        "lh",
+        "handi"
+      ],
+      [
+        "mhe",
+        "asko"
+      ],
+      [
+        "to",
+        "lur"
+      ],
+      [
+        "l",
+        "eman"
+      ],
+      [
+        "ked",
+        "hil"
+      ],
+      [
+        "dm",
+        "hartu"
+      ],
+      [
+        "are",
+        "eman"
+      ],
+      [
+        "k",
+        "ekarri"
+      ],
+      [
+        "sxe",
+        "txiki"
+      ],
+      [
+        "pwrite",
+        "bizi"
+      ]
+    ],
+    "loo_mean_cosine": 0.0536,
+    "null_mean_cosine": 0.227,
+    "loo_roc_auc": 0.2781,
+    "loo_top1_recall": 0.0,
+    "loo_top3_recall": 0.0,
+    "loo_mrr": 0.091,
+    "perm_p": 0.988012,
+    "bh_q": 0.988012,
+    "passes_bh_fdr_005": false
+  },
+  "meroitic_to_finnish_control": {
+    "n_shared_anchors": 13,
+    "shared_pairs": [
+      [
+        "abr",
+        "mies"
+      ],
+      [
+        "kdi",
+        "nainen"
+      ],
+      [
+        "ste",
+        "äiti"
+      ],
+      [
+        "ar",
+        "lapsi"
+      ],
+      [
+        "mlo",
+        "hyvä"
+      ],
+      [
+        "lh",
+        "suuri"
+      ],
+      [
+        "mhe",
+        "paljon"
+      ],
+      [
+        "to",
+        "maa"
+      ],
+      [
+        "l",
+        "antaa"
+      ],
+      [
+        "dm",
+        "ottaa"
+      ],
+      [
+        "k",
+        "tuoda"
+      ],
+      [
+        "sxe",
+        "pieni"
+      ],
+      [
+        "pwrite",
+        "elämä"
+      ]
+    ],
+    "loo_mean_cosine": 0.3223,
+    "null_mean_cosine": 0.1988,
+    "loo_roc_auc": 0.5888,
+    "loo_top1_recall": 0.0769,
+    "loo_top3_recall": 0.4615,
+    "loo_mrr": 0.3194,
+    "perm_p": 0.084915,
+    "bh_q": 0.127372,
+    "passes_bh_fdr_005": false
+  }
+}

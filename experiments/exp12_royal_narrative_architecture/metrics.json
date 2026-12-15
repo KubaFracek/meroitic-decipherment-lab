@@ -1,0 +1,788 @@
+{
+  "experiment": "exp12_royal_narrative_architecture",
+  "seed": 20261215,
+  "napatan_annals_ordering_tests": {
+    "REM 1003": {
+      "mean_protocol_pos": 0.369,
+      "mean_narrative_tally_pos": 0.3509,
+      "shift_delta": -0.018,
+      "perm_p": 0.605395
+    },
+    "REM 1044": {
+      "mean_protocol_pos": 0.4595,
+      "mean_narrative_tally_pos": 0.4103,
+      "shift_delta": -0.0492,
+      "perm_p": 0.721279
+    },
+    "REM 0094": {
+      "mean_protocol_pos": 0.3415,
+      "mean_narrative_tally_pos": 0.4886,
+      "shift_delta": 0.1471,
+      "perm_p": 0.131868
+    }
+  },
+  "stelae_episode_segmentation": {
+    "REM 1003": {
+      "id": "REM 1003",
+      "site": "Hamadab",
+      "n_clean_tokens": 340,
+      "theme_positions": {
+        "royal_protocol": {
+          "count": 37,
+          "mean_pos": 0.369,
+          "first_pos": 0.0
+        },
+        "divine_cult": {
+          "count": 12,
+          "mean_pos": 0.6401,
+          "first_pos": 0.2507
+        },
+        "campaign_captives": {
+          "count": 40,
+          "mean_pos": 0.2423,
+          "first_pos": 0.0354
+        },
+        "numeral_tally": {
+          "count": 10,
+          "mean_pos": 0.3876,
+          "first_pos": 0.1003
+        },
+        "itinerary_locative": {
+          "count": 54,
+          "mean_pos": 0.6427,
+          "first_pos": 0.0914
+        },
+        "verbal_action": {
+          "count": 16,
+          "mean_pos": 0.5997,
+          "first_pos": 0.0088
+        }
+      },
+      "narrative_zones": [
+        {
+          "zone_index": 1,
+          "token_span": [
+            1,
+            68
+          ],
+          "n_tokens": 68,
+          "dominant_theme": "Campaign / Combat / Captives",
+          "densities": {
+            "royal_protocol": 0.25,
+            "divine_cult": 0.0,
+            "campaign_captives": 0.2647,
+            "numeral_tally": 0.0294,
+            "itinerary_locative": 0.0588,
+            "verbal_action": 0.0441
+          },
+          "anchor_highlights": [
+            "amnirense (Queen Amanirenas (theophoric amni-)-GEN)",
+            "qoreli (ruler-DET)",
+            "kdweli (queen mother (Kandake, var. kdwe)-DET)",
+            "qoreyi (ruler-VOC)",
+            "akinidd (Prince Akinidad (toponymic akine-))",
+            "pqrneyi (prince-SUF-VOC)",
+            "pestoneyi (viceroy-SUF-VOC)",
+            "pqr (prince)"
+          ]
+        },
+        {
+          "zone_index": 2,
+          "token_span": [
+            69,
+            136
+          ],
+          "n_tokens": 68,
+          "dominant_theme": "Campaign / Combat / Captives",
+          "densities": {
+            "royal_protocol": 0.0441,
+            "divine_cult": 0.0441,
+            "campaign_captives": 0.2647,
+            "numeral_tally": 0.0735,
+            "itinerary_locative": 0.1029,
+            "verbal_action": 0.0147
+          },
+          "anchor_highlights": [
+            "arseli (boy-GEN-DET)",
+            "tkk (plunder)",
+            "erk (take)",
+            "perite (agent (administrator))",
+            "abr (man)",
+            "100 (NUM(100))",
+            "kdi (woman)",
+            "1 (NUM(1))"
+          ]
+        },
+        {
+          "zone_index": 3,
+          "token_span": [
+            137,
+            204
+          ],
+          "n_tokens": 68,
+          "dominant_theme": "Geographic Itinerary / Locatives",
+          "densities": {
+            "royal_protocol": 0.0588,
+            "divine_cult": 0.0441,
+            "campaign_captives": 0.0294,
+            "numeral_tally": 0.0,
+            "itinerary_locative": 0.1471,
+            "verbal_action": 0.0441
+          },
+          "anchor_highlights": [
+            "qoleb (this (demonstrative)-DET.PL)",
+            "witese (brother-LOC-GEN)",
+            "ns (sacrifice)",
+            "nsi (sacrifice-VOC)",
+            "qor (ruler)",
+            "medewitel (Meroe-LOC-DET)",
+            "tkk (plunder)",
+            "medewiteli (Meroe-LOC-DET)"
+          ]
+        },
+        {
+          "zone_index": 4,
+          "token_span": [
+            205,
+            272
+          ],
+          "n_tokens": 68,
+          "dominant_theme": "Geographic Itinerary / Locatives",
+          "densities": {
+            "royal_protocol": 0.1324,
+            "divine_cult": 0.0147,
+            "campaign_captives": 0.0147,
+            "numeral_tally": 0.0294,
+            "itinerary_locative": 0.1912,
+            "verbal_action": 0.0735
+          },
+          "anchor_highlights": [
+            "xrpxlke (governor/admin stem-DET-ABL)",
+            "tenekelxe (west-DET-V.BEN)",
+            "abrike (man-VOC-ABL/ALL)",
+            "wi (brother)",
+            "3348 (NUM(3348))",
+            "asr (meat)",
+            "1626 (NUM(1626))",
+            "akinidd (Prince Akinidad (toponymic akine-))"
+          ]
+        },
+        {
+          "zone_index": 5,
+          "token_span": [
+            273,
+            340
+          ],
+          "n_tokens": 68,
+          "dominant_theme": "Geographic Itinerary / Locatives",
+          "densities": {
+            "royal_protocol": 0.0588,
+            "divine_cult": 0.0735,
+            "campaign_captives": 0.0147,
+            "numeral_tally": 0.0147,
+            "itinerary_locative": 0.2941,
+            "verbal_action": 0.0588
+          },
+          "anchor_highlights": [
+            "qesli (Kush-DET)",
+            "xrpxlke (governor/admin stem-DET-ABL)",
+            "qoleb (this (demonstrative)-DET.PL)",
+            "mk (god)",
+            "wite (brother-LOC)",
+            "qo (this (demonstrative))",
+            "amnpte (Amun of Napata)",
+            "tenekel (west-DET)"
+          ]
+        }
+      ]
+    },
+    "REM 1044": {
+      "id": "REM 1044",
+      "site": "Gebel Barkal",
+      "n_clean_tokens": 722,
+      "theme_positions": {
+        "royal_protocol": {
+          "count": 18,
+          "mean_pos": 0.4595,
+          "first_pos": 0.0
+        },
+        "divine_cult": {
+          "count": 36,
+          "mean_pos": 0.3597,
+          "first_pos": 0.0055
+        },
+        "campaign_captives": {
+          "count": 21,
+          "mean_pos": 0.5305,
+          "first_pos": 0.0194
+        },
+        "numeral_tally": {
+          "count": 35,
+          "mean_pos": 0.242,
+          "first_pos": 0.0666
+        },
+        "itinerary_locative": {
+          "count": 51,
+          "mean_pos": 0.4763,
+          "first_pos": 0.0111
+        },
+        "verbal_action": {
+          "count": 42,
+          "mean_pos": 0.4905,
+          "first_pos": 0.018
+        }
+      },
+      "narrative_zones": [
+        {
+          "zone_index": 1,
+          "token_span": [
+            1,
+            144
+          ],
+          "n_tokens": 144,
+          "dominant_theme": "Campaign / Combat / Captives",
+          "densities": {
+            "royal_protocol": 0.0347,
+            "divine_cult": 0.0833,
+            "campaign_captives": 0.0347,
+            "numeral_tally": 0.1806,
+            "itinerary_locative": 0.0694,
+            "verbal_action": 0.0417
+          },
+          "anchor_highlights": [
+            "qore (ruler)",
+            "mni (Amun)",
+            "amnpte (Amun of Napata)",
+            "qes (Kush)",
+            "l (give)",
+            "abrse (man-GEN)",
+            "kdise (sister)",
+            "erk (take)"
+          ]
+        },
+        {
+          "zone_index": 2,
+          "token_span": [
+            145,
+            288
+          ],
+          "n_tokens": 144,
+          "dominant_theme": "Verbal Narrative Progression",
+          "densities": {
+            "royal_protocol": 0.0347,
+            "divine_cult": 0.0417,
+            "campaign_captives": 0.0347,
+            "numeral_tally": 0.0208,
+            "itinerary_locative": 0.0625,
+            "verbal_action": 0.1042
+          },
+          "anchor_highlights": [
+            "9 (NUM(9))",
+            "3 (NUM(3))",
+            "amnise (Amun-GEN)",
+            "arene (take-SUF)",
+            "atnene (bread-SUF-SUF)",
+            "l (give)",
+            "qo (this (demonstrative))",
+            "amnp (Amun of Napata)"
+          ]
+        },
+        {
+          "zone_index": 3,
+          "token_span": [
+            289,
+            432
+          ],
+          "n_tokens": 144,
+          "dominant_theme": "Geographic Itinerary / Locatives",
+          "densities": {
+            "royal_protocol": 0.0069,
+            "divine_cult": 0.0694,
+            "campaign_captives": 0.0069,
+            "numeral_tally": 0.0069,
+            "itinerary_locative": 0.1042,
+            "verbal_action": 0.0278
+          },
+          "anchor_highlights": [
+            "brne (man-SUF)",
+            "amnpte (Amun of Napata)",
+            "mk (god)",
+            "l (give)",
+            "mnise (Amun-GEN)",
+            "qorose (ruler-PRED-GEN)",
+            "amnptese (Amun of Napata-GEN)",
+            "adbite (land-VOC-LOC)"
+          ]
+        },
+        {
+          "zone_index": 4,
+          "token_span": [
+            433,
+            576
+          ],
+          "n_tokens": 144,
+          "dominant_theme": "Verbal Narrative Progression",
+          "densities": {
+            "royal_protocol": 0.0208,
+            "divine_cult": 0.0347,
+            "campaign_captives": 0.0139,
+            "numeral_tally": 0.0208,
+            "itinerary_locative": 0.0556,
+            "verbal_action": 0.0625
+          },
+          "anchor_highlights": [
+            "amnpte (Amun of Napata)",
+            "l (give)",
+            "amnp (Amun of Napata)",
+            "wi (brother)",
+            "qorte (ruler-LOC)",
+            "qo (this (demonstrative))",
+            "kdi (woman)",
+            "medewite (Meroe-LOC)"
+          ]
+        },
+        {
+          "zone_index": 5,
+          "token_span": [
+            577,
+            722
+          ],
+          "n_tokens": 146,
+          "dominant_theme": "Campaign / Combat / Captives",
+          "densities": {
+            "royal_protocol": 0.0274,
+            "divine_cult": 0.0205,
+            "campaign_captives": 0.0548,
+            "numeral_tally": 0.0137,
+            "itinerary_locative": 0.0616,
+            "verbal_action": 0.0548
+          },
+          "anchor_highlights": [
+            "l (give)",
+            "asr (meat)",
+            "5000 (NUM(5000))",
+            "npte (Napata)",
+            "qo (this (demonstrative))",
+            "amnpte (Amun of Napata)",
+            "7 (NUM(7))",
+            "qes (Kush)"
+          ]
+        }
+      ]
+    },
+    "REM 0094": {
+      "id": "REM 0094",
+      "site": "Kalabsha",
+      "n_clean_tokens": 226,
+      "theme_positions": {
+        "royal_protocol": {
+          "count": 13,
+          "mean_pos": 0.3415,
+          "first_pos": 0.0
+        },
+        "divine_cult": {
+          "count": 4,
+          "mean_pos": 0.1389,
+          "first_pos": 0.0222
+        },
+        "campaign_captives": {
+          "count": 7,
+          "mean_pos": 0.6476,
+          "first_pos": 0.0489
+        },
+        "numeral_tally": {
+          "count": 3,
+          "mean_pos": 0.5348,
+          "first_pos": 0.2311
+        },
+        "itinerary_locative": {
+          "count": 32,
+          "mean_pos": 0.5096,
+          "first_pos": 0.0089
+        },
+        "verbal_action": {
+          "count": 6,
+          "mean_pos": 0.28,
+          "first_pos": 0.0356
+        }
+      },
+      "narrative_zones": [
+        {
+          "zone_index": 1,
+          "token_span": [
+            1,
+            45
+          ],
+          "n_tokens": 45,
+          "dominant_theme": "Geographic Itinerary / Locatives",
+          "densities": {
+            "royal_protocol": 0.1333,
+            "divine_cult": 0.0667,
+            "campaign_captives": 0.0222,
+            "numeral_tally": 0.0,
+            "itinerary_locative": 0.1556,
+            "verbal_action": 0.0222
+          },
+          "anchor_highlights": [
+            "xrmdoye (King Kharamadoye)",
+            "qore (ruler)",
+            "mkleb (god-DET.PL)",
+            "yereqe (south)",
+            "qrleb (ruler-DET.PL)",
+            "aritene (boy-VOC-LOC-SUF)",
+            "qrke (ruler-ABL/ALL)",
+            "mnptese (Amun of Napata-LOC-GEN)"
+          ]
+        },
+        {
+          "zone_index": 2,
+          "token_span": [
+            46,
+            90
+          ],
+          "n_tokens": 45,
+          "dominant_theme": "Geographic Itinerary / Locatives",
+          "densities": {
+            "royal_protocol": 0.0667,
+            "divine_cult": 0.0222,
+            "campaign_captives": 0.0,
+            "numeral_tally": 0.0222,
+            "itinerary_locative": 0.1333,
+            "verbal_action": 0.0667
+          },
+          "anchor_highlights": [
+            "4 (NUM(4))",
+            "mkl (god-DET)",
+            "pilqoyte (Philae (var. pilqoy)-LOC)",
+            "simlok (wife/consort-SUF)"
+          ]
+        },
+        {
+          "zone_index": 3,
+          "token_span": [
+            91,
+            135
+          ],
+          "n_tokens": 45,
+          "dominant_theme": "Geographic Itinerary / Locatives",
+          "densities": {
+            "royal_protocol": 0.0222,
+            "divine_cult": 0.0,
+            "campaign_captives": 0.0222,
+            "numeral_tally": 0.0,
+            "itinerary_locative": 0.0889,
+            "verbal_action": 0.0444
+          },
+          "anchor_highlights": [
+            "br (man)",
+            "mtel (child-DET)",
+            "tklwi (plunder-DET-COP)",
+            "wi (brother)",
+            "xrpxe (governor (?))"
+          ]
+        },
+        {
+          "zone_index": 4,
+          "token_span": [
+            136,
+            180
+          ],
+          "n_tokens": 45,
+          "dominant_theme": "Geographic Itinerary / Locatives",
+          "densities": {
+            "royal_protocol": 0.0222,
+            "divine_cult": 0.0,
+            "campaign_captives": 0.0667,
+            "numeral_tally": 0.0444,
+            "itinerary_locative": 0.1778,
+            "verbal_action": 0.0
+          },
+          "anchor_highlights": [
+            "kdileb (woman-DET.PL)",
+            "lhleb (great-DET.PL)",
+            "qesw (Kush)",
+            "hrw (north)",
+            "pilqoke (Philae-ABL/ALL)",
+            "qore (ruler)",
+            "4 (NUM(4))",
+            "hrese (meal-GEN)"
+          ]
+        },
+        {
+          "zone_index": 5,
+          "token_span": [
+            181,
+            226
+          ],
+          "n_tokens": 46,
+          "dominant_theme": "Geographic Itinerary / Locatives",
+          "densities": {
+            "royal_protocol": 0.0435,
+            "divine_cult": 0.0,
+            "campaign_captives": 0.0435,
+            "numeral_tally": 0.0,
+            "itinerary_locative": 0.1522,
+            "verbal_action": 0.0
+          },
+          "anchor_highlights": [
+            "simlok (wife/consort-SUF)",
+            "kdike (woman-ABL/ALL)",
+            "br (man)",
+            "hrw (north)",
+            "qore (ruler)",
+            "aritele (boy-VOC-LOC-DET)"
+          ]
+        }
+      ]
+    }
+  },
+  "cross_stela_parallels": {
+    "n_royal_inscriptions_scanned": 18,
+    "n_shared_surface_phrases": 10,
+    "n_shared_lemmatized_clauses": 16,
+    "top_20_shared_surface_phrases": [
+      {
+        "phrase": "amni qore",
+        "n_stelae": 3,
+        "total_freq": 3,
+        "stelae": [
+          "REM 0408",
+          "REM 0409",
+          "REM 0410"
+        ]
+      },
+      {
+        "phrase": "teqride amni",
+        "n_stelae": 3,
+        "total_freq": 3,
+        "stelae": [
+          "REM 0408",
+          "REM 0409",
+          "REM 0410"
+        ]
+      },
+      {
+        "phrase": "teqride amni qore",
+        "n_stelae": 3,
+        "total_freq": 3,
+        "stelae": [
+          "REM 0408",
+          "REM 0409",
+          "REM 0410"
+        ]
+      },
+      {
+        "phrase": "1 wos",
+        "n_stelae": 2,
+        "total_freq": 3,
+        "stelae": [
+          "REM 0101",
+          "REM 1044"
+        ]
+      },
+      {
+        "phrase": "amni qore pwide",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 0408",
+          "REM 0409"
+        ]
+      },
+      {
+        "phrase": "l e",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 0405",
+          "REM 1044"
+        ]
+      },
+      {
+        "phrase": "l eqe",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 0075",
+          "REM 1044"
+        ]
+      },
+      {
+        "phrase": "qore pwide",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 0408",
+          "REM 0409"
+        ]
+      },
+      {
+        "phrase": "se lw",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 0094",
+          "REM 1044"
+        ]
+      },
+      {
+        "phrase": "w l",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 0405",
+          "REM 1044"
+        ]
+      }
+    ],
+    "top_25_shared_lemmatized_clauses": [
+      {
+        "stem_template": "amni qore",
+        "n_stelae": 3,
+        "total_freq": 3,
+        "stelae": [
+          "REM 0408",
+          "REM 0409",
+          "REM 0410"
+        ]
+      },
+      {
+        "stem_template": "teqride amni",
+        "n_stelae": 3,
+        "total_freq": 3,
+        "stelae": [
+          "REM 0408",
+          "REM 0409",
+          "REM 0410"
+        ]
+      },
+      {
+        "stem_template": "teqride amni qore",
+        "n_stelae": 3,
+        "total_freq": 3,
+        "stelae": [
+          "REM 0408",
+          "REM 0409",
+          "REM 0410"
+        ]
+      },
+      {
+        "stem_template": "amnp nete",
+        "n_stelae": 2,
+        "total_freq": 4,
+        "stelae": [
+          "REM 1003",
+          "REM 1044"
+        ]
+      },
+      {
+        "stem_template": "1 wos",
+        "n_stelae": 2,
+        "total_freq": 3,
+        "stelae": [
+          "REM 0101",
+          "REM 1044"
+        ]
+      },
+      {
+        "stem_template": "l qes",
+        "n_stelae": 2,
+        "total_freq": 3,
+        "stelae": [
+          "REM 1003",
+          "REM 1044"
+        ]
+      },
+      {
+        "stem_template": "seb kr",
+        "n_stelae": 2,
+        "total_freq": 3,
+        "stelae": [
+          "REM 1003",
+          "REM 1044"
+        ]
+      },
+      {
+        "stem_template": "wos tebwe",
+        "n_stelae": 2,
+        "total_freq": 3,
+        "stelae": [
+          "REM 0101",
+          "REM 0407"
+        ]
+      },
+      {
+        "stem_template": "amni qore wide",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 0408",
+          "REM 0409"
+        ]
+      },
+      {
+        "stem_template": "l e",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 0405",
+          "REM 1044"
+        ]
+      },
+      {
+        "stem_template": "l eqe",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 0075",
+          "REM 1044"
+        ]
+      },
+      {
+        "stem_template": "pelmos a",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 0092",
+          "REM 0098"
+        ]
+      },
+      {
+        "stem_template": "pqr qor",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 1003",
+          "REM 1044"
+        ]
+      },
+      {
+        "stem_template": "qo ye",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 0101",
+          "REM 1003"
+        ]
+      },
+      {
+        "stem_template": "qore wide",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 0408",
+          "REM 0409"
+        ]
+      },
+      {
+        "stem_template": "w l",
+        "n_stelae": 2,
+        "total_freq": 2,
+        "stelae": [
+          "REM 0405",
+          "REM 1044"
+        ]
+      }
+    ]
+  }
+}

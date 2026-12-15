@@ -1,0 +1,924 @@
+{
+  "experiment": "exp02_formula_and_syntax_structure",
+  "seed": 20261215,
+  "profiles": {
+    "train_funerary": {
+      "n_inscriptions": 173,
+      "n_clean_tokens": 3017,
+      "n_unique_types": 1194,
+      "type_token_ratio": 0.3958,
+      "token_entropy_bits": 8.4909,
+      "top20_token_share": 0.3722,
+      "formula_shares": {
+        "invocation_deity": 0.0858,
+        "kinship": 0.111,
+        "offering_benediction": 0.18,
+        "title_office": 0.0819,
+        "verbal_copular_ending": 0.2609
+      },
+      "classic_formulas": {
+        "invocation_wos_asori": 122,
+        "offering_ato_mhe": 200,
+        "kinship_tedxe_terike_present": 105
+      },
+      "top15_safe_bigrams": [
+        [
+          "ato",
+          "mhe",
+          92
+        ],
+        [
+          "at",
+          "mhe",
+          90
+        ],
+        [
+          "wosi",
+          "soreyi",
+          87
+        ],
+        [
+          "mhe",
+          "psxrkete",
+          20
+        ],
+        [
+          "wosi",
+          "asoreyi",
+          18
+        ],
+        [
+          "psxrkete",
+          "xmlol",
+          18
+        ],
+        [
+          "xmlol",
+          "holkete",
+          17
+        ],
+        [
+          "terikelowi",
+          "ato",
+          17
+        ],
+        [
+          "mhe",
+          "psihte",
+          17
+        ],
+        [
+          "psihte",
+          "at",
+          17
+        ],
+        [
+          "psohte",
+          "at",
+          13
+        ],
+        [
+          "xmlol",
+          "pholkete",
+          12
+        ],
+        [
+          "at",
+          "mxe",
+          12
+        ],
+        [
+          "xmlol",
+          "holkte",
+          11
+        ],
+        [
+          "mhe",
+          "psohekete",
+          11
+        ]
+      ]
+    },
+    "blind_funerary": {
+      "n_inscriptions": 67,
+      "n_clean_tokens": 1323,
+      "n_unique_types": 653,
+      "type_token_ratio": 0.4936,
+      "token_entropy_bits": 8.1864,
+      "top20_token_share": 0.3522,
+      "formula_shares": {
+        "invocation_deity": 0.0786,
+        "kinship": 0.096,
+        "offering_benediction": 0.1519,
+        "title_office": 0.0779,
+        "verbal_copular_ending": 0.2109
+      },
+      "classic_formulas": {
+        "invocation_wos_asori": 49,
+        "offering_ato_mhe": 78,
+        "kinship_tedxe_terike_present": 54
+      },
+      "top15_safe_bigrams": [
+        [
+          "wosi",
+          "soreyi",
+          41
+        ],
+        [
+          "ato",
+          "mhe",
+          39
+        ],
+        [
+          "at",
+          "mhe",
+          30
+        ],
+        [
+          "tedxeli",
+          "tedxelowi",
+          9
+        ],
+        [
+          "terikelowi",
+          "ato",
+          8
+        ],
+        [
+          "mhe",
+          "psihekete",
+          7
+        ],
+        [
+          "at",
+          "mxe",
+          6
+        ],
+        [
+          "1",
+          "peseto",
+          6
+        ],
+        [
+          "psihekete",
+          "at",
+          6
+        ],
+        [
+          "soreyi",
+          "qo",
+          5
+        ],
+        [
+          "tedxelowi",
+          "ato",
+          5
+        ],
+        [
+          "wosi",
+          "asoreyi",
+          5
+        ],
+        [
+          "mhe",
+          "psihte",
+          5
+        ],
+        [
+          "psohekete",
+          "at",
+          5
+        ],
+        [
+          "mhe",
+          "psixrkete",
+          5
+        ]
+      ]
+    },
+    "blind_royal": {
+      "n_inscriptions": 18,
+      "n_clean_tokens": 1771,
+      "n_unique_types": 1034,
+      "type_token_ratio": 0.5839,
+      "token_entropy_bits": 9.431,
+      "top20_token_share": 0.1733,
+      "formula_shares": {
+        "invocation_deity": 0.0395,
+        "kinship": 0.0367,
+        "offering_benediction": 0.009,
+        "title_office": 0.0361,
+        "verbal_copular_ending": 0.0768
+      },
+      "classic_formulas": {
+        "invocation_wos_asori": 1,
+        "offering_ato_mhe": 0,
+        "kinship_tedxe_terike_present": 3
+      },
+      "top15_safe_bigrams": [
+        [
+          "qo",
+          "leb",
+          8
+        ],
+        [
+          "mtr",
+          "wse",
+          4
+        ],
+        [
+          "sem",
+          "lo",
+          4
+        ],
+        [
+          "lo",
+          "l",
+          4
+        ],
+        [
+          "1",
+          "wos",
+          3
+        ],
+        [
+          "pl",
+          "yesebohetowi",
+          3
+        ],
+        [
+          "yesebohetowi",
+          "ar",
+          3
+        ],
+        [
+          "pl",
+          "ytkidetowi",
+          3
+        ],
+        [
+          "teqride",
+          "amni",
+          3
+        ],
+        [
+          "amni",
+          "qore",
+          3
+        ],
+        [
+          "kdisel",
+          "arseli",
+          3
+        ],
+        [
+          "arseli",
+          "tkk",
+          3
+        ],
+        [
+          "lh",
+          "l",
+          3
+        ],
+        [
+          "krte",
+          "dse",
+          3
+        ],
+        [
+          "l",
+          "eqe",
+          2
+        ]
+      ]
+    }
+  },
+  "cross_genre_overlap": {
+    "train_funerary_vs_blind_funerary_type_jaccard": 0.108,
+    "train_funerary_vs_blind_royal_type_jaccard": 0.0495,
+    "blind_funerary_vs_blind_royal_type_jaccard": 0.0446,
+    "blind_royal_oov_rate_vs_train": 0.8985,
+    "blind_funerary_oov_rate_vs_train": 0.7243
+  },
+  "sov_positional_tests": {
+    "funerary_verbal_later_than_other": {
+      "n_a": 1016,
+      "n_b": 2102,
+      "mean_a": 0.495,
+      "mean_b": 0.5292,
+      "diff": -0.0342,
+      "perm_p_value": 0.996004,
+      "bh_q_value": 0.996004
+    },
+    "funerary_verbal_later_than_invocation": {
+      "n_a": 1016,
+      "n_b": 312,
+      "mean_a": 0.495,
+      "mean_b": 0.1612,
+      "diff": 0.3338,
+      "perm_p_value": 0.000999,
+      "bh_q_value": 0.003996
+    },
+    "royal_verbal_later_than_other": {
+      "n_a": 142,
+      "n_b": 1441,
+      "mean_a": 0.5249,
+      "mean_b": 0.5037,
+      "diff": 0.0212,
+      "perm_p_value": 0.220779,
+      "bh_q_value": 0.294372
+    },
+    "royal_verbal_later_than_title": {
+      "n_a": 142,
+      "n_b": 77,
+      "mean_a": 0.5249,
+      "mean_b": 0.391,
+      "diff": 0.1339,
+      "perm_p_value": 0.002997,
+      "bh_q_value": 0.005994
+    }
+  },
+  "royal_stelae_block_decomposition": {
+    "REM 1003": {
+      "id": "REM 1003",
+      "site": "Hamadab",
+      "n_clean_tokens": 340,
+      "n_segments": 10,
+      "slot_counts": {
+        "known_title_or_deity": 28,
+        "royal_name_or_epithet_block": 8,
+        "known_core_lexeme": 40,
+        "unresolved_bare_stem": 145,
+        "nominal_determined_or_genitive": 68,
+        "verbal_predicate_candidate": 29,
+        "toponym_or_locative_block": 22
+      },
+      "slot_fractions": {
+        "known_title_or_deity": 0.0824,
+        "royal_name_or_epithet_block": 0.0235,
+        "known_core_lexeme": 0.1176,
+        "unresolved_bare_stem": 0.4265,
+        "nominal_determined_or_genitive": 0.2,
+        "verbal_predicate_candidate": 0.0853,
+        "toponym_or_locative_block": 0.0647
+      },
+      "top_proper_name_candidates": [
+        [
+          "yitnidebxel",
+          1
+        ],
+        [
+          "akinidd",
+          1
+        ],
+        [
+          "qorisel",
+          1
+        ],
+        [
+          "arbxteke",
+          1
+        ],
+        [
+          "yedo",
+          1
+        ],
+        [
+          "eqetxne",
+          1
+        ],
+        [
+          "pestili",
+          1
+        ],
+        [
+          "nptbix",
+          1
+        ]
+      ],
+      "top_toponym_locative_candidates": [
+        [
+          "adxite",
+          3
+        ],
+        [
+          "tbrete",
+          2
+        ],
+        [
+          "wlbrte",
+          2
+        ],
+        [
+          "wkbte",
+          2
+        ],
+        [
+          "erote",
+          2
+        ],
+        [
+          "wlikidbte",
+          2
+        ],
+        [
+          "asente",
+          2
+        ],
+        [
+          "wtedete",
+          2
+        ],
+        [
+          "trodebkte",
+          1
+        ],
+        [
+          "awete",
+          1
+        ],
+        [
+          "etewwite",
+          1
+        ],
+        [
+          "enowite",
+          1
+        ]
+      ],
+      "top_verbal_predicate_candidates": [
+        [
+          "qesto",
+          3
+        ],
+        [
+          "qebesewi",
+          3
+        ],
+        [
+          "wwikewi",
+          3
+        ],
+        [
+          "adblelxe",
+          2
+        ],
+        [
+          "sebwi",
+          2
+        ],
+        [
+          "tenekelxe",
+          2
+        ],
+        [
+          "axidebxe",
+          2
+        ],
+        [
+          "armeyselxe",
+          1
+        ],
+        [
+          "eqelbxe",
+          1
+        ],
+        [
+          "wetetxe",
+          1
+        ],
+        [
+          "dqebesewi",
+          1
+        ],
+        [
+          "eqebesewi",
+          1
+        ]
+      ],
+      "top_nominal_candidates": [
+        [
+          "qoleb",
+          9
+        ],
+        [
+          "abrsel",
+          4
+        ],
+        [
+          "kdisel",
+          4
+        ],
+        [
+          "xrpxel",
+          3
+        ],
+        [
+          "arseli",
+          3
+        ],
+        [
+          "qesli",
+          3
+        ],
+        [
+          "witese",
+          3
+        ],
+        [
+          "tenekel",
+          3
+        ],
+        [
+          "arobel",
+          2
+        ],
+        [
+          "krteli",
+          2
+        ],
+        [
+          "sqteseneli",
+          2
+        ],
+        [
+          "arresese",
+          2
+        ]
+      ]
+    },
+    "REM 1044": {
+      "id": "REM 1044",
+      "site": "Gebel Barkal",
+      "n_clean_tokens": 722,
+      "n_segments": 47,
+      "slot_counts": {
+        "known_title_or_deity": 41,
+        "royal_name_or_epithet_block": 3,
+        "nominal_determined_or_genitive": 43,
+        "unresolved_bare_stem": 450,
+        "known_core_lexeme": 120,
+        "toponym_or_locative_block": 32,
+        "verbal_predicate_candidate": 33
+      },
+      "slot_fractions": {
+        "known_title_or_deity": 0.0568,
+        "royal_name_or_epithet_block": 0.0042,
+        "nominal_determined_or_genitive": 0.0596,
+        "unresolved_bare_stem": 0.6233,
+        "known_core_lexeme": 0.1662,
+        "toponym_or_locative_block": 0.0443,
+        "verbal_predicate_candidate": 0.0457
+      },
+      "top_proper_name_candidates": [
+        [
+          "tneyidamani",
+          1
+        ],
+        [
+          "teritibre",
+          1
+        ],
+        [
+          "qorise",
+          1
+        ]
+      ],
+      "top_toponym_locative_candidates": [
+        [
+          "qorte",
+          5
+        ],
+        [
+          "apette",
+          2
+        ],
+        [
+          "amote",
+          2
+        ],
+        [
+          "wkete",
+          2
+        ],
+        [
+          "syete",
+          2
+        ],
+        [
+          "senbote",
+          2
+        ],
+        [
+          "terite",
+          1
+        ],
+        [
+          "iplte",
+          1
+        ],
+        [
+          "ntkte",
+          1
+        ],
+        [
+          "abenbidpete",
+          1
+        ],
+        [
+          "ssmrte",
+          1
+        ],
+        [
+          "adbite",
+          1
+        ]
+      ],
+      "top_verbal_predicate_candidates": [
+        [
+          "ihlhto",
+          4
+        ],
+        [
+          "ipxto",
+          4
+        ],
+        [
+          "eqelohe",
+          3
+        ],
+        [
+          "itwdto",
+          2
+        ],
+        [
+          "edeto",
+          2
+        ],
+        [
+          "ritkto",
+          1
+        ],
+        [
+          "arreto",
+          1
+        ],
+        [
+          "mrtxe",
+          1
+        ],
+        [
+          "wideto",
+          1
+        ],
+        [
+          "elbto",
+          1
+        ],
+        [
+          "yonpxto",
+          1
+        ],
+        [
+          "ixhtto",
+          1
+        ]
+      ],
+      "top_nominal_candidates": [
+        [
+          "lise",
+          4
+        ],
+        [
+          "tese",
+          2
+        ],
+        [
+          "abrse",
+          2
+        ],
+        [
+          "wtotrse",
+          2
+        ],
+        [
+          "mnise",
+          2
+        ],
+        [
+          "aleqese",
+          1
+        ],
+        [
+          "sorse",
+          1
+        ],
+        [
+          "aqedise",
+          1
+        ],
+        [
+          "xtebemeyose",
+          1
+        ],
+        [
+          "aqqibese",
+          1
+        ],
+        [
+          "mrmse",
+          1
+        ],
+        [
+          "atrhli",
+          1
+        ]
+      ]
+    },
+    "REM 0094": {
+      "id": "REM 0094",
+      "site": "Kalabsha",
+      "n_clean_tokens": 226,
+      "n_segments": 4,
+      "slot_counts": {
+        "royal_name_or_epithet_block": 7,
+        "known_title_or_deity": 9,
+        "unresolved_bare_stem": 136,
+        "nominal_determined_or_genitive": 37,
+        "known_core_lexeme": 16,
+        "verbal_predicate_candidate": 10,
+        "toponym_or_locative_block": 11
+      },
+      "slot_fractions": {
+        "royal_name_or_epithet_block": 0.031,
+        "known_title_or_deity": 0.0398,
+        "unresolved_bare_stem": 0.6018,
+        "nominal_determined_or_genitive": 0.1637,
+        "known_core_lexeme": 0.0708,
+        "verbal_predicate_candidate": 0.0442,
+        "toponym_or_locative_block": 0.0487
+      },
+      "top_proper_name_candidates": [
+        [
+          "xrmdoye",
+          1
+        ],
+        [
+          "aritenel",
+          1
+        ],
+        [
+          "qrke",
+          1
+        ],
+        [
+          "mnptese",
+          1
+        ],
+        [
+          "yisemeniye",
+          1
+        ],
+        [
+          "kedebxeky",
+          1
+        ],
+        [
+          "ptside",
+          1
+        ]
+      ],
+      "top_toponym_locative_candidates": [
+        [
+          "pilqoyte",
+          2
+        ],
+        [
+          "bqobte",
+          2
+        ],
+        [
+          "mnote",
+          1
+        ],
+        [
+          "arette",
+          1
+        ],
+        [
+          "mnpte",
+          1
+        ],
+        [
+          "ysebete",
+          1
+        ],
+        [
+          "yetete",
+          1
+        ],
+        [
+          "tkbte",
+          1
+        ],
+        [
+          "seleleyte",
+          1
+        ]
+      ],
+      "top_verbal_predicate_candidates": [
+        [
+          "yesebohe",
+          1
+        ],
+        [
+          "yetolxe",
+          1
+        ],
+        [
+          "ywito",
+          1
+        ],
+        [
+          "ptpoto",
+          1
+        ],
+        [
+          "bersowi",
+          1
+        ],
+        [
+          "ytpoto",
+          1
+        ],
+        [
+          "pikedelwi",
+          1
+        ],
+        [
+          "wkdiwikete",
+          1
+        ],
+        [
+          "tklwi",
+          1
+        ],
+        [
+          "adonilikete",
+          1
+        ]
+      ],
+      "top_nominal_candidates": [
+        [
+          "lise",
+          2
+        ],
+        [
+          "pdhose",
+          2
+        ],
+        [
+          "dole",
+          2
+        ],
+        [
+          "mkleb",
+          1
+        ],
+        [
+          "qyithl",
+          1
+        ],
+        [
+          "qrleb",
+          1
+        ],
+        [
+          "trose",
+          1
+        ],
+        [
+          "terekelise",
+          1
+        ],
+        [
+          "aritenelise",
+          1
+        ],
+        [
+          "terise",
+          1
+        ],
+        [
+          "able",
+          1
+        ],
+        [
+          "phrse",
+          1
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "experiment": "exp23_contextual_wsd_and_3witness_rem1003",
+  "total_homographs_disambiguated": 348,
+  "sense_distributions": {
+    "wi": {
+      "COP": 75
+    },
+    "ar": {
+      "take/boy": 6
+    },
+    "l": {
+      "give (V)": 3,
+      "DET": 97
+    },
+    "at": {
+      "bread": 157
+    },
+    "to": {
+      "V/LOC": 9,
+      "earth/land": 1
+    }
+  },
+  "gold_wsd_benchmark_accuracy": 1.0,
+  "gold_wsd_correct": "15/15",
+  "rem1003_3witness_concordance": {
+    "griffith_1917_tokens": 340,
+    "fhn_modern_tokens": 490,
+    "sayce_1914_raw_tokens": 354,
+    "griffith_vs_fhn_type_jaccard": 0.2877,
+    "fhn_recovery_gain_pct": 44.12
+  }
+}

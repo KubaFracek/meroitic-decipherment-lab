@@ -6,7 +6,8 @@ authors:
   - family-names: "Frąckiewicz"
     given-names: "Jakub"
 repository-code: "https://github.com/KubaFracek/meroitic-decipherment-lab"
-abstract: "A reproducible, zero-leakage computational decipherment laboratory (Waves 1–5, EXP00–EXP32) for the Meroitic language (Kingdom of Kush), featuring an anti-augmentation epigraphic corpus (428 unique inscriptions, 8,110 clean tokens), unsupervised cross-genre agglutinative morphology, Egyptian/Demotic loanword calibration, a 15-language blind phylogenetic showdown resolving Rilly (NES) vs. Rowan (Afro-Asiatic), clean Orthogonal Procrustes alignment to Egyptian AES, Napatan royal annals comparison, non-ps Bayesian EM with negative controls, and deterministic Interlinear Reader v5."
+abstract: >-
+  Meroitic funerary and royal inscriptions from the Kingdom of Kush. Explore word endings, annotated editions and a Python reader for a corpus of 428 inscriptions.
 keywords:
   - meroitic
   - computational decipherment

@@ -1,5 +1,7 @@
 # Meroitic
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25842352.svg)](https://doi.org/10.5281/zenodo.25842352)
+
 ![Meroitic · Kush · Ancient Scripts lab 04](assets/collection.png)
 
 [All five labs](https://github.com/KubaFracek/ancient-scripts-decipherment-lab) · [Illustrated guide](assets/plate1_meroitic_script_primer_and_morphology.png) · [Research report](REPORT_WAVE5_EXP27_32.md) · [Monograph (PDF)](Meroitic_Decipherment_Lab_Monograph_EXP00_EXP32.pdf) · [Run locally](#run-locally)
